@@ -1,0 +1,632 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-30T15:25:14+00:00",
+  "items": [
+    {
+      "id": "ana",
+      "name": "ANA",
+      "nameEn": "ANA",
+      "url": "https://www.ana.co.jp/ja/jp/",
+      "kind": "airline",
+      "scope": "both",
+      "regions": [
+        "japan",
+        "korea",
+        "taiwan",
+        "china",
+        "southeast-asia",
+        "hawaii",
+        "other"
+      ],
+      "description": "国内線・国際線のお得な運賃、キャンペーン、販売のお知らせを確認できます。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "国内線と国際線の条件を分けて確認します。"
+    },
+    {
+      "id": "jal",
+      "name": "JAL",
+      "nameEn": "Japan Airlines",
+      "url": "https://www.jal.co.jp/ja-jp/",
+      "kind": "airline",
+      "scope": "both",
+      "regions": [
+        "japan",
+        "korea",
+        "taiwan",
+        "china",
+        "southeast-asia",
+        "hawaii",
+        "other"
+      ],
+      "description": "国内線と国際線のキャンペーン、最安値運賃検索、路線情報の公式窓口です。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "対象方面・出発日・運賃条件は各キャンペーンで確認します。"
+    },
+    {
+      "id": "peach",
+      "name": "Peach",
+      "nameEn": "Peach Aviation",
+      "url": "https://www.flypeach.com/otherbnr",
+      "kind": "airline",
+      "scope": "both",
+      "regions": [
+        "japan",
+        "korea",
+        "taiwan",
+        "china",
+        "southeast-asia"
+      ],
+      "description": "公式のおすすめ情報を一覧で確認。セールの販売期間や対象路線を探せます。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "手荷物・座席指定などの追加料金は別途確認します。"
+    },
+    {
+      "id": "jetstar",
+      "name": "ジェットスター",
+      "nameEn": "Jetstar",
+      "url": "https://www.jetstar.com/jp/ja/deals?pid=mainnav:deals",
+      "kind": "airline",
+      "scope": "both",
+      "regions": [
+        "japan",
+        "taiwan",
+        "china",
+        "southeast-asia",
+        "other"
+      ],
+      "description": "最新運賃の公式ページ。国内線と海外路線のセール情報を確認する入口です。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "ジェットスター各社の運航便と運賃条件を確認します。"
+    },
+    {
+      "id": "skymark",
+      "name": "スカイマーク",
+      "nameEn": "Skymark Airlines",
+      "url": "https://www.skymark.co.jp/ja/fare/skysale.html",
+      "kind": "airline",
+      "scope": "domestic",
+      "regions": [
+        "japan"
+      ],
+      "description": "SKYセールの公式案内。販売時期や対象便、利用条件を確認できます。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "このリンクの掲載だけではセール開催中を意味しません。"
+    },
+    {
+      "id": "airdo",
+      "name": "AIRDO",
+      "nameEn": "AIRDO",
+      "url": "https://www.airdo.jp/campaign/",
+      "kind": "airline",
+      "scope": "domestic",
+      "regions": [
+        "japan"
+      ],
+      "description": "北海道への旅を検討する際に、公式キャンペーンやお得な情報を確認できます。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "航空券以外のキャンペーンも含まれます。"
+    },
+    {
+      "id": "solaseed",
+      "name": "ソラシドエア",
+      "nameEn": "Solaseed Air",
+      "url": "https://www.solaseedair.jp/campaign/",
+      "kind": "airline",
+      "scope": "domestic",
+      "regions": [
+        "japan"
+      ],
+      "description": "公式キャンペーンを一覧で確認。航空券の割引と旅行関連特典を探せます。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "対象路線・搭乗期間・会員条件を確認します。"
+    },
+    {
+      "id": "starflyer",
+      "name": "スターフライヤー",
+      "nameEn": "Star Flyer",
+      "url": "https://www.starflyer.jp/campaign/",
+      "kind": "airline",
+      "scope": "domestic",
+      "regions": [
+        "japan"
+      ],
+      "description": "国内線の公式キャンペーン一覧。運賃の企画や会員向け情報を確認できます。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "航空券単体と宿泊付き商品を区別します。"
+    },
+    {
+      "id": "fda",
+      "name": "フジドリームエアラインズ",
+      "nameEn": "Fuji Dream Airlines",
+      "url": "https://www.fujidream.co.jp/campaign/",
+      "kind": "airline",
+      "scope": "domestic",
+      "regions": [
+        "japan"
+      ],
+      "description": "地方空港からの旅の選択肢に。公式の割引運賃やキャンペーンを確認できます。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "運賃・購入期限・予約変更条件は個別の案内を確認します。"
+    },
+    {
+      "id": "ibex",
+      "name": "IBEXエアラインズ",
+      "nameEn": "IBEX Airlines",
+      "url": "https://www.ibexair.co.jp/fare/history.html",
+      "kind": "airline",
+      "scope": "domestic",
+      "regions": [
+        "japan"
+      ],
+      "description": "運賃の設定・変更のお知らせをまとめて確認できる、地方路線の情報源です。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "発表済み運賃と、希望便で購入できる価格は異なる場合があります。"
+    },
+    {
+      "id": "zipair",
+      "name": "ZIPAIR",
+      "nameEn": "ZIPAIR Tokyo",
+      "url": "https://www.zipair.net/ja",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "korea",
+        "taiwan",
+        "southeast-asia",
+        "hawaii",
+        "other"
+      ],
+      "description": "国際線の販売案内や注目トピックを確認。運賃と追加サービスの条件も調べられます。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "運賃の通貨設定と総額表示を確認します。"
+    },
+    {
+      "id": "spring-japan",
+      "name": "SPRING JAPAN",
+      "nameEn": "Spring Japan",
+      "url": "https://pages.ch.com/jp/act/member_salecampaign",
+      "kind": "airline",
+      "scope": "both",
+      "regions": [
+        "japan",
+        "china"
+      ],
+      "description": "公式のキャンペーン・セール情報まとめ。国内線と中国方面の企画を確認します。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "SPRING JAPANと春秋航空の運航会社・条件を区別します。"
+    },
+    {
+      "id": "toki-air",
+      "name": "トキエア",
+      "nameEn": "TOKI AIR",
+      "url": "https://tokiair.com/campaign/",
+      "kind": "airline",
+      "scope": "domestic",
+      "regions": [
+        "japan"
+      ],
+      "description": "地方発のセールを探せる公式キャンペーン一覧。販売案内も確認できます。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "運航日と空席、各種手数料を公式予約画面で確認します。"
+    },
+    {
+      "id": "orc",
+      "name": "オリエンタルエアブリッジ",
+      "nameEn": "Oriental Air Bridge",
+      "url": "https://www.orc-air.co.jp/special/",
+      "kind": "airline",
+      "scope": "domestic",
+      "regions": [
+        "japan"
+      ],
+      "description": "離島への旅も探せる公式キャンペーン一覧。お得な運賃や利用促進企画を確認します。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "居住地・年齢などの利用資格がある運賃は条件を確認します。"
+    },
+    {
+      "id": "amakusa",
+      "name": "天草エアライン",
+      "nameEn": "Amakusa Airlines",
+      "url": "https://www.amx.co.jp/",
+      "kind": "airline",
+      "scope": "domestic",
+      "regions": [
+        "japan"
+      ],
+      "description": "公式サイトの運賃案内と新着情報から、天草への旅の条件を確認できます。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "時刻表と運航のお知らせをあわせて確認します。"
+    },
+    {
+      "id": "jeju-air",
+      "name": "チェジュ航空",
+      "nameEn": "Jeju Air",
+      "url": "https://www.jejuair.net/ja/main/base/index.do",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "korea"
+      ],
+      "description": "公式サイトの開催中キャンペーン、プロモーションコード、運賃条件を確認します。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "出発国・言語・通貨の設定を確認します。"
+    },
+    {
+      "id": "jin-air",
+      "name": "ジンエアー",
+      "nameEn": "Jin Air",
+      "url": "https://www.jinair.com/booking/index",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "korea"
+      ],
+      "description": "韓国方面の航空券を調べる公式窓口。対象便と手荷物条件は公式サイトで確認します。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "limited",
+      "notes": "公式URLを成田空港の航空会社案内で照合。調査時は本文取得に制限がありました。"
+    },
+    {
+      "id": "trinity-airways",
+      "name": "トリニティ航空（旧ティーウェイ）",
+      "nameEn": "Trinity Airways",
+      "url": "https://www.trinityairways.com/app/main?langCode=ja-JP&regionCode=JP",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "korea"
+      ],
+      "description": "公式のイベントや割引コードを確認。日本語の運賃検索から条件を調べられます。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "2026年9月10日の名称変更を公式案内で確認しました。"
+    },
+    {
+      "id": "air-seoul",
+      "name": "エアソウル",
+      "nameEn": "Air Seoul",
+      "url": "https://flyairseoul.com/CW/ja/main.do",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "korea"
+      ],
+      "description": "韓国方面の公式予約・運賃情報の入口。最新の販売条件は公式サイトで確認します。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "limited",
+      "notes": "公式URLを成田空港の航空会社案内で照合。調査時は本文取得に制限がありました。"
+    },
+    {
+      "id": "air-busan",
+      "name": "エアプサン",
+      "nameEn": "Air Busan",
+      "url": "https://jp.airbusan.com/content/individual/",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "korea"
+      ],
+      "description": "公式サイトのお知らせやキャンペーンを確認し、対象路線とクーポン条件を調べます。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "limited",
+      "notes": "公式ページは検索で確認できましたが、調査時の直接取得には制限がありました。"
+    },
+    {
+      "id": "eastar-jet",
+      "name": "イースター航空",
+      "nameEn": "Eastar Jet",
+      "url": "https://www.eastarjet.com/newstar/PGWHC00001?lang=JP",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "korea"
+      ],
+      "description": "韓国方面を調べる公式サイト。予約日程や運賃条件はリンク先で確認できます。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "limited",
+      "notes": "公式URLを成田空港の航空会社案内で照合。調査時は本文取得に制限がありました。"
+    },
+    {
+      "id": "korean-air",
+      "name": "大韓航空",
+      "nameEn": "Korean Air",
+      "url": "https://www.koreanair.com/",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "korea"
+      ],
+      "description": "公式サイトから韓国方面のフライトや販売条件を確認するための入口です。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "limited",
+      "notes": "公式ページの本文は動的表示のため、この調査では読み取れませんでした。"
+    },
+    {
+      "id": "tigerair-taiwan",
+      "name": "タイガーエア台湾",
+      "nameEn": "Tigerair Taiwan",
+      "url": "https://www.tigerairtw.com/ja",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "taiwan"
+      ],
+      "description": "台湾方面を調べる公式窓口。セールの対象日や手荷物条件を確認して利用します。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "limited",
+      "notes": "公式ページの本文は動的表示のため、この調査では読み取れませんでした。"
+    },
+    {
+      "id": "eva-air",
+      "name": "エバー航空",
+      "nameEn": "EVA Air",
+      "url": "https://www.evaair.com/ja-jp/plan-and-book/special-offers/promotions/",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "taiwan"
+      ],
+      "description": "日本向けの公式プロモーション一覧。対象便やキャンペーンの条件を確認できます。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "乗り継ぎ商品もあるため、直行便の旅程かを別途確認します。"
+    },
+    {
+      "id": "china-airlines",
+      "name": "チャイナエアライン",
+      "nameEn": "China Airlines",
+      "url": "https://www.china-airlines.com/jp/jp",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "taiwan"
+      ],
+      "description": "公式サイトのお得な運賃やキャンペーンを確認。台湾旅行の航空券を調べる入口です。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "乗り継ぎ運賃と日本からの直行便を区別します。"
+    },
+    {
+      "id": "starlux",
+      "name": "スターラックス航空",
+      "nameEn": "STARLUX Airlines",
+      "url": "https://www.starlux-airlines.com/ja-JP",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "taiwan"
+      ],
+      "description": "日本語の公式サイトで運賃、時刻表、運賃プランや追加料金を確認できます。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "予約画面で出発空港と経由の有無を確認します。"
+    },
+    {
+      "id": "hk-express",
+      "name": "香港エクスプレス",
+      "nameEn": "HK Express",
+      "url": "https://www.hkexpress.com/ja/offers",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "china"
+      ],
+      "description": "公式のキャンペーン・おすすめ情報一覧。香港への航空券や特典を調べられます。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "提携サービスの特典と航空券自体の割引を区別します。"
+    },
+    {
+      "id": "cathay",
+      "name": "キャセイパシフィック航空",
+      "nameEn": "Cathay Pacific",
+      "url": "https://www.cathaypacific.com/cx/ja_JP.html",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "china"
+      ],
+      "description": "日本向けの公式サイト。香港方面の運賃検索や旅行の条件を確認できます。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "表示には乗り継ぎ商品も含まれるため旅程を確認します。"
+    },
+    {
+      "id": "air-macau",
+      "name": "マカオ航空",
+      "nameEn": "Air Macau",
+      "url": "https://www.airmacau.com.mo/index.jp.html",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "china"
+      ],
+      "description": "マカオ航空の日本語公式窓口。お得情報と運賃カレンダーを確認する入口です。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "limited",
+      "notes": "公式日本語ページを検索で確認。直接取得では本文が表示されませんでした。"
+    },
+    {
+      "id": "china-eastern",
+      "name": "中国東方航空",
+      "nameEn": "China Eastern Airlines",
+      "url": "https://jp.ceair.com/ja/",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "china"
+      ],
+      "description": "日本向け公式サイトから、中国方面の航空券と販売条件を確認できます。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "limited",
+      "notes": "公式ページの本文は動的表示のため、この調査では十分に読み取れませんでした。"
+    },
+    {
+      "id": "air-china",
+      "name": "中国国際航空",
+      "nameEn": "Air China",
+      "url": "https://www.airchina.jp/JP/JP/Home",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "china"
+      ],
+      "description": "中国方面を調べる公式窓口。便の経由地と運賃条件を予約画面で確認します。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "limited",
+      "notes": "公式ページは埋め込み表示のため、この調査では本文を読み取れませんでした。"
+    },
+    {
+      "id": "scoot",
+      "name": "スクート",
+      "nameEn": "Scoot",
+      "url": "https://www.flyscoot.com/jp",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "southeast-asia",
+        "taiwan"
+      ],
+      "description": "日本向け公式サイトから、スクートのセールや航空券の販売条件を調べます。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "limited",
+      "notes": "公式日本語ページの本文取得は限定的でした。直行便と乗り継ぎ便を区別します。"
+    },
+    {
+      "id": "airasia",
+      "name": "エアアジア",
+      "nameEn": "AirAsia",
+      "url": "https://www.airasia.com/ja/jp/",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "southeast-asia"
+      ],
+      "description": "公式の日本語サイトで運賃や特価情報を確認。追加サービスの条件も調べられます。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "他社便や乗り継ぎ商品を含むため、運航会社と経由の有無を確認します。"
+    },
+    {
+      "id": "vietjet",
+      "name": "ベトジェット",
+      "nameEn": "Vietjet Air",
+      "url": "https://www.vietjetair.com/ja",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "southeast-asia"
+      ],
+      "description": "日本語の公式サイトから、お得な航空券、プロモーション、追加サービスを確認します。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "税・手数料・手荷物の扱いと、運賃の通貨を確認します。"
+    },
+    {
+      "id": "cebu-pacific",
+      "name": "セブパシフィック航空",
+      "nameEn": "Cebu Pacific",
+      "url": "https://www.cebupacificair.com/ja-JP/",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "southeast-asia"
+      ],
+      "description": "フィリピン方面を調べる公式窓口。セールの販売条件は公式サイトで確認します。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "limited",
+      "notes": "公式ページの本文は動的表示のため、この調査では読み取れませんでした。"
+    },
+    {
+      "id": "thai-airways",
+      "name": "タイ国際航空",
+      "nameEn": "Thai Airways",
+      "url": "https://www.thaiairways.com/ja-jp/",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "southeast-asia"
+      ],
+      "description": "タイ方面の航空券を調べる公式窓口。出発空港と対象日を指定して確認します。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "limited",
+      "notes": "公式ページはJavaScriptによる表示が必要でした。"
+    },
+    {
+      "id": "vietnam-airlines",
+      "name": "ベトナム航空",
+      "nameEn": "Vietnam Airlines",
+      "url": "https://www.vietnamairlines.com/ja-jp/",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "southeast-asia"
+      ],
+      "description": "日本出発の公式運賃情報を確認。日付と座席クラスを指定して航空券を探せます。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "表示運賃は過去の検索結果を含むため、購入時の価格を再確認します。"
+    },
+    {
+      "id": "singapore-airlines",
+      "name": "シンガポール航空",
+      "nameEn": "Singapore Airlines",
+      "url": "https://www.singaporeair.com/ja_JP/jp/home/",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "southeast-asia"
+      ],
+      "description": "日本向け公式サイトで、シンガポール方面の航空券やキャンペーン情報を確認します。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "乗り継ぎ商品と日本からの直行便を区別します。"
+    },
+    {
+      "id": "hawaiian",
+      "name": "ハワイアン航空",
+      "nameEn": "Hawaiian Airlines",
+      "url": "https://www.hawaiianairlines.com/ja-jp/",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "hawaii"
+      ],
+      "description": "ハワイ行きのフライトを調べる公式窓口。日程別の運賃と条件を確認します。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "limited",
+      "notes": "公式日本語ページに転送されます。調査時は本文を読み取れませんでした。"
+    },
+    {
+      "id": "qantas",
+      "name": "カンタス航空",
+      "nameEn": "Qantas",
+      "url": "https://www.qantas.com/ja-jp",
+      "kind": "airline",
+      "scope": "international",
+      "regions": [
+        "other"
+      ],
+      "description": "日本向け公式サイトでオーストラリア方面の運賃情報や特別オファーを確認します。",
+      "checkedAt": "2026-11-30T15:25:14+00:00",
+      "checkStatus": "confirmed",
+      "notes": "日本からの直行便と、現地乗り継ぎの旅程を区別します。"
+    }
+  ]
+}

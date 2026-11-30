@@ -1,0 +1,1418 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-30T15:27:45Z",
+  "items": [
+    {
+      "id": "jetstar-nrt-akj-20261130",
+      "title": "成田発 旭川の公式掲載運賃",
+      "airline": "ジェットスター",
+      "kind": "fare",
+      "scope": "domestic",
+      "regions": [
+        "japan"
+      ],
+      "origins": [
+        "NRT"
+      ],
+      "destinations": [
+        {
+          "code": "AKJ",
+          "city": "旭川",
+          "country": "日本",
+          "region": "japan"
+        }
+      ],
+      "price": {
+        "amount": 5290,
+        "currency": "JPY",
+        "unit": "片道",
+        "scope": "route",
+        "taxNote": "支払手数料・空港使用料・諸税は別。燃油サーチャージ不要。"
+      },
+      "saleStart": null,
+      "saleEnd": null,
+      "travelStart": null,
+      "travelEnd": null,
+      "observedAt": "2026-11-30T15:25:44Z",
+      "source": {
+        "name": "ジェットスター公式",
+        "url": "https://www.jetstar.com/jp/ja/home"
+      },
+      "nonstopVerified": true,
+      "directEvidenceUrl": "https://www.jetstar.com/jp/ja/deals",
+      "notes": [
+        "公式ページに掲載された最低運賃の案内です。具体的な日程の空席は未確認です。",
+        "受託手荷物・座席指定などは別料金。"
+      ],
+      "verification": "announcement",
+      "routes": [
+        {
+          "from": "NRT",
+          "to": "AKJ"
+        }
+      ]
+    },
+    {
+      "id": "jal-hnd-cts-20261130",
+      "title": "羽田発 札幌の公式掲載運賃",
+      "airline": "JAL",
+      "kind": "fare",
+      "scope": "domestic",
+      "regions": [
+        "japan"
+      ],
+      "origins": [
+        "HND"
+      ],
+      "destinations": [
+        {
+          "code": "CTS",
+          "city": "札幌（新千歳）",
+          "country": "日本",
+          "region": "japan"
+        }
+      ],
+      "routes": [
+        {
+          "from": "HND",
+          "to": "CTS"
+        }
+      ],
+      "price": {
+        "amount": 9000,
+        "currency": "JPY",
+        "unit": "片道",
+        "scope": "route",
+        "taxNote": "旅客施設使用料がかかる場合は表示運賃に含む。"
+      },
+      "saleStart": null,
+      "saleEnd": null,
+      "travelStart": null,
+      "travelEnd": null,
+      "observedAt": "2026-11-30T15:27:45Z",
+      "source": {
+        "name": "JAL公式",
+        "url": "https://www.jal.co.jp/jp/ja/dom/special/good-prices/"
+      },
+      "nonstopVerified": true,
+      "directEvidenceUrl": "https://www.jal.co.jp/ja-jp/campaign/dom.html",
+      "notes": [
+        "公式ページに掲載された片道運賃の一例。具体的な出発日・便・空席は未確認です。",
+        "表示対象の運賃や価格は変更される場合があります。"
+      ],
+      "verification": "announcement"
+    },
+    {
+      "id": "jetstar-nrt-hkg-20261130",
+      "title": "成田発 香港の公式掲載運賃",
+      "airline": "ジェットスター",
+      "kind": "fare",
+      "scope": "international",
+      "regions": [
+        "china"
+      ],
+      "origins": [
+        "NRT"
+      ],
+      "destinations": [
+        {
+          "code": "HKG",
+          "city": "香港",
+          "country": "香港",
+          "region": "china"
+        }
+      ],
+      "price": {
+        "amount": 13490,
+        "currency": "JPY",
+        "unit": "片道",
+        "scope": "route",
+        "taxNote": "支払手数料・空港使用料・諸税は別。燃油サーチャージ不要。"
+      },
+      "saleStart": null,
+      "saleEnd": null,
+      "travelStart": null,
+      "travelEnd": null,
+      "observedAt": "2026-11-30T15:25:44Z",
+      "source": {
+        "name": "ジェットスター公式",
+        "url": "https://www.jetstar.com/jp/ja/home"
+      },
+      "nonstopVerified": true,
+      "directEvidenceUrl": "https://www.jetstar.com/jp/ja/deals",
+      "notes": [
+        "公式ページに掲載された最低運賃の案内です。具体的な日程の空席は未確認です。",
+        "受託手荷物・座席指定などは別料金。"
+      ],
+      "verification": "announcement",
+      "routes": [
+        {
+          "from": "NRT",
+          "to": "HKG"
+        }
+      ]
+    },
+    {
+      "id": "jetstar-kix-cns-20261130",
+      "title": "関西発 ケアンズの公式掲載運賃",
+      "airline": "ジェットスター",
+      "kind": "fare",
+      "scope": "international",
+      "regions": [
+        "other"
+      ],
+      "origins": [
+        "KIX"
+      ],
+      "destinations": [
+        {
+          "code": "CNS",
+          "city": "ケアンズ",
+          "country": "オーストラリア",
+          "region": "other"
+        }
+      ],
+      "price": {
+        "amount": 30960,
+        "currency": "JPY",
+        "unit": "片道",
+        "scope": "route",
+        "taxNote": "支払手数料・空港使用料・諸税は別。燃油サーチャージ不要。"
+      },
+      "saleStart": null,
+      "saleEnd": null,
+      "travelStart": null,
+      "travelEnd": null,
+      "observedAt": "2026-11-30T15:25:44Z",
+      "source": {
+        "name": "ジェットスター公式",
+        "url": "https://www.jetstar.com/jp/ja/fly-australia"
+      },
+      "nonstopVerified": true,
+      "directEvidenceUrl": "https://www.jetstar.com/jp/ja/deals",
+      "notes": [
+        "公式ページに掲載された最低運賃の案内です。具体的な日程の空席は未確認です。",
+        "受託手荷物・座席指定などは別料金。",
+        "2027年2月2日以降、JQ便は機内持込手荷物の条件が変わります。"
+      ],
+      "verification": "announcement",
+      "routes": [
+        {
+          "from": "KIX",
+          "to": "CNS"
+        }
+      ]
+    },
+    {
+      "id": "jetstar-nrt-cns-20261130",
+      "title": "成田発 ケアンズの公式掲載運賃",
+      "airline": "ジェットスター",
+      "kind": "fare",
+      "scope": "international",
+      "regions": [
+        "other"
+      ],
+      "origins": [
+        "NRT"
+      ],
+      "destinations": [
+        {
+          "code": "CNS",
+          "city": "ケアンズ",
+          "country": "オーストラリア",
+          "region": "other"
+        }
+      ],
+      "price": {
+        "amount": 34520,
+        "currency": "JPY",
+        "unit": "片道",
+        "scope": "route",
+        "taxNote": "支払手数料・空港使用料・諸税は別。燃油サーチャージ不要。"
+      },
+      "saleStart": null,
+      "saleEnd": null,
+      "travelStart": null,
+      "travelEnd": null,
+      "observedAt": "2026-11-30T15:25:44Z",
+      "source": {
+        "name": "ジェットスター公式",
+        "url": "https://www.jetstar.com/jp/ja/fly-australia"
+      },
+      "nonstopVerified": true,
+      "directEvidenceUrl": "https://www.jetstar.com/jp/ja/deals",
+      "notes": [
+        "公式ページに掲載された最低運賃の案内です。具体的な日程の空席は未確認です。",
+        "受託手荷物・座席指定などは別料金。",
+        "2027年2月2日以降、JQ便は機内持込手荷物の条件が変わります。"
+      ],
+      "verification": "announcement",
+      "routes": [
+        {
+          "from": "NRT",
+          "to": "CNS"
+        }
+      ]
+    },
+    {
+      "id": "jetstar-kix-bne-20261130",
+      "title": "関西発 ブリスベンの公式掲載運賃",
+      "airline": "ジェットスター",
+      "kind": "fare",
+      "scope": "international",
+      "regions": [
+        "other"
+      ],
+      "origins": [
+        "KIX"
+      ],
+      "destinations": [
+        {
+          "code": "BNE",
+          "city": "ブリスベン",
+          "country": "オーストラリア",
+          "region": "other"
+        }
+      ],
+      "price": {
+        "amount": 36440,
+        "currency": "JPY",
+        "unit": "片道",
+        "scope": "route",
+        "taxNote": "支払手数料・空港使用料・諸税は別。燃油サーチャージ不要。"
+      },
+      "saleStart": null,
+      "saleEnd": null,
+      "travelStart": null,
+      "travelEnd": null,
+      "observedAt": "2026-11-30T15:25:44Z",
+      "source": {
+        "name": "ジェットスター公式",
+        "url": "https://www.jetstar.com/jp/ja/fly-australia"
+      },
+      "nonstopVerified": true,
+      "directEvidenceUrl": "https://www.jetstar.com/jp/ja/deals",
+      "notes": [
+        "公式ページに掲載された最低運賃の案内です。具体的な日程の空席は未確認です。",
+        "受託手荷物・座席指定などは別料金。",
+        "2027年2月2日以降、JQ便は機内持込手荷物の条件が変わります。"
+      ],
+      "verification": "announcement",
+      "routes": [
+        {
+          "from": "KIX",
+          "to": "BNE"
+        }
+      ]
+    },
+    {
+      "id": "jetstar-kix-syd-20261130",
+      "title": "関西発 シドニーの公式掲載運賃",
+      "airline": "ジェットスター",
+      "kind": "fare",
+      "scope": "international",
+      "regions": [
+        "other"
+      ],
+      "origins": [
+        "KIX"
+      ],
+      "destinations": [
+        {
+          "code": "SYD",
+          "city": "シドニー",
+          "country": "オーストラリア",
+          "region": "other"
+        }
+      ],
+      "price": {
+        "amount": 38590,
+        "currency": "JPY",
+        "unit": "片道",
+        "scope": "route",
+        "taxNote": "支払手数料・空港使用料・諸税は別。燃油サーチャージ不要。"
+      },
+      "saleStart": null,
+      "saleEnd": null,
+      "travelStart": null,
+      "travelEnd": null,
+      "observedAt": "2026-11-30T15:25:44Z",
+      "source": {
+        "name": "ジェットスター公式",
+        "url": "https://www.jetstar.com/jp/ja/fly-australia"
+      },
+      "nonstopVerified": true,
+      "directEvidenceUrl": "https://www.jetstar.com/jp/ja/deals",
+      "notes": [
+        "公式ページに掲載された最低運賃の案内です。具体的な日程の空席は未確認です。",
+        "受託手荷物・座席指定などは別料金。",
+        "2027年2月2日以降、JQ便は機内持込手荷物の条件が変わります。"
+      ],
+      "verification": "announcement",
+      "routes": [
+        {
+          "from": "KIX",
+          "to": "SYD"
+        }
+      ]
+    },
+    {
+      "id": "jetstar-nrt-bne-20261130",
+      "title": "成田発 ブリスベンの公式掲載運賃",
+      "airline": "ジェットスター",
+      "kind": "fare",
+      "scope": "international",
+      "regions": [
+        "other"
+      ],
+      "origins": [
+        "NRT"
+      ],
+      "destinations": [
+        {
+          "code": "BNE",
+          "city": "ブリスベン",
+          "country": "オーストラリア",
+          "region": "other"
+        }
+      ],
+      "price": {
+        "amount": 43910,
+        "currency": "JPY",
+        "unit": "片道",
+        "scope": "route",
+        "taxNote": "支払手数料・空港使用料・諸税は別。燃油サーチャージ不要。"
+      },
+      "saleStart": null,
+      "saleEnd": null,
+      "travelStart": null,
+      "travelEnd": null,
+      "observedAt": "2026-11-30T15:25:44Z",
+      "source": {
+        "name": "ジェットスター公式",
+        "url": "https://www.jetstar.com/jp/ja/fly-australia"
+      },
+      "nonstopVerified": true,
+      "directEvidenceUrl": "https://www.jetstar.com/jp/ja/deals",
+      "notes": [
+        "公式ページに掲載された最低運賃の案内です。具体的な日程の空席は未確認です。",
+        "受託手荷物・座席指定などは別料金。",
+        "2027年2月2日以降、JQ便は機内持込手荷物の条件が変わります。"
+      ],
+      "verification": "announcement",
+      "routes": [
+        {
+          "from": "NRT",
+          "to": "BNE"
+        }
+      ]
+    },
+    {
+      "id": "airasia-birthday-20261130",
+      "title": "バンコク直行便も対象 基本運賃25%OFF",
+      "airline": "エアアジア",
+      "kind": "sale",
+      "scope": "international",
+      "regions": [
+        "southeast-asia"
+      ],
+      "origins": [
+        "NRT",
+        "KIX",
+        "NGO",
+        "CTS"
+      ],
+      "destinations": [
+        {
+          "code": "DMK",
+          "city": "バンコク（ドンムアン）",
+          "country": "タイ",
+          "region": "southeast-asia"
+        }
+      ],
+      "price": {
+        "amount": null,
+        "currency": "JPY",
+        "unit": "片道",
+        "scope": "campaign",
+        "taxNote": "25%割引の対象は片道の基本運賃。税・追加料金を含む支払総額が25%引きになる意味ではありません。"
+      },
+      "saleStart": "2026-11-30",
+      "saleEnd": "2026-12-08",
+      "travelStart": "2027-01-11",
+      "travelEnd": "2027-10-23",
+      "observedAt": "2026-11-30T15:25:44Z",
+      "source": {
+        "name": "エアアジア公式",
+        "url": "https://newsroom.airasia.com/news/airasia-celebrates-its-25th-birthday-with-25-off-all-seats-on-all-flights"
+      },
+      "nonstopVerified": true,
+      "directEvidenceUrl": "https://newsroom.airasia.com/news/airasia-gears-up-for-high-season-with-major-international-expansion",
+      "notes": [
+        "公式発表で確認した割引企画です。円建て運賃と対象便の空席は未確認です。",
+        "終了日の正確な時刻・タイムゾーンは公式発表に記載がありません。",
+        "搭乗期間は公式英語発表に従います。路線ごとの適用条件は予約時に確認してください。"
+      ],
+      "verification": "announcement",
+      "saleEndPrecision": "date",
+      "discountPercent": 25,
+      "routes": [
+        {
+          "from": "NRT",
+          "to": "DMK"
+        },
+        {
+          "from": "KIX",
+          "to": "DMK"
+        },
+        {
+          "from": "NGO",
+          "to": "DMK"
+        },
+        {
+          "from": "CTS",
+          "to": "DMK"
+        }
+      ]
+    },
+    {
+      "id": "vietjet-friday-2026",
+      "title": "金曜日限定 ベトナム行きプロモーション",
+      "airline": "ベトジェットエア",
+      "kind": "sale",
+      "scope": "international",
+      "regions": [
+        "southeast-asia"
+      ],
+      "origins": [
+        "NRT",
+        "HND",
+        "KIX",
+        "NGO",
+        "FUK",
+        "HIJ",
+        "FSZ"
+      ],
+      "destinations": [
+        {
+          "code": "SGN",
+          "city": "ホーチミン",
+          "country": "ベトナム",
+          "region": "southeast-asia"
+        },
+        {
+          "code": "HAN",
+          "city": "ハノイ",
+          "country": "ベトナム",
+          "region": "southeast-asia"
+        }
+      ],
+      "price": {
+        "amount": 21000,
+        "currency": "JPY",
+        "unit": "片道",
+        "scope": "campaign",
+        "taxNote": "公式告知の日本発運賃は諸税・手数料込み。"
+      },
+      "saleStart": null,
+      "saleEnd": "2026-12-31",
+      "travelStart": null,
+      "travelEnd": "2026-12-31",
+      "observedAt": "2026-11-30T15:25:44Z",
+      "source": {
+        "name": "ベトジェットエア公式",
+        "url": "https://seo.vietjetair.com/en/pages/a-whole-new-world-a-whole-new-me-lets-vietjet-sale-every-friday-1712639197452"
+      },
+      "nonstopVerified": true,
+      "directEvidenceUrl": "https://www.vietjetair.com/ja/flight-tickets/double-day-super-sale-lets-vietjet-25-off-deluxe-base-fares-november-10-12-2026",
+      "notes": [
+        "購入日は金曜日限定。開始・終了時刻の詳細は公式サイトで確認してください。",
+        "日本発対象路線全体の告知最安額です。全空港・全日程に同額があることは確認していません。",
+        "ホーチミンは東京・大阪、ハノイは成田・大阪・中部・福岡・広島・静岡が対象。祝日など除外期間あり。"
+      ],
+      "verification": "announcement",
+      "saleEndPrecision": "date",
+      "recurring": true,
+      "recurrence": {
+        "weekday": 5
+      },
+      "routes": [
+        {
+          "from": "NRT",
+          "to": "SGN"
+        },
+        {
+          "from": "HND",
+          "to": "SGN"
+        },
+        {
+          "from": "KIX",
+          "to": "SGN"
+        },
+        {
+          "from": "NRT",
+          "to": "HAN"
+        },
+        {
+          "from": "KIX",
+          "to": "HAN"
+        },
+        {
+          "from": "NGO",
+          "to": "HAN"
+        },
+        {
+          "from": "FUK",
+          "to": "HAN"
+        },
+        {
+          "from": "HIJ",
+          "to": "HAN"
+        },
+        {
+          "from": "FSZ",
+          "to": "HAN"
+        }
+      ]
+    },
+    {
+      "id": "zipair-blackfriday-2026-kul",
+      "title": "成田発 クアラルンプール ブラックフライデー",
+      "airline": "ZIPAIR",
+      "kind": "sale",
+      "scope": "international",
+      "regions": [
+        "southeast-asia"
+      ],
+      "origins": [
+        "NRT"
+      ],
+      "destinations": [
+        {
+          "code": "KUL",
+          "city": "クアラルンプール",
+          "country": "マレーシア",
+          "region": "southeast-asia"
+        }
+      ],
+      "price": {
+        "amount": 26560,
+        "currency": "JPY",
+        "unit": "片道",
+        "scope": "route",
+        "taxNote": "日本語の当該ページでは諸税の扱いを確認できません。最終総額は予約画面で確認してください。"
+      },
+      "saleStart": "2026-11-20T00:00:00+09:00",
+      "saleEnd": "2026-11-30T23:59:59+09:00",
+      "travelStart": "2026-11-21",
+      "travelEnd": "2027-03-14",
+      "observedAt": "2026-11-30T15:25:44Z",
+      "source": {
+        "name": "ZIPAIR公式",
+        "url": "https://flights.zipair.net/ja-jp/zip-bf-sale-26"
+      },
+      "nonstopVerified": true,
+      "directEvidenceUrl": "https://www.zipair.net/ja/about",
+      "notes": [
+        "終了したセールの記録です。現在購入できる価格の案内ではありません。",
+        "公式ページの表示例は2026-12-02発。予約画面での在庫確認は未実施。",
+        "機内持込7kg込み。受託手荷物・食事・座席指定は別料金。",
+        "公式路線案内に認可申請中の注記があります。運航条件は公式サイトで確認してください。"
+      ],
+      "verification": "announcement",
+      "saleEndPrecision": "date",
+      "campaignId": "zipair-blackfriday-2026",
+      "routes": [
+        {
+          "from": "NRT",
+          "to": "KUL"
+        }
+      ]
+    },
+    {
+      "id": "zipair-blackfriday-2026-yvr",
+      "title": "成田発 バンクーバー ブラックフライデー",
+      "airline": "ZIPAIR",
+      "kind": "sale",
+      "scope": "international",
+      "regions": [
+        "other"
+      ],
+      "origins": [
+        "NRT"
+      ],
+      "destinations": [
+        {
+          "code": "YVR",
+          "city": "バンクーバー",
+          "country": "カナダ",
+          "region": "other"
+        }
+      ],
+      "price": {
+        "amount": 35110,
+        "currency": "JPY",
+        "unit": "片道",
+        "scope": "route",
+        "taxNote": "日本語の当該ページでは諸税の扱いを確認できません。最終総額は予約画面で確認してください。"
+      },
+      "saleStart": "2026-11-20T00:00:00+09:00",
+      "saleEnd": "2026-11-30T23:59:59+09:00",
+      "travelStart": "2026-11-21",
+      "travelEnd": "2027-03-14",
+      "observedAt": "2026-11-30T15:25:44Z",
+      "source": {
+        "name": "ZIPAIR公式",
+        "url": "https://flights.zipair.net/ja-jp/zip-bf-sale-26"
+      },
+      "nonstopVerified": true,
+      "directEvidenceUrl": "https://www.zipair.net/ja/about",
+      "notes": [
+        "終了したセールの記録です。現在購入できる価格の案内ではありません。",
+        "公式ページの表示例は2027-01-19発。予約画面での在庫確認は未実施。",
+        "機内持込7kg込み。受託手荷物・食事・座席指定は別料金。"
+      ],
+      "verification": "announcement",
+      "saleEndPrecision": "date",
+      "campaignId": "zipair-blackfriday-2026",
+      "routes": [
+        {
+          "from": "NRT",
+          "to": "YVR"
+        }
+      ]
+    },
+    {
+      "id": "zipair-blackfriday-2026-hnl",
+      "title": "成田発 ホノルル ブラックフライデー",
+      "airline": "ZIPAIR",
+      "kind": "sale",
+      "scope": "international",
+      "regions": [
+        "hawaii"
+      ],
+      "origins": [
+        "NRT"
+      ],
+      "destinations": [
+        {
+          "code": "HNL",
+          "city": "ホノルル",
+          "country": "アメリカ",
+          "region": "hawaii"
+        }
+      ],
+      "price": {
+        "amount": 36481,
+        "currency": "JPY",
+        "unit": "片道",
+        "scope": "route",
+        "taxNote": "日本語の当該ページでは諸税の扱いを確認できません。最終総額は予約画面で確認してください。"
+      },
+      "saleStart": "2026-11-20T00:00:00+09:00",
+      "saleEnd": "2026-11-30T23:59:59+09:00",
+      "travelStart": "2026-11-21",
+      "travelEnd": "2027-03-14",
+      "observedAt": "2026-11-30T15:25:44Z",
+      "source": {
+        "name": "ZIPAIR公式",
+        "url": "https://flights.zipair.net/ja-jp/zip-bf-sale-26"
+      },
+      "nonstopVerified": true,
+      "directEvidenceUrl": "https://www.zipair.net/ja/about",
+      "notes": [
+        "終了したセールの記録です。現在購入できる価格の案内ではありません。",
+        "公式ページの表示例は2027-03-07発。予約画面での在庫確認は未実施。",
+        "機内持込7kg込み。受託手荷物・食事・座席指定は別料金。"
+      ],
+      "verification": "announcement",
+      "saleEndPrecision": "date",
+      "campaignId": "zipair-blackfriday-2026",
+      "routes": [
+        {
+          "from": "NRT",
+          "to": "HNL"
+        }
+      ]
+    },
+    {
+      "id": "zipair-blackfriday-2026-iah",
+      "title": "成田発 ヒューストン ブラックフライデー",
+      "airline": "ZIPAIR",
+      "kind": "sale",
+      "scope": "international",
+      "regions": [
+        "other"
+      ],
+      "origins": [
+        "NRT"
+      ],
+      "destinations": [
+        {
+          "code": "IAH",
+          "city": "ヒューストン",
+          "country": "アメリカ",
+          "region": "other"
+        }
+      ],
+      "price": {
+        "amount": 45573,
+        "currency": "JPY",
+        "unit": "片道",
+        "scope": "route",
+        "taxNote": "日本語の当該ページでは諸税の扱いを確認できません。最終総額は予約画面で確認してください。"
+      },
+      "saleStart": "2026-11-20T00:00:00+09:00",
+      "saleEnd": "2026-11-30T23:59:59+09:00",
+      "travelStart": "2026-11-21",
+      "travelEnd": "2027-03-14",
+      "observedAt": "2026-11-30T15:25:44Z",
+      "source": {
+        "name": "ZIPAIR公式",
+        "url": "https://flights.zipair.net/ja-jp/zip-bf-sale-26"
+      },
+      "nonstopVerified": true,
+      "directEvidenceUrl": "https://www.zipair.net/ja/about",
+      "notes": [
+        "終了したセールの記録です。現在購入できる価格の案内ではありません。",
+        "公式ページの表示例は2026-12-09発。予約画面での在庫確認は未実施。",
+        "機内持込7kg込み。受託手荷物・食事・座席指定は別料金。"
+      ],
+      "verification": "announcement",
+      "saleEndPrecision": "date",
+      "campaignId": "zipair-blackfriday-2026",
+      "routes": [
+        {
+          "from": "NRT",
+          "to": "IAH"
+        }
+      ]
+    },
+    {
+      "id": "zipair-blackfriday-2026-lax",
+      "title": "成田発 ロサンゼルス ブラックフライデー",
+      "airline": "ZIPAIR",
+      "kind": "sale",
+      "scope": "international",
+      "regions": [
+        "other"
+      ],
+      "origins": [
+        "NRT"
+      ],
+      "destinations": [
+        {
+          "code": "LAX",
+          "city": "ロサンゼルス",
+          "country": "アメリカ",
+          "region": "other"
+        }
+      ],
+      "price": {
+        "amount": 52081,
+        "currency": "JPY",
+        "unit": "片道",
+        "scope": "route",
+        "taxNote": "日本語の当該ページでは諸税の扱いを確認できません。最終総額は予約画面で確認してください。"
+      },
+      "saleStart": "2026-11-20T00:00:00+09:00",
+      "saleEnd": "2026-11-30T23:59:59+09:00",
+      "travelStart": "2026-11-21",
+      "travelEnd": "2027-03-14",
+      "observedAt": "2026-11-30T15:25:44Z",
+      "source": {
+        "name": "ZIPAIR公式",
+        "url": "https://flights.zipair.net/ja-jp/zip-bf-sale-26"
+      },
+      "nonstopVerified": true,
+      "directEvidenceUrl": "https://www.zipair.net/ja/about",
+      "notes": [
+        "終了したセールの記録です。現在購入できる価格の案内ではありません。",
+        "公式ページの表示例は2026-12-16発。予約画面での在庫確認は未実施。",
+        "機内持込7kg込み。受託手荷物・食事・座席指定は別料金。"
+      ],
+      "verification": "announcement",
+      "saleEndPrecision": "date",
+      "campaignId": "zipair-blackfriday-2026",
+      "routes": [
+        {
+          "from": "NRT",
+          "to": "LAX"
+        }
+      ]
+    },
+    {
+      "id": "zipair-blackfriday-2026-sfo",
+      "title": "成田発 サンフランシスコ ブラックフライデー",
+      "airline": "ZIPAIR",
+      "kind": "sale",
+      "scope": "international",
+      "regions": [
+        "other"
+      ],
+      "origins": [
+        "NRT"
+      ],
+      "destinations": [
+        {
+          "code": "SFO",
+          "city": "サンフランシスコ",
+          "country": "アメリカ",
+          "region": "other"
+        }
+      ],
+      "price": {
+        "amount": 55323,
+        "currency": "JPY",
+        "unit": "片道",
+        "scope": "route",
+        "taxNote": "日本語の当該ページでは諸税の扱いを確認できません。最終総額は予約画面で確認してください。"
+      },
+      "saleStart": "2026-11-20T00:00:00+09:00",
+      "saleEnd": "2026-11-30T23:59:59+09:00",
+      "travelStart": "2026-11-21",
+      "travelEnd": "2027-03-14",
+      "observedAt": "2026-11-30T15:25:44Z",
+      "source": {
+        "name": "ZIPAIR公式",
+        "url": "https://flights.zipair.net/ja-jp/zip-bf-sale-26"
+      },
+      "nonstopVerified": true,
+      "directEvidenceUrl": "https://www.zipair.net/ja/about",
+      "notes": [
+        "終了したセールの記録です。現在購入できる価格の案内ではありません。",
+        "公式ページの表示例は2027-03-04発。予約画面での在庫確認は未実施。",
+        "機内持込7kg込み。受託手荷物・食事・座席指定は別料金。"
+      ],
+      "verification": "announcement",
+      "saleEndPrecision": "date",
+      "campaignId": "zipair-blackfriday-2026",
+      "routes": [
+        {
+          "from": "NRT",
+          "to": "SFO"
+        }
+      ]
+    },
+    {
+      "id": "jetstar-blackfriday-2026",
+      "title": "国内・アジア・豪州路線 ブラックフライデー",
+      "airline": "ジェットスター",
+      "kind": "sale",
+      "scope": "mixed",
+      "regions": [
+        "japan",
+        "other"
+      ],
+      "origins": [],
+      "destinations": [],
+      "price": {
+        "amount": 3696,
+        "currency": "JPY",
+        "unit": "片道",
+        "scope": "campaign",
+        "taxNote": "支払手数料・空港使用料・諸税は別。燃油サーチャージ不要。",
+        "displayNote": "国内線の告知最安額。海外路線の金額は公式で確認"
+      },
+      "saleStart": "2026-11-20T12:00:00+09:00",
+      "saleEnd": "2026-11-26T16:59:00+09:00",
+      "travelStart": "2026-12-06",
+      "travelEnd": "2027-06-30",
+      "observedAt": "2026-11-30T15:25:44Z",
+      "source": {
+        "name": "ジェットスター公式",
+        "url": "https://files.jetstar.com/api/public/content/20261113"
+      },
+      "nonstopVerified": true,
+      "directEvidenceUrl": "https://www.jetstar.com/jp/ja/deals",
+      "notes": [
+        "終了したセールの記録です。",
+        "3,696円は国内線の告知最安額。アジアは7,696円、豪州は24,696円から。",
+        "搭乗期間は国内12/8〜6/24、アジア12/6〜3/24、豪州5/3〜6/30。除外日あり。"
+      ],
+      "verification": "announcement",
+      "routes": []
+    },
+    {
+      "id": "jal-domestic-blackflyday-2026",
+      "title": "国内航空券 ブラックフライデー",
+      "airline": "JAL",
+      "kind": "sale",
+      "scope": "domestic",
+      "regions": [
+        "japan"
+      ],
+      "origins": [
+        "HND"
+      ],
+      "destinations": [
+        {
+          "code": "ITM",
+          "city": "大阪（伊丹）",
+          "country": "日本",
+          "region": "japan"
+        }
+      ],
+      "price": {
+        "amount": 9460,
+        "currency": "JPY",
+        "unit": "片道",
+        "scope": "route",
+        "taxNote": "対象空港では国内線旅客施設使用料が別途必要。"
+      },
+      "saleStart": "2026-11-17T00:00:00+09:00",
+      "saleEnd": "2026-11-18T23:59:00+09:00",
+      "travelStart": "2027-01-04",
+      "travelEnd": "2027-02-28",
+      "observedAt": "2026-11-30T15:25:44Z",
+      "source": {
+        "name": "JAL公式",
+        "url": "https://www.jal.co.jp/jp/ja/campaign/blackflyday/"
+      },
+      "nonstopVerified": true,
+      "directEvidenceUrl": "https://www.jal.co.jp/jp/ja/dom/special/timesale/",
+      "notes": [
+        "終了したセールの記録です。公式キャンペーン一覧に掲載された羽田〜伊丹の運賃例。",
+        "11/17はJMB会員先行、一般販売は11/18。予約受付は23:29まで、購入は23:59まで。"
+      ],
+      "verification": "announcement",
+      "routes": [
+        {
+          "from": "HND",
+          "to": "ITM"
+        }
+      ]
+    },
+    {
+      "id": "jal-honolulu-blackflyday-2026",
+      "title": "成田発 ホノルル 海外航空券タイムセール",
+      "airline": "JAL",
+      "kind": "sale",
+      "scope": "international",
+      "regions": [
+        "hawaii"
+      ],
+      "origins": [
+        "NRT"
+      ],
+      "destinations": [
+        {
+          "code": "HNL",
+          "city": "ホノルル",
+          "country": "アメリカ",
+          "region": "hawaii"
+        }
+      ],
+      "price": {
+        "amount": 110800,
+        "currency": "JPY",
+        "unit": "往復",
+        "scope": "route",
+        "taxNote": "税・手数料の扱いは公式予約画面で確認してください。"
+      },
+      "saleStart": "2026-11-18T00:00:00+09:00",
+      "saleEnd": "2026-11-30T23:59:00+09:00",
+      "travelStart": "2026-11-18",
+      "travelEnd": "2027-09-30",
+      "observedAt": "2026-11-30T15:25:44Z",
+      "source": {
+        "name": "JAL公式",
+        "url": "https://www.jal.co.jp/ja-jp/book.html"
+      },
+      "nonstopVerified": false,
+      "directEvidenceUrl": null,
+      "notes": [
+        "終了したセールの記録です。公式バナーに掲載された往復運賃例。",
+        "搭乗期間はキャンペーン全体の範囲です。ホノルル便の個別対象日・便条件は未確認。"
+      ],
+      "verification": "announcement",
+      "routes": [
+        {
+          "from": "NRT",
+          "to": "HNL"
+        }
+      ]
+    },
+    {
+      "id": "ana-domestic-20261113",
+      "title": "国内線航空券 11月タイムセール",
+      "airline": "ANA",
+      "kind": "sale",
+      "scope": "domestic",
+      "regions": [
+        "japan"
+      ],
+      "origins": [],
+      "destinations": [],
+      "price": {
+        "amount": null,
+        "currency": "JPY",
+        "unit": "片道",
+        "scope": "campaign",
+        "taxNote": "税・手数料の扱いは公式予約画面で確認してください。"
+      },
+      "saleStart": "2026-11-13T00:00:00+09:00",
+      "saleEnd": "2026-11-19T23:59:00+09:00",
+      "travelStart": "2027-01-04",
+      "travelEnd": "2027-03-27",
+      "observedAt": "2026-11-30T15:25:44Z",
+      "source": {
+        "name": "ANA公式",
+        "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/sale/"
+      },
+      "nonstopVerified": false,
+      "directEvidenceUrl": null,
+      "notes": [
+        "終了したセールの記録です。路線別価格は今回の確認で取得できていません。",
+        "期間・路線・便限定。事前座席指定不可、出発24時間前から空席を指定。"
+      ],
+      "verification": "announcement",
+      "routes": []
+    },
+    {
+      "id": "solaseed-special-20260925",
+      "title": "秋冬搭乗分 ソラシドスペシャル",
+      "airline": "ソラシドエア",
+      "kind": "sale",
+      "scope": "domestic",
+      "regions": [
+        "japan"
+      ],
+      "origins": [
+        "HND",
+        "NGO",
+        "UKB",
+        "FUK",
+        "OKA",
+        "ISG",
+        "KMI",
+        "KOJ"
+      ],
+      "destinations": [],
+      "price": {
+        "amount": null,
+        "currency": "JPY",
+        "unit": "片道",
+        "scope": "campaign",
+        "taxNote": "税・手数料の扱いは公式予約画面で確認してください。"
+      },
+      "saleStart": "2026-09-25T00:00:00+09:00",
+      "saleEnd": "2026-09-30T23:59:00+09:00",
+      "travelStart": "2026-10-13",
+      "travelEnd": "2027-01-31",
+      "observedAt": "2026-11-30T15:25:44Z",
+      "source": {
+        "name": "ソラシドエア公式",
+        "url": "https://www.solaseedair.jp/fare/limited-special-saver/"
+      },
+      "nonstopVerified": true,
+      "directEvidenceUrl": "https://www.solaseedair.jp/fare/limited-special-saver/",
+      "notes": [
+        "終了したセールの記録です。10/25以降は全路線対象と公式に記載。",
+        "11/20〜23、12/25〜1/4は対象外。金額の片道・往復適用条件を今回確定できず、運賃表示を省いています。"
+      ],
+      "verification": "announcement",
+      "routes": []
+    },
+    {
+      "id": "starflyer-taipei-20261120",
+      "title": "北九州〜台北 片道2,000円割引",
+      "airline": "スターフライヤー",
+      "kind": "sale",
+      "scope": "international",
+      "regions": [
+        "taiwan"
+      ],
+      "origins": [
+        "KKJ"
+      ],
+      "destinations": [
+        {
+          "code": "TPE",
+          "city": "台北（桃園）",
+          "country": "台湾",
+          "region": "taiwan"
+        }
+      ],
+      "price": {
+        "amount": null,
+        "currency": "JPY",
+        "unit": "片道",
+        "scope": "route",
+        "taxNote": "燃油サーチャージ・空港施設利用料などは別。"
+      },
+      "saleStart": "2026-11-20T00:00:00+09:00",
+      "saleEnd": "2026-11-27T23:59:00+09:00",
+      "travelStart": "2026-12-01",
+      "travelEnd": "2027-03-27",
+      "observedAt": "2026-11-30T15:25:44Z",
+      "source": {
+        "name": "スターフライヤー公式",
+        "url": "https://www.starflyer.jp/int_jp/fare/sale/202611/"
+      },
+      "nonstopVerified": true,
+      "directEvidenceUrl": "https://www.starflyer.jp/int_jp/fare/sale/202611/",
+      "notes": [
+        "終了したセールの記録です。2,000円は割引額で、航空券の価格ではありません。",
+        "STAR PLANET・STAR UNIVERSE対象。公式ページの12,700円は適用例のため最安運賃として掲載していません。"
+      ],
+      "verification": "announcement",
+      "discountAmount": 2000,
+      "routes": [
+        {
+          "from": "KKJ",
+          "to": "TPE"
+        }
+      ]
+    },
+    {
+      "id": "jeju-yearend-20261109",
+      "title": "日本各地から韓国へ 年末年始セール",
+      "airline": "チェジュ航空",
+      "kind": "sale",
+      "scope": "international",
+      "regions": [
+        "korea"
+      ],
+      "origins": [
+        "NRT",
+        "KIX",
+        "FUK",
+        "NGO",
+        "CTS",
+        "HKD",
+        "SDJ",
+        "FSZ",
+        "MYJ",
+        "HIJ",
+        "OIT",
+        "UKB",
+        "KOJ",
+        "OKA"
+      ],
+      "destinations": [
+        {
+          "code": "ICN",
+          "city": "ソウル（仁川）",
+          "country": "韓国",
+          "region": "korea"
+        },
+        {
+          "code": "PUS",
+          "city": "釜山",
+          "country": "韓国",
+          "region": "korea"
+        }
+      ],
+      "price": {
+        "amount": 13530,
+        "currency": "JPY",
+        "unit": "片道",
+        "scope": "campaign",
+        "taxNote": "公式告知の総額13,530円から。燃油サーチャージ・諸税込み。"
+      },
+      "saleStart": "2026-11-09T00:00:00+09:00",
+      "saleEnd": "2026-11-11T23:59:59+09:00",
+      "travelStart": "2026-12-01",
+      "travelEnd": "2027-01-31",
+      "observedAt": "2026-11-30T15:25:44Z",
+      "source": {
+        "name": "チェジュ航空公式",
+        "url": "https://www.jejuair.net/ja/event/eventDetail.do?eventNo=0000004452"
+      },
+      "nonstopVerified": true,
+      "directEvidenceUrl": "https://www.jejuair.net/ja/event/eventDetail.do?eventNo=0000004452",
+      "notes": [
+        "終了したセールの記録です。公式検索インデックスで告知内容を確認しました。",
+        "日本発全体の最安額です。すべての掲載空港に同額の設定がある意味ではありません。",
+        "釜山は成田・関西・福岡・新千歳・鹿児島が対象。その他の掲載空港はソウル行きです。"
+      ],
+      "verification": "announcement",
+      "saleEndPrecision": "date",
+      "routes": [
+        {
+          "from": "NRT",
+          "to": "ICN"
+        },
+        {
+          "from": "KIX",
+          "to": "ICN"
+        },
+        {
+          "from": "FUK",
+          "to": "ICN"
+        },
+        {
+          "from": "NGO",
+          "to": "ICN"
+        },
+        {
+          "from": "CTS",
+          "to": "ICN"
+        },
+        {
+          "from": "HKD",
+          "to": "ICN"
+        },
+        {
+          "from": "SDJ",
+          "to": "ICN"
+        },
+        {
+          "from": "FSZ",
+          "to": "ICN"
+        },
+        {
+          "from": "MYJ",
+          "to": "ICN"
+        },
+        {
+          "from": "HIJ",
+          "to": "ICN"
+        },
+        {
+          "from": "OIT",
+          "to": "ICN"
+        },
+        {
+          "from": "UKB",
+          "to": "ICN"
+        },
+        {
+          "from": "KOJ",
+          "to": "ICN"
+        },
+        {
+          "from": "OKA",
+          "to": "ICN"
+        },
+        {
+          "from": "NRT",
+          "to": "PUS"
+        },
+        {
+          "from": "KIX",
+          "to": "PUS"
+        },
+        {
+          "from": "FUK",
+          "to": "PUS"
+        },
+        {
+          "from": "CTS",
+          "to": "PUS"
+        },
+        {
+          "from": "KOJ",
+          "to": "PUS"
+        }
+      ]
+    },
+    {
+      "id": "vietjet-deluxe-20261110",
+      "title": "日本〜ベトナム直行便 Deluxe基本運賃25%OFF",
+      "airline": "ベトジェットエア",
+      "kind": "sale",
+      "scope": "international",
+      "regions": [
+        "southeast-asia"
+      ],
+      "origins": [
+        "NRT",
+        "HND",
+        "KIX",
+        "NGO",
+        "FUK",
+        "HIJ",
+        "FSZ"
+      ],
+      "destinations": [
+        {
+          "code": "SGN",
+          "city": "ホーチミン",
+          "country": "ベトナム",
+          "region": "southeast-asia"
+        },
+        {
+          "code": "HAN",
+          "city": "ハノイ",
+          "country": "ベトナム",
+          "region": "southeast-asia"
+        },
+        {
+          "code": "DAD",
+          "city": "ダナン",
+          "country": "ベトナム",
+          "region": "southeast-asia"
+        }
+      ],
+      "price": {
+        "amount": null,
+        "currency": "JPY",
+        "unit": "片道",
+        "scope": "campaign",
+        "taxNote": "割引はDeluxe基本運賃のみ。税・手数料は割引対象外。"
+      },
+      "saleStart": "2026-11-10T00:00:00+07:00",
+      "saleEnd": "2026-11-12T23:00:00+07:00",
+      "travelStart": "2027-04-01",
+      "travelEnd": "2027-12-31",
+      "observedAt": "2026-11-30T15:25:44Z",
+      "source": {
+        "name": "ベトジェットエア公式",
+        "url": "https://www.vietjetair.com/ja/flight-tickets/double-day-super-sale-lets-vietjet-25-off-deluxe-base-fares-november-10-12-2026"
+      },
+      "nonstopVerified": true,
+      "directEvidenceUrl": "https://www.vietjetair.com/ja/flight-tickets/double-day-super-sale-lets-vietjet-25-off-deluxe-base-fares-november-10-12-2026",
+      "notes": [
+        "終了したセールの記録です。日本時間の販売終了は11/13 01:00。",
+        "ホーチミンは羽田・成田・関西、ハノイは成田・関西・中部・福岡・広島・静岡、ダナンは関西。",
+        "夏季・祝日などの繁忙期は適用除外があります。"
+      ],
+      "verification": "announcement",
+      "discountPercent": 25,
+      "routes": [
+        {
+          "from": "NRT",
+          "to": "SGN"
+        },
+        {
+          "from": "HND",
+          "to": "SGN"
+        },
+        {
+          "from": "KIX",
+          "to": "SGN"
+        },
+        {
+          "from": "NRT",
+          "to": "HAN"
+        },
+        {
+          "from": "KIX",
+          "to": "HAN"
+        },
+        {
+          "from": "NGO",
+          "to": "HAN"
+        },
+        {
+          "from": "FUK",
+          "to": "HAN"
+        },
+        {
+          "from": "HIJ",
+          "to": "HAN"
+        },
+        {
+          "from": "FSZ",
+          "to": "HAN"
+        },
+        {
+          "from": "KIX",
+          "to": "DAD"
+        }
+      ]
+    }
+  ]
+}

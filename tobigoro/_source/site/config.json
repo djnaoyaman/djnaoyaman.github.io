@@ -1,0 +1,12 @@
+{
+  "siteName": "トビゴロ",
+  "baseUrl": "https://djnaoyaman.github.io/tobigoro/",
+  "repositoryUrl": "https://github.com/djnaoyaman/djnaoyaman.github.io/tree/main/tobigoro",
+  "publisher": "MINA",
+  "timeZone": "Asia/Tokyo",
+  "newsletterUrl": "",
+  "lineUrl": "",
+  "social": {"instagram": "", "threads": "", "facebook": "", "tiktok": ""},
+  "maxFareAgeDays": 7,
+  "prototype": true
+}

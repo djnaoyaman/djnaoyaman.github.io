@@ -1,0 +1,13 @@
+{
+  "name": "tobigoro",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "日本発の直行便セールを、出典と確認日時から探す小さな旅行メディア",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

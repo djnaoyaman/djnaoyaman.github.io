@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#1648e8">
+  <title>トビゴロ｜安いときに、まっすぐ。</title>
+  <meta name="description" content="日本の空港から、乗り継ぎなしの旅へ。航空会社の公式セールと掲載運賃を、出発空港・行き先・予算から探せるトビゴロ。セール履歴と公式情報源もまとめて確認できます。">
+  <link rel="canonical" href="https://djnaoyaman.github.io/tobigoro/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="トビゴロ｜安いときに、まっすぐ。">
+  <meta property="og:description" content="行き先は、いい値段に出会ってから。日本発の直行便セールと公式運賃を探そう。">
+  <meta property="og:url" content="https://djnaoyaman.github.io/tobigoro/">
+  <meta property="og:image" content="https://djnaoyaman.github.io/tobigoro/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="alternate" type="application/rss+xml" title="トビゴロの新着情報" href="feed.xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#deals">航空券情報へ移動</a>
+  <div class="edition"><div class="shell edition-inner"><span>日本発・直行便の旅を見つける</span><span>公式発表を集めた試作版 <span class="edition-dot" aria-hidden="true">•</span> <time id="editionDate"></time></span></div></div>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./" aria-label="トビゴロ ホーム"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 17.5 35 7 24.5 36l-6-12.5L4 17.5Z" fill="currentColor"/><path d="m18.5 23.5 8-8" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg><span>トビゴロ<small>TOBIGORO</small></span></a>
+      <nav class="desktop-nav" aria-label="メインナビゲーション"><a href="#deals">航空券を探す</a><a href="#history">セールの履歴</a><a href="#sources">公式情報源</a></nav>
+      <button class="button button-ink receive-button" data-subscribe><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/></svg><span>新着を受け取る</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy"><p class="eyebrow">NONSTOP. GOOD TIMING.</p><h1 id="hero-title">安いときに、<br><span>まっすぐ。</span></h1><p class="hero-description">行き先は、いい値段に出会ってから。<br>日本の空港から、乗り継ぎなしの旅へ。</p><a class="hero-link" href="#deals">あなたの飛び頃を探す <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a><div class="hero-footnote"><span class="proof-mark" aria-hidden="true">✓</span>公式発表の出典・運賃の条件・確認日時を掲載</div></div>
+      <div class="hero-art" aria-label="行き先と出発地をつなぐ航空券のイラスト">
+        <div class="globe" aria-hidden="true"><i></i><i></i><i></i></div><div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div><div class="spark spark-one" aria-hidden="true">✦</div><div class="spark spark-two" aria-hidden="true">✦</div>
+        <div class="ticket"><div class="ticket-top"><span>YOUR NEXT TRIP</span><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 17.5 35 7 24.5 36l-6-12.5L4 17.5Z" fill="currentColor"/></svg></div><div class="ticket-route"><div><small>FROM</small><strong>JAPAN</strong><span>いつもの空港から</span></div><div class="ticket-connector" aria-hidden="true"><span></span>✈<span></span></div><div><small>TO</small><strong>どこ行く？</strong><span>まだ知らない街へ</span></div></div><div class="ticket-bottom"><div><small>FLIGHT</small><strong>乗り継ぎなし</strong></div><div class="barcode" aria-hidden="true"></div><div><small>TIMING</small><strong>いい値段の日</strong></div></div></div>
+        <div class="round-stamp" aria-hidden="true"><span>GOOD FARE</span><b>いい旅、<br>いい頃。</b><span>GOOD JOURNEY</span></div>
+        
+      </div>
+    </section>
+    <div class="shell"><div class="stat-strip" aria-label="収録情報の概要"><div><strong id="statFares">—</strong><span>運賃・セールの記録</span></div><div><strong id="statSources">—</strong><span>航空会社の公式チェック先</span></div><div><strong id="statOrigins">—</strong><span>記録の出発空港</span></div><div class="stat-note"><span class="outline-icon" aria-hidden="true">✓</span><span>告知価格を掲載<br><b>空席・購入総額は公式で確認</b></span></div></div></div>
+    <section class="section shell" id="deals" aria-labelledby="deals-title">
+      <div class="section-heading"><div><p class="eyebrow">FIND YOUR NEXT TRIP</p><h2 id="deals-title">いま、どこへ行こう。</h2></div><p class="section-intro">遠くも、近くも。<br>気になる条件から探せます。</p></div>
+      <div class="search-panel">
+        <div class="search-field"><label for="origin">出発空港</label><select id="origin"><option value="all">全国の空港</option></select></div>
+        <div class="search-field search-keyword"><label for="keyword">行き先・航空会社</label><div class="input-with-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input type="search" id="keyword" placeholder="ソウル、台北、Peachなど" autocomplete="off"></div></div>
+        <div class="search-field"><label for="budget">片道の告知価格</label><select id="budget"><option value="all">予算は決めない</option><option value="10000">1万円以下</option><option value="20000">2万円以下</option><option value="30000">3万円以下</option><option value="50000">5万円以下</option></select></div>
+        <button class="reset-button" id="resetFilters" aria-label="検索条件をリセット"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1.8 8M4 4v6h6"/></svg><span>リセット</span></button>
+      </div>
+      <div class="region-chips" id="regionFilters" aria-label="行き先の地域"><button class="chip active" data-region="all" aria-pressed="true">すべて</button><button class="chip" data-region="japan" aria-pressed="false">国内</button><button class="chip" data-region="korea" aria-pressed="false">韓国</button><button class="chip" data-region="taiwan" aria-pressed="false">台湾</button><button class="chip" data-region="china" aria-pressed="false">中国・香港</button><button class="chip" data-region="southeast-asia" aria-pressed="false">東南アジア</button><button class="chip" data-region="hawaii" aria-pressed="false">ハワイ</button><button class="chip" data-region="other" aria-pressed="false">ほかの国へ</button></div>
+      <div class="results-toolbar"><div class="view-tabs" id="viewTabs" aria-label="情報の種類"><button class="active" data-view="current" aria-pressed="true">最新の掲載情報 <span id="currentCount">0</span></button><button data-view="upcoming" aria-pressed="false">予告・開催条件あり</button><button data-view="history" aria-pressed="false">収録履歴</button><button data-view="saved" aria-pressed="false">保存 <span id="savedCount">0</span></button></div><label class="sort-label"><span class="sr-only">並び順</span><select id="sort"><option value="recommended">おすすめ順</option><option value="price">片道価格が安い順</option><option value="deadline">締切が近い順</option></select></label></div>
+      <div class="results-context"><p id="resultCount" aria-live="polite">情報を読み込んでいます</p><button id="clearHistoryMonth" class="text-button" hidden></button><p>予算の絞り込みは路線別の告知額が対象</p></div>
+      <div id="dealGrid" class="deal-grid"></div>
+      <div class="load-more-wrap"><button class="button button-outline" id="loadMore" hidden>もっと見る</button></div>
+      <div class="data-note"><span aria-hidden="true">i</span><p>価格・空席は変動します。税・手数料・荷物の条件は情報ごとに異なります。表示価格での購入を保証するものではありません。条件の詳細と最終金額は航空会社の公式ページでご確認ください。</p></div>
+      <noscript><div class="empty-state"><h3>検索にはJavaScriptが必要です</h3><p>収録した情報は <a href="feed.xml">RSS</a> からもご覧いただけます。</p></div></noscript>
+    </section>
+    <section class="history-section" id="history" aria-labelledby="history-title"><div class="shell">
+      <div class="section-heading"><div><p class="eyebrow">GOOD TIMING HAS A HISTORY</p><h2 id="history-title">次の飛び頃に、<br class="mobile-break">過去のヒントを。</h2></div><label class="year-label"><span class="sr-only">履歴の年</span><select id="historyYear"></select></label></div>
+      <div class="history-layout"><div class="calendar-panel"><div class="calendar-heading"><h3>セールが始まった月</h3><span>公式告知の開催実績</span></div><div class="month-grid" id="monthGrid"></div><p class="calendar-caption">件数はセール単位。同じセールの複数路線は1件として集計しています。</p></div><aside class="history-note"><span class="insight-icon" aria-hidden="true">◎</span><h3>「いつ買う？」にも、<br>根拠がほしい。</h3><p>販売時期と、安く飛べる搭乗期間。ふたつの記録を分けて蓄積しています。</p><p>いまは履歴を集めている段階です。価格予測は、十分なデータが集まり、精度を検証できてからお届けします。</p><a class="text-link" href="about.html#history-policy">履歴の見方を読む</a></aside></div>
+      <div class="history-records" id="historyRecords"></div>
+    </div></section>
+    <section class="section shell" id="sources" aria-labelledby="sources-title">
+      <div class="section-heading"><div><p class="eyebrow">GO STRAIGHT TO THE SOURCE</p><h2 id="sources-title">公式情報も、ひとまとめ。</h2></div><span class="count-label"><b id="sourceTotal">0</b>社のチェック先</span></div>
+      <p class="source-intro">国内の地方航空から海外の航空会社まで。気になる会社のセール・運賃ページを直接確認できます。</p>
+      <div class="source-toolbar"><div class="input-with-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input id="sourceSearch" type="search" placeholder="航空会社を検索" aria-label="公式情報源の航空会社を検索"></div><select id="sourceScope" aria-label="公式情報源の国内海外分類"><option value="all">国内・海外すべて</option><option value="domestic">国内の航空会社</option><option value="international">海外の航空会社</option></select><span id="sourceResultCount" aria-live="polite"></span></div>
+      <div class="source-grid" id="sourceGrid"></div><div class="load-more-wrap"><button class="button button-outline" id="moreSources" hidden>公式情報源をもっと見る</button></div>
+      <p class="fine-print">情報源の件数は、販売中のセール数や全路線の取得数ではありません。公式ページの一部は動的表示などにより内容を取得できていません。</p>
+    </section>
+    <section class="newsletter-section shell" id="updates"><div class="newsletter-inner"><div class="newsletter-plane" aria-hidden="true">✈</div><div><p class="eyebrow">DON’T MISS YOUR TIMING</p><h2>いい頃を、見逃さない。</h2><p>新着情報はRSSで。メール・LINEの通知は準備中です。</p></div><button class="button button-ink" data-subscribe>新着の受け取り方</button></div></section>
+  </main>
+  <footer class="site-footer shell"><div class="footer-top"><a class="brand footer-brand" href="./"><span>トビゴロ<small>TOBIGORO</small></span></a><p>いつもの空港から、<br>まだ知らない街へ。</p><nav aria-label="フッターナビゲーション"><a href="about.html">トビゴロについて</a><a href="about.html#editorial">情報の掲載方針</a><a href="privacy.html">プライバシー</a><a href="feed.xml">RSS</a></nav></div><div class="footer-bottom"><span>© <span id="copyrightYear">2026</span> TOBIGORO / MINA</span><span id="lastUpdated">掲載情報の確認日時は各カードに記載</span></div></footer>
+  <nav class="mobile-nav" aria-label="モバイルナビゲーション"><a href="#deals"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>探す</a><a href="#history"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 2v6M16 2v6M4 11h16"/></svg>履歴</a><a href="#sources"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v16H4zM14 4h6v16h-6zM7 8h1M7 12h1M17 8h1M17 12h1"/></svg>公式情報源</a><button id="mobileSaved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v19l-6-4-6 4Z"/></svg>保存</button></nav>
+  <dialog id="detailDialog" class="detail-dialog" aria-labelledby="detailTitle"><button class="dialog-close" id="closeDetail" aria-label="詳細を閉じる" autofocus>×</button><div id="detailBody"></div></dialog>
+  <dialog id="subscribeDialog" class="subscribe-dialog" aria-labelledby="subscribeTitle"><button class="dialog-close" id="closeSubscribe" aria-label="受け取り方法を閉じる" autofocus>×</button><p class="eyebrow">KEEP IN TOUCH</p><h2 id="subscribeTitle">新着情報を、あなたのペースで。</h2><p>RSSリーダーに登録すると、掲載された新着情報をまとめて確認できます。</p><div class="subscribe-options" id="subscribeOptions"></div><p class="fine-print">メール・LINEの受付はまだ開始していません。この画面ではメールアドレスなどの個人情報を収集しません。</p></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

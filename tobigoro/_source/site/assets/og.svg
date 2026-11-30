@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#1648e8"/>
+<g fill="none" stroke="#3562ed" stroke-width="2"><circle cx="1035" cy="327" r="220"/><circle cx="1035" cy="327" r="280"/><circle cx="1035" cy="327" r="340"/></g>
+<g transform="translate(58 41) scale(1.109375)"><path d="M11 27 53 12 39 53l-9-18Z" fill="#dfff5d"/><path d="m30 35 11-11" stroke="#1648e8" stroke-width="3" stroke-linecap="round"/></g>
+<g font-family="Noto Sans CJK JP, Hiragino Kaku Gothic ProN, sans-serif" font-weight="700">
+<text x="139" y="106" font-size="53" fill="white">トビゴロ</text><text x="142" y="130" font-size="14" fill="#b9ceff">TOBIGORO</text>
+<rect x="865" y="58" width="263" height="50" rx="25" fill="#dfff5d"/><text x="891" y="94" font-size="18" fill="#1648e8">NONSTOP FROM JAPAN</text>
+<path d="M72 157H1128" stroke="#5a7eef"/>
+<text x="70" y="285" font-size="83" fill="white">安いときに、</text><text x="69" y="415" font-size="102" fill="#dfff5d">まっすぐ。</text>
+<rect x="758" y="247" width="378" height="222" rx="24" fill="#1239bd"/><rect x="748" y="235" width="378" height="222" rx="20" fill="white"/>
+<g transform="translate(1048 248) scale(0.765625)"><path d="M11 27 53 12 39 53l-9-18Z" fill="#1648e8"/><path d="m30 35 11-11" stroke="white" stroke-width="3" stroke-linecap="round"/></g>
+<text x="777" y="276" font-size="17" fill="#1648e8">YOUR NEXT TRIP</text><text x="779" y="344" font-size="40" fill="#173170">JAPAN</text><text x="779" y="381" font-size="20" fill="#173170">いつもの空港から</text>
+<path d="M1009 250V445" stroke="#c5d1f1" stroke-width="2" stroke-dasharray="4 7"/><circle cx="1009" cy="234" r="10" fill="#1648e8"/><circle cx="1009" cy="457" r="10" fill="#1648e8"/>
+<text x="1031" y="333" font-size="17" fill="#1648e8">TO</text><text x="1031" y="391" font-size="43" fill="#173170">旅</text>
+<path d="M777 407H982" stroke="#d6e0f8"/><text x="778" y="437" font-size="17" fill="#1648e8">乗り継ぎなし</text>
+<rect x="1032" y="407" width="2" height="25" fill="#173170"/><rect x="1036" y="407" width="4" height="25" fill="#173170"/><rect x="1042" y="407" width="2" height="25" fill="#173170"/><rect x="1046" y="407" width="6" height="25" fill="#173170"/><rect x="1054" y="407" width="3" height="25" fill="#173170"/><rect x="1059" y="407" width="2" height="25" fill="#173170"/><rect x="1063" y="407" width="5" height="25" fill="#173170"/><rect x="1070" y="407" width="2" height="25" fill="#173170"/><rect x="1074" y="407" width="4" height="25" fill="#173170"/><rect x="1080" y="407" width="6" height="25" fill="#173170"/><rect x="1088" y="407" width="2" height="25" fill="#173170"/><rect x="1092" y="407" width="3" height="25" fill="#173170"/><rect x="1097" y="407" width="5" height="25" fill="#173170"/><rect x="1104" y="407" width="2" height="25" fill="#173170"/><rect x="1108" y="407" width="4" height="25" fill="#173170"/>
+<text x="74" y="553" font-size="31" fill="white">日本発の直行便セールと公式運賃</text><text x="78" y="589" font-size="15" fill="#b9ceff">GOOD FARE. GOOD JOURNEY.</text>
+</g></svg>

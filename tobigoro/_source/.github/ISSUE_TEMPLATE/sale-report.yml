@@ -1,0 +1,39 @@
+name: セール情報の追加・修正
+description: 航空会社などの公式情報と、追加・修正したい内容をお知らせください。
+title: "[セール情報] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        公式の出典を確認してから掲載します。予約番号、氏名、メールアドレスなどの個人情報は記載しないでください。
+  - type: input
+    id: source
+    attributes:
+      label: 公式ページのURL
+      description: 航空会社・空港などが公開している一次情報を記載してください。
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 追加・修正したい内容
+      description: 航空会社、発着空港、販売期間、搭乗期間、価格とその条件など。
+    validations:
+      required: true
+  - type: input
+    id: observed
+    attributes:
+      label: 確認した日時
+      placeholder: 2026-11-30 18時ごろ（日本時間）
+    validations:
+      required: true
+  - type: dropdown
+    id: verification
+    attributes:
+      label: どこまで確認できましたか
+      options:
+        - 公式のセール告知を確認した
+        - 具体的な日程と運賃を予約画面で確認した
+        - 期限終了・リンク切れ・表示内容の修正
+    validations:
+      required: true
