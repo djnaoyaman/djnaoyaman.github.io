@@ -205,6 +205,16 @@
       "sha256": "4fb1f9540a3dbd580496692a58605a64c76c473adf4f54e6d64ba7afce0bf83f",
       "method": "The Before We Eat 05-12 launch wordmark, with a transparent background used on both sites.",
       "asset_url": "https://djnaoyaman.github.io/beforeweeat/logo.webp"
+    },
+    {
+      "slug": "road-talk",
+      "name": "Road Talk｜ヒーロー、ひとり旅。",
+      "source_url": "https://djnaoyaman.github.io/bpc-site/",
+      "checked_at": "2026-12-03",
+      "file": "assets/world-logos/road-talk.svg",
+      "sha256": "3bfe46a2d6e18d0d27328f5627377d86c9a91358ab0ca81a26224b72fe6e7ee2",
+      "method": "Official Road Talk website SVG wordmark, copied without alteration.",
+      "asset_url": "https://djnaoyaman.github.io/bpc-site/assets/road-talk.svg"
     }
   ]
 }

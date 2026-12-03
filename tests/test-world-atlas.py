@@ -17,7 +17,8 @@ with sync_playwright() as p:
  context=browser.new_context(viewport={'width':1280,'height':900});context.route('**/*',serve);page=context.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
  page.goto(ORIGIN+'/');atlas=page.locator('.world-atlas');atlas.scroll_into_view_if_needed()
  assert page.locator('.world-node').count()==18
- assert [ORIGIN+x for x in page.locator('.world-node').evaluate_all('(els)=>els.map(e=>e.getAttribute("href"))')]==[x['item']['url'] for x in items]
+ assert [ORIGIN+x for x in page.locator('.world-node').evaluate_all('(els)=>els.map(e=>e.getAttribute("href"))')]==[x['item']['url'] for x in items[:18]]
+ assert page.locator('.world-directory a[href="/bpc-site/"]').count()==1
  expect(atlas).to_have_attribute('data-phase','complete',timeout=15000)
  assert page.locator('.world-edge').evaluate_all('(els)=>els.every(e=>getComputedStyle(e).strokeDasharray==="none")')
  (ROOT/'screenshots').mkdir(exist_ok=True)
@@ -55,7 +56,7 @@ with sync_playwright() as p:
    const r=els.map(e=>e.getBoundingClientRect());
    return r.every((a,i)=>r.slice(i+1).every(b=>a.right<=b.left||b.right<=a.left||a.bottom<=b.top||b.bottom<=a.top));
   }"""), (width,height,'label collision')
- page.locator('.world-node').last.focus();page.locator('.world-node').last.press('Enter');assert page.url==items[-1]['item']['url'];page.go_back()
+ page.locator('.world-node').last.focus();page.locator('.world-node').last.press('Enter');assert page.url==items[17]['item']['url'];page.go_back()
  page.goto(ORIGIN+'/?theme=music#worlds');page.locator('.world-node').first.focus();page.locator('.world-node').first.press('Enter');assert page.url==items[0]['item']['url'];page.go_back();assert page.locator('.project:visible').count()==4
  reduced=browser.new_context(reduced_motion='reduce',viewport={'width':1280,'height':900});reduced.route('**/*',serve);q=reduced.new_page();q.goto(ORIGIN+'/');assert q.locator('.world-atlas').get_attribute('data-phase')=='complete';assert not q.locator('.world-replay').is_visible();assert q.locator('.world-signature').evaluate('(e)=>getComputedStyle(e).opacity')=='1'
  (ROOT/'screenshots').mkdir(exist_ok=True)
@@ -94,7 +95,7 @@ with sync_playwright() as p:
  q.set_viewport_size({'width':390,'height':844});q.locator('.world-atlas').screenshot(path=str(ROOT/'screenshots/worlds-mobile.png'))
  q.set_viewport_size({'width':844,'height':390});q.locator('.world-atlas').screenshot(path=str(ROOT/'screenshots/worlds-landscape.png'))
  q.locator('.world-directory summary').click();assert q.locator('.world-directory li a').evaluate_all('(els)=>els.every(e=>e.getBoundingClientRect().height>=44)')
- nojs=browser.new_context(java_script_enabled=False);nojs.route('**/*',serve);n=nojs.new_page();n.goto(ORIGIN+'/');assert n.locator('.world-node').count()==18;n.set_viewport_size({'width':390,'height':844});n.locator('.world-atlas').screenshot(path=str(ROOT/'screenshots/worlds-nojs-mobile.png')); assert not n.locator('.world-replay').is_visible();n.locator('.world-directory summary').click();assert n.locator('.world-directory li a:visible').count()==18
+ nojs=browser.new_context(java_script_enabled=False);nojs.route('**/*',serve);n=nojs.new_page();n.goto(ORIGIN+'/');assert n.locator('.world-node').count()==18;n.set_viewport_size({'width':390,'height':844});n.locator('.world-atlas').screenshot(path=str(ROOT/'screenshots/worlds-nojs-mobile.png')); assert not n.locator('.world-replay').is_visible();n.locator('.world-directory summary').click();assert n.locator('.world-directory li a:visible').count()==19
  assert not errors,errors
  browser.close()
 print('PASS: 18 real WORLD links, sequence, replay, focus, offscreen/visibility pause, 7 sizes, 48px candidate circles/nearest-point cells and44px directory links, navigation/back, reduced motion, no-JS')
