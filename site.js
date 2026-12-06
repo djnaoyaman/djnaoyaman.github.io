@@ -19,7 +19,6 @@
       count.textContent = theme === 'all' ? `全${projects.length}サイト` : `${projects.length}サイト中${visible}サイトを表示`;
       count.setAttribute('aria-label', theme === 'all' ? `全${projects.length}件` : `${projects.length}件中${visible}件を表示`);
     };
-    // Counts come from the actual cards, so adding a work cannot leave stale badges.
     buttons.forEach(button => {
       button.querySelector('span').textContent = projects.filter(project => button.dataset.theme === 'all' || project.dataset.theme === button.dataset.theme).length;
       button.addEventListener('click', () => {
@@ -95,7 +94,6 @@
     shareButton.addEventListener('click', async () => {
       const ticket = shareOperation = ++operation;
       shareButton.disabled = true;
-      // Do not leave a previous success/error visible if this share is cancelled.
       clearTimeout(announcement);
       status.textContent = '';
       try {
