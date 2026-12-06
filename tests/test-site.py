@@ -36,7 +36,7 @@ with sync_playwright() as p:
     assert page.locator('.project:visible').count()==20
     page.locator('button[data-theme="explore"]').click()
     assert page.locator('.project:visible').count()==5
-    assert page.locator('#project-konokokinoko h3 a').get_attribute('href')=='https://konokokinoko.mossyelf3.chatgpt.site/'
+    assert page.locator('#project-konokokinoko h3 a').get_attribute('href')=='/konokokinoko/'
     page.locator('button[data-theme="expression"]').click()
     assert page.locator('.project:visible').count()==5
     assert page.locator('#project-road-talk h3 a').get_attribute('href')=='/bpc-site/'

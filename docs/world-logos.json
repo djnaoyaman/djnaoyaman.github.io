@@ -219,12 +219,12 @@
     {
       "slug": "konokokinoko",
       "name": "このこ、きのこ。",
-      "source_url": "https://konokokinoko.mossyelf3.chatgpt.site/",
+      "source_url": "https://djnaoyaman.github.io/konokokinoko/",
       "checked_at": "2026-12-06",
       "file": "assets/world-logos/konokokinoko-logo-06.png",
-      "sha256": "e98f163b138c80db63bbef368499d4b561f6feac81c94e3d709891bf3f07e26f",
-      "method": "Official 06 wordmark copied without alteration from the source Site.",
-      "asset_url": "https://konokokinoko.mossyelf3.chatgpt.site/assets/konokokinoko-logo-06.png"
+      "sha256": "42853e489ef45d7e718eefa354e96fb04ca3048c130af34a781a3ff025450b7b",
+      "method": "Official 06 artwork rendered from the published transparent logo. Lettering and composition kept.",
+      "asset_url": "https://djnaoyaman.github.io/konokokinoko/assets/konokokinoko-logo-transparent.svg"
     }
   ]
 }
