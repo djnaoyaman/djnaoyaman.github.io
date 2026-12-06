@@ -95,7 +95,7 @@ with sync_playwright() as p:
  q.set_viewport_size({'width':390,'height':844});q.locator('.world-atlas').screenshot(path=str(ROOT/'screenshots/worlds-mobile.png'))
  q.set_viewport_size({'width':844,'height':390});q.locator('.world-atlas').screenshot(path=str(ROOT/'screenshots/worlds-landscape.png'))
  q.locator('.world-directory summary').click();assert q.locator('.world-directory li a').evaluate_all('(els)=>els.every(e=>e.getBoundingClientRect().height>=44)')
- nojs=browser.new_context(java_script_enabled=False);nojs.route('**/*',serve);n=nojs.new_page();n.goto(ORIGIN+'/');assert n.locator('.world-node').count()==18;n.set_viewport_size({'width':390,'height':844});n.locator('.world-atlas').screenshot(path=str(ROOT/'screenshots/worlds-nojs-mobile.png')); assert not n.locator('.world-replay').is_visible();n.locator('.world-directory summary').click();assert n.locator('.world-directory li a:visible').count()==19
+ nojs=browser.new_context(java_script_enabled=False);nojs.route('**/*',serve);n=nojs.new_page();n.goto(ORIGIN+'/');assert n.locator('.world-node').count()==18;n.set_viewport_size({'width':390,'height':844});n.locator('.world-atlas').screenshot(path=str(ROOT/'screenshots/worlds-nojs-mobile.png')); assert not n.locator('.world-replay').is_visible();n.locator('.world-directory summary').click();assert n.locator('.world-directory li a:visible').count()==20
  assert not errors,errors
  browser.close()
 print('PASS: 18 real WORLD links, sequence, replay, focus, offscreen/visibility pause, 7 sizes, 48px candidate circles/nearest-point cells and44px directory links, navigation/back, reduced motion, no-JS')

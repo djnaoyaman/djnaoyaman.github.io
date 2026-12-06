@@ -33,7 +33,10 @@ with sync_playwright() as p:
     context.route('**/*',route)
     page=context.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
     page.goto(ORIGIN+'/?utm_source=test#projects')
-    assert page.locator('.project:visible').count()==19
+    assert page.locator('.project:visible').count()==20
+    page.locator('button[data-theme="explore"]').click()
+    assert page.locator('.project:visible').count()==5
+    assert page.locator('#project-konokokinoko h3 a').get_attribute('href')=='https://konokokinoko.mossyelf3.chatgpt.site/'
     page.locator('button[data-theme="expression"]').click()
     assert page.locator('.project:visible').count()==5
     assert page.locator('#project-road-talk h3 a').get_attribute('href')=='/bpc-site/'
@@ -49,9 +52,9 @@ with sync_playwright() as p:
     assert page.locator('#project-buncho-ureshi').is_visible()
     page.go_back();assert page.locator('button[data-theme="music"]').get_attribute('aria-pressed')=='true'
     page.reload();assert page.locator('.project:visible').count()==4
-    page.emulate_media(media='print');assert page.locator('.project:visible').count()==19
+    page.emulate_media(media='print');assert page.locator('.project:visible').count()==20
     page.emulate_media(media='screen')
-    page.goto(ORIGIN+'/?theme=%3Cscript%3E#projects');assert page.locator('.project:visible').count()==19
+    page.goto(ORIGIN+'/?theme=%3Cscript%3E#projects');assert page.locator('.project:visible').count()==20
     for width in [320,375,390,600,768,1280]:
         page.set_viewport_size({'width':width,'height':844})
         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),width
@@ -85,12 +88,12 @@ with sync_playwright() as p:
     for url in [ORIGIN+'/',ORIGIN+'/profile.html',ORIGIN+'/?theme=music#projects',ORIGIN+'/missing/']:
         a.goto(url);audit(a)
     nojs=browser.new_context(java_script_enabled=False);nojs.route('**/*',route)
-    q=nojs.new_page();q.goto(ORIGIN+'/?theme=music');assert q.locator('.project:visible').count()==19
+    q=nojs.new_page();q.goto(ORIGIN+'/?theme=music');assert q.locator('.project:visible').count()==20
     assert not q.locator('.project-filter').is_visible()
     # The displayed collection and machine-readable collection must agree.
     data=json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>',(ROOT/'index.html').read_text(),re.S)[1])
     items=data['@graph'][2]['mainEntity']['itemListElement']
-    assert len(items)==19
+    assert len(items)==20
     q.goto(ORIGIN+'/')
     assert [item['item']['name'] for item in items]==q.locator('#project-list h3').all_text_contents()
     for node in q.locator('[src],link[href]').all():

@@ -4,7 +4,7 @@
 
 - 正規URL: https://djnaoyaman.github.io/
 - 作者: MINA
-- 内容: 19のWORLD（Webサイト）を紹介するポートフォリオ。
+- 内容: 20のWORLD（Webサイト）を紹介するポートフォリオ。
 - 本サイトは各テーマへの入口です。個別の内容・出典・改訂情報はリンク先を参照してください。
 
 ## プロジェクト
@@ -24,6 +24,7 @@
 - [1minutes — ONE MINUTE FOREVER](https://djnaoyaman.github.io/1minutes/): 「60秒は、いつも同じ長さとは限らない。」待つ、集中する、記憶するなど、時間の感じ方を体験するWeb作品。
 - [Before We Eat](https://djnaoyaman.github.io/beforeweeat/): 動物のくらしを知り、お肉を一番おいしくいただく。畜産の記録、部位と栄養の図鑑、本格料理、学校や家庭で使える食育教材を掲載しています。
 - [Road Talk｜ヒーロー、ひとり旅。](https://djnaoyaman.github.io/bpc-site/): 旅先の光と影を描く連載漫画。バックパッカーのレンと街を巡り、物語に出てくる英会話を日本語訳と音声で楽しめます。
+- [このこ、きのこ。](https://konokokinoko.mossyelf3.chatgpt.site/): 野生のきのこを、かさの下から見つめる図鑑。日本と海外の実写、似たきのこの比較、出典付きの120本の短い読み物を楽しめます。
 
 - [OMOCHI TOUCH](https://djnaoyaman.github.io/omochi-touch/): 白いウェスティ、OMOCHIとつくるアート。写真と音楽を自由に重ねるインタラクティブな遊び場。
 
