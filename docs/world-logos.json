@@ -225,6 +225,17 @@
       "sha256": "42853e489ef45d7e718eefa354e96fb04ca3048c130af34a781a3ff025450b7b",
       "method": "Official 06 artwork rendered from the published transparent logo. Lettering and composition kept.",
       "asset_url": "https://djnaoyaman.github.io/konokokinoko/assets/konokokinoko-logo-transparent.svg"
+    },
+    {
+      "slug": "form_tone",
+      "name": "FORM / TONE",
+      "source_url": "https://djnaoyaman.github.io/form_tone/",
+      "checked_at": "2026-12-09",
+      "file": "assets/world-logos/formtone-09.png",
+      "sha256": "b43ac2dba752bb588c7b50967837fa5609627847a583d03209e4d8baf0c34f9a",
+      "method": "Unmodified FORM / TONE production PNG shared with the source-site build; original transparent pixels, lettering and proportions preserved.",
+      "asset_url": "https://djnaoyaman.github.io/form_tone/assets/formtone-09.png",
+      "publication_status": "Prepared with the source-site release; verify its GitHub Pages deployment before publishing this portal update."
     }
   ]
 }

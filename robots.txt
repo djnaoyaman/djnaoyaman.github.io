@@ -21,3 +21,4 @@ Sitemap: https://djnaoyaman.github.io/buncho-ureshi/sitemap.xml
 Sitemap: https://djnaoyaman.github.io/beforeweeat/sitemap.xml
 Sitemap: https://djnaoyaman.github.io/bpc-site/sitemap.xml
 Sitemap: https://djnaoyaman.github.io/konokokinoko/sitemap.xml
+Sitemap: https://djnaoyaman.github.io/form_tone/sitemap.xml

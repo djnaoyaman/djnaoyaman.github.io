@@ -1,6 +1,6 @@
 # WORLD list brand marks
 
-The 16 WORLD cards show each source site's actual brand mark, not Open Graph artwork or cropped social cards. `world-logos.json` records each source, method and output hash.
+The 21 WORLD cards show each source site's actual brand mark, not Open Graph artwork or cropped social cards. `world-logos.json` records each source, method and output hash.
 
 - Unmodified official SVGs: EXPRESSION,酸冷交代浴,OMOCHI TOUCH.
 - くらんぽ: unmodified owner-approved horizontal logo master (くら119%, bold-circle 鎌ぽ, no upper-left seal), identical to source-site PR12. Source-site publication was pending at integration; the square Apple icon is not used here.
@@ -29,3 +29,7 @@ The Buncho card alone uses isolated light-frame multiply blending with 1.035 pap
 ## 2026-11-14 addition
 
 The 17th WORLD is おもちの文鳥ぐらし, paired immediately after the Buncho encyclopedia. The game title PNG is copied byte-for-byte from public/game-art/game-title.png in the source repository. Original transparency and proportions are preserved.
+
+## 2026-12-09 addition
+
+FORM / TONE uses the unchanged transparent09 production PNG shared with its source-site build. No crop, recoloring or replacement lettering is applied. The source-site GitHub Pages release is verified before this reciprocal link is published.
