@@ -1,6 +1,6 @@
 # WORLD list brand marks
 
-The 21 WORLD cards show each source site's actual brand mark, not Open Graph artwork or cropped social cards. `world-logos.json` records each source, method and output hash.
+The 22 WORLD cards show each source site's actual brand mark, not Open Graph artwork or cropped social cards. `world-logos.json` records each source, method and output hash.
 
 - Unmodified official SVGs: EXPRESSION,酸冷交代浴,OMOCHI TOUCH.
 - くらんぽ: unmodified owner-approved horizontal logo master (くら119%, bold-circle 鎌ぽ, no upper-left seal), identical to source-site PR12. Source-site publication was pending at integration; the square Apple icon is not used here.
@@ -33,3 +33,7 @@ The 17th WORLD is おもちの文鳥ぐらし, paired immediately after the Bunc
 ## 2026-12-09 addition
 
 FORM / TONE uses the unchanged transparent09 production PNG shared with its source-site build. No crop, recoloring or replacement lettering is applied. The source-site GitHub Pages release is verified before this reciprocal link is published.
+
+## 2026-12-12 addition
+
+Keyboardinuts uses the official transparent production logo resized for the existing neutral frame. No crop or lettering changes.

@@ -4,7 +4,7 @@
 
 - 正規URL: https://djnaoyaman.github.io/
 - 作者: MINA
-- 内容: 21のWORLD（Webサイト）を紹介するポートフォリオ。
+- 内容: 22のWORLD（Webサイト）を紹介するポートフォリオ。
 - 本サイトは各テーマへの入口です。個別の内容・出典・改訂情報はリンク先を参照してください。
 
 ## プロジェクト
@@ -26,6 +26,7 @@
 - [Road Talk｜ヒーロー、ひとり旅。](https://djnaoyaman.github.io/bpc-site/): 旅先の光と影を描く連載漫画。バックパッカーのレンと街を巡り、物語に出てくる英会話を日本語訳と音声で楽しめます。
 - [このこ、きのこ。](https://djnaoyaman.github.io/konokokinoko/): 野生のきのこを、かさの下から見つめる図鑑。日本と海外の実写、似たきのこの比較、出典付きの120本の短い読み物を楽しめます。
 - [FORM / TONE](https://djnaoyaman.github.io/form_tone/): 音・かたち・数のつながりを、見て、触れて、聴く体験型の実験室。図形の角度を音に置き換え、比率や単位が生む不思議を確かめられます。
+- [すいのキーボードーナッツ](https://djnaoyaman.github.io/keyboardinuts/): ドーナッツ島で遊びながらキーボードの練習をするPCゲーム。都道府県、計算、漢字、魚、虫、鳥、植物の7コースを巡れます。
 
 - [OMOCHI TOUCH](https://djnaoyaman.github.io/omochi-touch/): 白いウェスティ、OMOCHIとつくるアート。写真と音楽を自由に重ねるインタラクティブな遊び場。
 

@@ -48,7 +48,8 @@ with sync_playwright() as p:
  portrait=re.search(rb'<svg[^>]*class="world-map world-portrait".*?</svg>',core[0],re.S)[0]
  assert sum(map(len,core))-len(portrait)<90000
  assert (ROOT/'assets/world-portrait-approved.svg').stat().st_size<16000
- assert sum(map(len,core))<100000
+ # 22nd world adds an accessible card, atlas entry and machine-readable metadata.
+ assert sum(map(len,core))<102400
  assert sum(len(gzip.compress(b,mtime=0)) for b in core)<35000
  # Inline scripts are really blocked by the shipped policy.
  page.evaluate("()=>{let s=document.createElement('script');s.textContent='window.untrustedRan=true';document.head.append(s)}")

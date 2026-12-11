@@ -236,6 +236,16 @@
       "method": "Unmodified FORM / TONE production PNG shared with the source-site build; original transparent pixels, lettering and proportions preserved.",
       "asset_url": "https://djnaoyaman.github.io/form_tone/assets/formtone-09.png",
       "publication_status": "Prepared with the source-site release; verify its GitHub Pages deployment before publishing this portal update."
+    },
+    {
+      "slug": "keyboardinuts",
+      "name": "すいのキーボードーナッツ",
+      "source_url": "https://djnaoyaman.github.io/keyboardinuts/",
+      "asset_url": "https://djnaoyaman.github.io/keyboardinuts/assets/approved-logo.png",
+      "checked_at": "2026-12-12",
+      "file": "assets/world-logos/keyboardinuts.webp",
+      "sha256": "4a17d36df9e2b021659f0d13890912004cd30a2adfa59cf188fb8d598cf28fc0",
+      "method": "Owner-approved production logo, converted from RGBA 1960×802 to a 650×266 transparent WebP with no crop, recoloring or lettering changes."
     }
   ]
 }
