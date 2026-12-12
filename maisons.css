@@ -54,6 +54,8 @@ a:focus-visible,button:focus-visible{outline-color:var(--ink)}
 .art-link .logo-design-lineage{--lw:170px}
 .art-link .logo-buncho-ureshi{--lw:180px;mix-blend-mode:normal;filter:none}
 #project-buncho-ureshi .art-link{isolation:isolate}
+
+.art-link .logo-jomon-yayoi{--lw:88px;--lh:88px}
 @media(forced-colors:active){.art-link .logo-buncho-ureshi{mix-blend-mode:normal;filter:none}}
 #project-design-lineage .lineage-title,#project-design-lineage .lineage-subtitle{display:block;white-space:nowrap}
 #project-design-lineage .lineage-subtitle{font-size:16px;margin-top:4px}

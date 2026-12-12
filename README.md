@@ -83,4 +83,4 @@ The read-only **Site update date** workflow verifies synchronization and capture
 
 ## 2026-12-12 — 縄文・弥生の教科書
 
-25番目のWORLDとして「自然・文化」へ追加。既存24作品の順序・本文・画像と、顔の49頂点・90本の線を維持し、既存のearBase点を作品の入口に変更しました。カード・一覧・JSON-LD・llms・件数と検査を同期しています。カード画像は今回指定された遮光器土偶の表紙02の公開OGPを無加工でコピーし、出典URLとSHA256を `docs/world-logos.json` に記録しました。元サイトへのリンクは `https://djnaoyaman.github.io/jomon-yayoi/` です。
+25番目のWORLDとして「自然・文化」へ追加。既存24作品の順序・本文・画像と、顔の49頂点・90本の線を維持し、既存のearBase点を作品の入口に変更しました。カード・一覧・JSON-LD・llms・件数と検査を同期しています。紹介カードには、教科書の記事ヘッダーで使っているピンクの土偶ロゴSVGを使用します。元の色・形・縦横比を維持し、出典URLとSHA256を `docs/world-logos.json` に記録しています。元サイトへのリンクは `https://djnaoyaman.github.io/jomon-yayoi/` です。
