@@ -248,6 +248,16 @@
       "method": "Owner-approved production logo, converted from RGBA 1960×802 to a 650×266 transparent WebP with no crop, recoloring or lettering changes."
     },
     {
+      "slug": "mosimo",
+      "name": "もしもの話",
+      "source_url": "https://djnaoyaman.github.io/mosimo/",
+      "asset_url": "https://djnaoyaman.github.io/mosimo/assets/favicon.svg",
+      "checked_at": "2026-12-12",
+      "file": "assets/world-logos/mosimo.svg",
+      "sha256": "f473fbf61f8c0040e49a0ddaf37a8fe254dae1f2e3dd831a380c898c66238e66",
+      "method": "Unmodified question-mark symbol from the source repository dist/assets/favicon.svg. Original circles, path, white question mark and yellow dot preserved."
+    },
+    {
       "slug": "djkiyo",
       "name": "DJ KIYO MIXTAPE ARCHIVE",
       "source_url": "https://djnaoyaman.github.io/djkiyo/",

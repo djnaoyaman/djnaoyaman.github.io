@@ -19,12 +19,12 @@ ag=a.findall('s:g',ns);cg=c.findall('s:g',ns)
 for x,y in zip(ag,cg):
  assert all(y.get(k)==v for k,v in x.attrib.items())
  assert y.get('aria-hidden')=='true'
-promoted=[('517','43'),('681','187'),('650','68'),('537','507'),('425','-25'),('688','269'),('560','391'),('385','266'),('663','-31')]
-assert len(ag[1])==35 and len(cg[1])==26
+promoted=[('517', '43'), ('681', '187'), ('650', '68'), ('537', '507'), ('425', '-25'), ('688', '269'), ('560', '391'), ('385', '266'), ('418', '67'),('663','-31')]
+assert len(ag[1])==35 and len(cg[1])==25
 original_support=[x for x in ag[1] if (x.get('cx'),x.get('cy'))not in promoted]
 for x,y in zip(original_support,cg[1]):assert x.attrib==y.attrib
 assert len({p.get('data-from') for p in c.findall('.//s:path',ns)}|{p.get('data-to') for p in c.findall('.//s:path',ns)})==49
-an=a.findall('s:a',ns);cn=c.findall('s:a',ns);assert len(an)==14 and len(cn)==23
+an=a.findall('s:a',ns);cn=c.findall('s:a',ns);assert len(an)==14 and len(cn)==24
 for i,(x,y) in enumerate(zip(an,cn)):
  assert x.get('href')==y.get('href') and x.get('aria-label')==y.get('aria-label')
  assert y.get('data-index')==str(i)
@@ -48,10 +48,10 @@ assert extra.find('s:text',ns).text=='17'
 extra=cn[17];assert extra.get('href')=='/beforeweeat/' and extra.get('data-index')=='17'
 ep=extra.find('s:circle[@class="world-point"]',ns);assert (ep.get('cx'),ep.get('cy'),ep.get('r'))==('537','507','4.2')
 assert extra.find('s:text',ns).text=='18'
-for i,href,x,y in [(18,'/bpc-site/','425','-25'),(19,'/konokokinoko/','688','269'),(20,'https://djnaoyaman.github.io/form_tone/','560','391'),(21,'/keyboardinuts/','385','266'),(22,'/djkiyo/','663','-31')]:
+for i,href,x,y in [(18, '/bpc-site/', '425', '-25'), (19, '/konokokinoko/', '688', '269'), (20, 'https://djnaoyaman.github.io/form_tone/', '560', '391'), (21, '/keyboardinuts/', '385', '266'), (22, '/mosimo/', '418', '67'),(23,'/djkiyo/','663','-31')]:
  extra=cn[i];assert extra.get('href')==href and extra.get('data-index')==str(i)
  ep=extra.find('s:circle[@class="world-point"]',ns);assert (ep.get('cx'),ep.get('cy'),ep.get('r'))==(x,y,'4.2')
  assert extra.find('s:text',ns).text==str(i+1)
 assert not c.findall('.//s:image',ns) and not c.findall('.//s:polygon',ns)
 assert c.find('s:g[@class="world-edges"]',ns).get('fill')=='none'
-print('PASS: approved wireframe digest,49 vertices/90 edges,26 support points,original14 links unchanged plus nine existing points promoted to15th–23rd links/numbers/full accessible labels/MINA signature; geometry preserved; no tonal fills or raster')
+print('PASS: approved wireframe digest,49 vertices/90 edges,25 support points,original14 links unchanged plus 10 existing points promoted to15th–24th links/numbers/full accessible labels/MINA signature; geometry preserved; no tonal fills or raster')
