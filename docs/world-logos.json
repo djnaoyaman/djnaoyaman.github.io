@@ -246,6 +246,17 @@
       "file": "assets/world-logos/keyboardinuts.webp",
       "sha256": "4a17d36df9e2b021659f0d13890912004cd30a2adfa59cf188fb8d598cf28fc0",
       "method": "Owner-approved production logo, converted from RGBA 1960×802 to a 650×266 transparent WebP with no crop, recoloring or lettering changes."
+    },
+    {
+      "slug": "djkiyo",
+      "name": "DJ KIYO MIXTAPE ARCHIVE",
+      "source_url": "https://djnaoyaman.github.io/djkiyo/",
+      "asset_url": "https://djnaoyaman.github.io/djkiyo/assets/brand/kiyo-horizontal-black-transparent.svg",
+      "checked_at": "2026-12-12",
+      "file": "assets/world-logos/djkiyo.svg",
+      "sha256": "60d21c767d8d7eefff0e6835caacdc8e40f98191804c1a3e06de1260b2ccf592",
+      "method": "Unmodified owner-approved C / Editorial horizontal black production SVG from the source-site build. Original outlined lettering, transparent background and proportions preserved.",
+      "publication_status": "Prepared with the source-site release; verify its GitHub Pages deployment before publishing this portal update."
     }
   ]
 }
