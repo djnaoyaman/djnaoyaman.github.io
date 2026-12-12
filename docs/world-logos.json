@@ -267,6 +267,18 @@
       "sha256": "60d21c767d8d7eefff0e6835caacdc8e40f98191804c1a3e06de1260b2ccf592",
       "method": "Unmodified owner-approved C / Editorial horizontal black production SVG from the source-site build. Original outlined lettering, transparent background and proportions preserved.",
       "publication_status": "Prepared with the source-site release; verify its GitHub Pages deployment before publishing this portal update."
+    },
+    {
+      "slug": "jomon-yayoi",
+      "name": "縄文・弥生の教科書",
+      "source_url": "https://djnaoyaman.github.io/jomon-yayoi/",
+      "asset_url": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/home-cover-02.png",
+      "checked_at": "2026-12-12",
+      "file": "assets/world-logos/jomon-yayoi.png",
+      "sha256": "3ec701322f8d55762a3394ea6a08d9ac11c9a596d265522774f8d14f26bf3d1f",
+      "method": "Existing complete cover 02 Open Graph PNG, copied byte-for-byte from the published source-site artwork. No crop, recoloring, rescaling or replacement lettering. This source-site cover is the sole exception to the logo-only card policy.",
+      "width": 1200,
+      "height": 630
     }
   ]
 }
