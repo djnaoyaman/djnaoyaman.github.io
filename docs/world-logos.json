@@ -256,6 +256,17 @@
       "file": "assets/world-logos/mosimo.svg",
       "sha256": "f473fbf61f8c0040e49a0ddaf37a8fe254dae1f2e3dd831a380c898c66238e66",
       "method": "Unmodified question-mark symbol from the source repository dist/assets/favicon.svg. Original circles, path, white question mark and yellow dot preserved."
+    },
+    {
+      "slug": "djkiyo",
+      "name": "DJ KIYO MIXTAPE ARCHIVE",
+      "source_url": "https://djnaoyaman.github.io/djkiyo/",
+      "asset_url": "https://djnaoyaman.github.io/djkiyo/assets/brand/kiyo-horizontal-black-transparent.svg",
+      "checked_at": "2026-12-12",
+      "file": "assets/world-logos/djkiyo.svg",
+      "sha256": "60d21c767d8d7eefff0e6835caacdc8e40f98191804c1a3e06de1260b2ccf592",
+      "method": "Unmodified owner-approved C / Editorial horizontal black production SVG from the source-site build. Original outlined lettering, transparent background and proportions preserved.",
+      "publication_status": "Prepared with the source-site release; verify its GitHub Pages deployment before publishing this portal update."
     }
   ]
 }

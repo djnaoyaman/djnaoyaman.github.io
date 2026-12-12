@@ -24,3 +24,4 @@ Sitemap: https://djnaoyaman.github.io/konokokinoko/sitemap.xml
 Sitemap: https://djnaoyaman.github.io/form_tone/sitemap.xml
 Sitemap: https://djnaoyaman.github.io/keyboardinuts/sitemap.xml
 Sitemap: https://djnaoyaman.github.io/mosimo/sitemap.xml
+Sitemap: https://djnaoyaman.github.io/djkiyo/sitemap.xml

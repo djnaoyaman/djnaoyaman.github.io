@@ -1,6 +1,6 @@
 # WORLD list brand marks
 
-The 23 WORLD cards show each source site's actual brand mark, not Open Graph artwork or cropped social cards. `world-logos.json` records each source, method and output hash.
+The 24 WORLD cards show each source site's actual brand mark, not Open Graph artwork or cropped social cards. `world-logos.json` records each source, method and output hash.
 
 - Unmodified official SVGs: EXPRESSION,酸冷交代浴,OMOCHI TOUCH.
 - くらんぽ: unmodified owner-approved horizontal logo master (くら119%, bold-circle 鎌ぽ, no upper-left seal), identical to source-site PR12. Source-site publication was pending at integration; the square Apple icon is not used here.
@@ -41,3 +41,7 @@ Keyboardinuts uses the official transparent production logo resized for the exis
 ## 2026-12-12 — もしもの話
 
 The question-mark symbol is copied byte-for-byte from the source site’s favicon.svg. Original geometry, colours and proportions are preserved on the existing neutral frame.
+
+## 2026-12-12 — DJ KIYO MIXTAPE ARCHIVE
+
+The 24th WORLD uses the unchanged owner-approved C / Editorial horizontal black production SVG shared with the source-site build. Outlined letterforms, transparency and proportions are preserved. No Open Graph crop or replacement lettering is used.
