@@ -56,7 +56,7 @@ for filename in ['index.html','404.html']:
 manifest=json.loads((ROOT/'site.webmanifest').read_text())
 robots=(ROOT/'robots.txt').read_text()
 sitemaps={line.split(': ',1)[1] for line in robots.splitlines() if line.startswith('Sitemap: ')}
-expected_sitemaps={'https://djnaoyaman.github.io/sitemap.xml'} | {(item['item']['url'].removesuffix('game/') if item['item']['url'].endswith('/buncho-ureshi/game/') else item['item']['url'])+'sitemap.xml' for item in items if item['item']['url']!='https://djnaoyaman.github.io/keyboardinuts/'}
+expected_sitemaps={'https://djnaoyaman.github.io/sitemap.xml'} | {(item['item']['url'].removesuffix('game/') if item['item']['url'].endswith('/buncho-ureshi/game/') else item['item']['url'])+'sitemap.xml' for item in items}
 assert sitemaps==expected_sitemaps, 'Root robots.txt must advertise every public project sitemap'
 assert 'Disallow: /MINERALion/' in robots and 'yoshida-farmer' not in robots
 for icon in manifest['icons']:
