@@ -279,6 +279,18 @@
       "method": "Existing adopted dogu logo from the textbook article header, copied byte-for-byte as a transparent vector SVG; original colour, outline and proportions preserved.",
       "width": 180,
       "height": 180
+    },
+    {
+      "slug": "kpp",
+      "name": "きゃりーぱみゅぱみゅ衣装研究",
+      "source_url": "https://djnaoyaman.github.io/kpp/",
+      "asset_url": "https://djnaoyaman.github.io/kpp/assets/kpp-01.png",
+      "checked_at": "2026-12-20",
+      "file": "assets/world-logos/kpp.png",
+      "sha256": "07df112b0b27c9f86e4687cf9e4e7b6124943c7d8bf93d831c1bf83708d8e83c",
+      "method": "Owner-approved 01 balloon mark. Unmodified copy of the 454×259 PNG used in the costume archive header, including its white background and lettering.",
+      "width": 454,
+      "height": 259
     }
   ]
 }

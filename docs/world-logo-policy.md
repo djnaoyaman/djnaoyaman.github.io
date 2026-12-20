@@ -1,6 +1,6 @@
 # WORLD list brand marks
 
-The 25 WORLD cards show each source site's actual brand mark. `world-logos.json` records each source, method and output hash.
+The 26 WORLD cards show each source site's actual brand mark. `world-logos.json` records each source, method and output hash.
 
 - Unmodified official SVGs: EXPRESSION,酸冷交代浴,OMOCHI TOUCH.
 - くらんぽ: unmodified owner-approved horizontal logo master (くら119%, bold-circle 鎌ぽ, no upper-left seal), identical to source-site PR12. Source-site publication was pending at integration; the square Apple icon is not used here.
@@ -49,3 +49,7 @@ The 24th WORLD uses the unchanged owner-approved C / Editorial horizontal black 
 ## 2026-12-12 — 縄文・弥生の教科書
 
 The 25th WORLD uses the existing pink dogu logo from the textbook's article header, following the user's instruction to use the logo for the link from MINA. The transparent 180×180 SVG is copied byte-for-byte from `https://djnaoyaman.github.io/jomon-yayoi/assets/icons/mina-dogu.svg` to `assets/world-logos/jomon-yayoi.svg`. Its #FF49C6 colour, outline, proportions and built-in clear space are preserved. It is displayed at up to 88×88px inside the existing neutral frame. The card's existing heading supplies the site name. The previously used cover PNG is no longer referenced by the card.
+
+## 2026-12-20 — きゃりーぱみゅぱみゅ衣装研究
+
+The 26th WORLD uses the owner-approved 01 balloon mark from https://djnaoyaman.github.io/kpp/assets/kpp-01.png. The 454×259 PNG is copied byte for byte to assets/world-logos/kpp.png and shown on white, matching its paper colour. Its proportions, lettering and colours remain intact.
