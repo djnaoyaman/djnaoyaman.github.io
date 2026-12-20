@@ -29,6 +29,16 @@ with sync_playwright() as p:
    assert fh==(120 if width<=700 else 140),(width,i,fh)
    assert h<=82 if width<=700 else h<=93,(width,i,h)
    assert q.evaluate('document.documentElement.scrollWidth<=innerWidth')
+   if 'logo-kpp' in logo.get_attribute('class').split():
+    paper=logos.nth(i-1).evaluate("e=>getComputedStyle(e.closest('.art-link')).backgroundColor")
+    assert logo.evaluate("e=>getComputedStyle(e.closest('.art-link')).backgroundColor")==paper
+    assert 'kpp-outline.svg' in logo.evaluate("e=>getComputedStyle(e).maskImage")
+    shot=Image.open(io.BytesIO(logo.locator('..').screenshot())).convert('RGB')
+    # Top left of the PNG must blend with the paper. Its bright yellow centre stays visible.
+    corner=shot.getpixel((3,3))
+    assert all(abs(a-b)<=2 for a,b in zip(corner,shot.getpixel((round(x-fx+3),round(y-fy+3))))),(width,corner)
+    r,g,blue=shot.getpixel((round(x-fx+w*.48),round(y-fy+h*.4)))
+    assert r>190 and g>155 and blue<160,(width,r,g,blue)
    if width in (390,1280):
     tile=Image.open(io.BytesIO(logo.locator('..').screenshot())).convert('RGB');tile.thumbnail((380,160))
     canvas=Image.new('RGB',(400,190),'#f7f6f2');canvas.paste(tile,((400-tile.width)//2,10));ImageDraw.Draw(canvas).text((16,170),f'{i+1:02d} '+logo.get_attribute('class').split()[-1],fill='#262720');tiles.append(canvas)

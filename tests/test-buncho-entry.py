@@ -16,10 +16,10 @@ assert transparent.size==original.size==(1120,645)
 assert transparent.convert('RGB').tobytes()==original.tobytes(),'Original logo RGB must remain exact'
 alpha=transparent.getchannel('A');assert alpha.getextrema()==(0,255)
 assert sum(value==0 for value in alpha.getdata())/(1120*645)>.75
-assert transparent.getpixel((790,100))[3]==265,'White bird must remain opaque'
+assert transparent.getpixel((790,100))[3]==255,'White bird must remain opaque'
 assert all(v==0 for box in [(0,0,1120,1),(0,644,1120,645),(0,0,1,645),(1119,0,1120,645)] for v in alpha.crop(box).getdata())
 report['alpha_and_original_rgb']='pass'
-assert '/maisons.css?v=20261220-kpp-01' in (R/'index.html').read_text(),'Returning visitors must request the current stylesheet'
+assert '/maisons.css?v=20261220-kpp-02' in (R/'index.html').read_text(),'Returning visitors must request the current stylesheet'
 
 def read(url):
  with urllib.request.urlopen(urllib.request.Request(url,headers={'Cache-Control':'no-cache'}),timeout=25) as response:return response.status,response.read()
