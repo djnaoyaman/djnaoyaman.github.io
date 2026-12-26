@@ -134,7 +134,7 @@ dialog .row-btn{width:100%;margin-top:9px}
 @media(max-width:375px){.identity>.pixel{width:28px}.hud-btn,.hud-btn.only{width:32px;height:34px}.navs{gap:3px}.mode{gap:11px;padding-inline:10px}.hud-in{padding-inline:6px}.level small{font-size:13px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
 .bt{--key:clamp(38px,min(5.1vw,6.1vh),57px);container-type:inline-size}
-.stage:before,.bt-scene{background-image:url("stadium.png")}
+:root{--stadium:url("stadium.png")}.stage:before,.bt-scene{background-image:var(--stadium)}
 .bt-scene{position:relative;background-position:center 63%;background-size:100% 125%;background-repeat:no-repeat;height:clamp(136px,23vh,233px);border:3px solid #041228;outline:2px solid #4593cf;border-radius:5px;overflow:hidden;image-rendering:auto}
 .bt-score{display:flex;align-items:center;justify-content:space-between;position:absolute;left:12px;right:12px;top:10px;z-index:1}
 .bt-score>div,.bt-combo{border-radius:5px;border:2px solid #06132a;background:#031532e8;padding:4px 14px;display:flex;align-items:center;gap:6px;box-shadow:0 2px #060a1b}

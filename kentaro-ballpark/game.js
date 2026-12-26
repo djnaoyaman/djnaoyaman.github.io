@@ -37,7 +37,8 @@ let section='home',i=0,level=0,engine=null,toastId,recordTab=0,recordMode=state.
 function toast(s){clearTimeout(toastId);$('#toast').textContent=s;toastId=setTimeout(()=>$('#toast').textContent='',2300)}
 const songs={home:'プレイボール！',bat:'虎の打席',field:'まかせろ、守備陣！',code:'作戦タイム',win:'スタンドの大歓声'};
 let ctx,bgm,meter,samples,meterTimer,currentSong='',muted=false;
-const scene=()=>section==='result'?'win':section==='play'?['bat','field','code'][i]:'home';
+let quizSong='home',quiz;
+const scene=()=>section==='quiz'?quizSong:section==='result'?'win':section==='play'?['bat','field','code'][i]:'home';
 function announce(){
  const label=$('#bgm-label'),meterText=$('#song-title');
  const status=!state.music?'BGM オフ':currentSong?'BGM　'+songs[currentSong]:'最初のキー操作で音楽スタート';
@@ -113,10 +114,20 @@ function cleanup(){
  window.scrollTo(0,0);game.focus({preventScroll:true});
 }
 const stars=n=>`<span class="stars" aria-label="星${n}個">${[0,1,2].map(j=>'<span class="'+(j<n?'':'off')+'">'+Art('star')+'</span>').join('')}</span>`;
+function quizInfo(){
+ quiz??=QuizLeague.create({state,save,header,home,game,show,fx,popup,song(t){quizSong=t;syncSound()}});
+ return quiz
+}
+function openQuiz(which){
+ cleanup();section='quiz';quizInfo().lobby(which)
+}
 function home(){
  cleanup();section='home';
  game.innerHTML=`<div class="home"><h1 class="art">${cover}${[[12,25],[36,42],[43,71],[69,11],[83,75],[6,63],[61,43],[55,81]].map(([x,y],j)=>`<i class="spark" style="left:${x}%;top:${y}%;--delay:${j*.47}s"></i>`).join('')}</h1>
- <section class="deck"><h2>モードをえらぼう！</h2><div class="options">${modes.map((m,j)=>`<button class="mode ${m.color}" data-a="mode" data-n="${j}">${Art(m.icon)}<span class="mode-copy"><b>${m.name}</b><small>${m.sub}</small></span></button>`).join('')}</div>
+ <section class="deck"><h2>モードをえらぼう！</h2><div class="options">${modes.map((m,j)=>`<button class="mode ${m.color}" data-a="mode" data-n="${j}">${Art(m.icon)}<span class="mode-copy"><b>${m.name}</b><small>${m.sub}</small></span></button>`).join('')}
+ <button class="mode plum" data-a="league">${Art('tiger')}<span class="mode-copy"><b>球団対決</b><small>阪神で日本一へ！</small></span></button>
+ <button class="mode mint" data-a="practice">${Art('cup')}<span class="mode-copy"><b>学習クイズ</b><small>漢字・地図・国旗</small></span></button>
+ </div>
  <div class="keytip"><span>PC専用</span><kbd>←</kbd><kbd>→</kbd>えらぶ <kbd>Enter</kbd>決定<small id="bgm-label"></small></div></section></div>`
  syncSound()
 }
@@ -180,11 +191,13 @@ function profile(){
  popup('けんたろうの選手データ',`<h3>レベル ${Math.floor(state.xp/100)+1}　次まであと ${100-state.xp%100} XP</h3><p>合計 ${state.xp} XP　遊んだ回数 ${state.plays} 回</p>${modes.map((m,j)=>{
  const count=m.items.filter((_,k)=>state.records[recordKey(j,k,'roma')]||state.records[recordKey(j,k,'kana')]).length;
  return `<div class="record-line">${Art(m.icon)}<span>${m.name}</span><b>${count} / ${m.items.length} クリア</b></div>`
- }).join('')}<p class="note">練習で10 XP、試合やステージクリアで20〜40 XP。100 XPごとにレベルアップ！</p><button class="row-btn" data-a="prizes">アイコンを着せ替える</button>`)
+ }).join('')}${quizInfo().summary()}<p class="note">学習クイズでも経験値がたまるよ。100 XPごとにレベルアップ！</p><button class="row-btn" data-a="prizes">アイコンを着せ替える</button>`)
 }
 function records(){
  const m=modes[recordTab];
- popup('記録帳',options('tab',[[0,'打撃'],[1,'キー操作'],[2,'作戦']],recordTab)+(recordTab===0?'<br>'+options('rtype',[['roma','ローマ字'],['kana','JISかな']],recordMode):'')+m.items.map((x,j)=>{
+ const tabs=options('tab',[[0,'打撃'],[1,'キー操作'],[2,'作戦'],[3,'球団対決']],recordTab);
+ if(recordTab===3)return popup('記録帳',tabs+quizInfo().record());
+ popup('記録帳',tabs+(recordTab===0?'<br>'+options('rtype',[['roma','ローマ字'],['kana','JISかな']],recordMode):'')+m.items.map((x,j)=>{
  const best=state.records[recordKey(recordTab,j,recordMode)];
  return `<div class="record-line"><span>${x.name}</span><span>${best?'<b>'+best.score+'</b>'+(recordTab===0?'点 <small>'+best.speed+'打/分</small>':''):'—'}</span>${stars(best?.stars||0)}</div>`
  }).join('')+`<p class="note">${recordTab===0?'9球の試合の最高得点、最高の速さ、星の最高数を別々に記録。速さは正しく打ったキーの数を1分あたりに直したものだよ。':'最高スコアと星の最高数を記録。'}${local?'このブラウザだけに保存されるよ。':'このブラウザでは保存できません。'}</p>`)
@@ -206,12 +219,14 @@ modal.addEventListener('input',e=>{
 });
 function help(){
  popup('遊び方',`<p>パソコン専用だよ。画面のキーはお手本。手元のキーボードを使ってね。</p>
+ <h3>球団対決で日本一をめざそう</h3><p>阪神の選手になって、11球団とクイズで対決。相手を矢印で選び、Enter で試合開始。「打撃ミックス」では3・6・9回がタイピングの打席に変わるよ。打ち方はタイピングと共通。3回ミスすると三振。1回に1問、正解で1点、3問連続正解ごとに2点。9回で同点なら、延長の1問で正解したら勝ち、まちがえたら負け。11球団すべてに勝つと巨人との決勝だよ。</p>
+ <h3>学習クイズで特訓</h3><p>数字の 1 〜 4 で答え、Enter で次へ。漢字は「読みを打つ」も選べるよ。地図は北が上で、縮尺は一つずつちがうよ。国旗は最初の24か国と発展の48か国。まちがえた問題は「まちがい直し」で練習しよう。</p>
  <h3>タイピングで打とう</h3><p>「打ち方」と「表示する文字」を選ぼう。どちらの打ち方でも、ひらがなかカタカナで表示されるよ。黄色のキーが次に押す場所だよ。1語で1打席。正しく打てば二塁打、ミスしても最後まで打つとヒット。ミスなしで3打席続けるたびにホームラン！ 9球で8点以上取ると、雷チームに勝てるよ。</p>
  <p>日本語入力はオフにしてね。「し」は shi でも si でもOK。最後の「ん」は nn または n のあと Enter。JISかなでは「が」は「か」「゛」の2回、小さい文字は Shift を押しながら打つよ。</p>
  <h3>キー操作で守ろう</h3><p>矢印で動き、スペースでキャッチ。4面からは文字の修正やコピーに挑戦。コピーした文字はゲームの中でだけ使うよ。</p>
  <h3>プログラミングで走ろう</h3><p>数字キーで命令を並べて Enter で実行。次の塁にボールがあれば「すべる」、なければ「走る」。困ったら H でヒントを見よう。</p>
  <h3>記録とチケット</h3><p>3球の練習と特打ちでは経験値がもらえるよ。試合やステージをクリアすると、チケットを集めてアイコンと交換できるよ。</p>
- <p class="note">Esc でもどる。メニューは矢印キーで選び、Enter で決定。設定を選ぶときは Tab で移動。記録はこのブラウザだけに保存されます。阪神を応援する個人制作の非公式ゲームです。</p>
+ <p class="note">Esc でもどる。メニューは矢印キーで選び、Enter で決定。設定を選ぶときは Tab で移動。記録はこのブラウザだけに保存されます。阪神を応援する個人制作の非公式ゲームです。</p><p class="note">地図　国土地理院「地球地図日本」を加工（一部の島を省略）<br>国旗　flag-icons © Panayiotis Lipiridis（MIT）<br>出題範囲の参考　文部科学省「小学校学習指導要領」</p>
  ${location.protocol==='https:'||location.protocol==='http:'?'<button class="row-btn" data-a="offline">オフライン版をPCに保存</button>':''}<button class="row-btn" data-a="close">とじる</button>`)
 }
 async function offline(button){
@@ -236,11 +251,15 @@ function leave(){
  else if(section==='result')levels(i);else if(section==='levels')home()
 }
 document.addEventListener('click',e=>{
+ const quizButton=e.target.closest('[data-q]');
+ if(quizButton&&section==='quiz'&&!modal.open){if(!quizButton.disabled)quiz.click(quizButton.dataset.q,quizButton.dataset.v);return}
  const el=e.target.closest('[data-a]');if(!el||el.disabled)return;
  const {a,v}=el.dataset,n=Number(el.dataset.n);
  if(e.detail)el.blur();
  if(!['audio','music'].includes(a))fx('click');
  switch(a){
+ case 'league':case 'practice':openQuiz(a);break;
+ case 'quizreturn':close();quiz.returnTo();break;
  case 'mode':levels(n);break;
  case 'levels':levels(i);break;
  case 'leave':leave();break;
@@ -260,7 +279,7 @@ document.addEventListener('click',e=>{
  case 'audio':case 'music':
  state[a]=v==='true';unlock();syncSound();if(a==='audio')fx('click');save();header();settings();
  modal.querySelector('[data-a="'+a+'"][aria-pressed="true"]').focus({preventScroll:true});break;
- case 'record':recordTab=section==='home'?0:i;recordMode=state.mode;records();break;
+ case 'record':recordTab=section==='quiz'?3:section==='home'?0:i;recordMode=state.mode;records();break;
  case 'tab':recordTab=Number(v);records();break;
  case 'rtype':recordMode=v;records();break;
  case 'offline':offline(el);break;
@@ -269,6 +288,7 @@ document.addEventListener('click',e=>{
 modal.addEventListener('click',e=>{if(e.target===modal)close()});
 document.addEventListener('keydown',e=>{
  if(modal.open)return;
+ if(section==='quiz'){if(quiz.key(e))e.preventDefault();return}
  if(section==='home'&&e.key===' '&&!e.target.closest?.('button')){e.preventDefault();return}
  if(e.key==='Escape'){e.preventDefault();if(!e.repeat)leave();return}
  const isButton=e.target.closest?.('button[data-a]');
