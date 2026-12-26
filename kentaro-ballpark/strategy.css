@@ -1,0 +1,146 @@
+/* Scoped styles for the running playbook. */
+.st-wrap {
+  --st-gold: #ffda32;
+  --st-ice: #75eaff;
+  --st-ink: #071731;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.4;
+  color: white;
+  display:grid;
+  grid-template-columns: 45fr 55fr;
+  gap:clamp(12px,2vw,24px);
+  width:100%;
+  max-width:960px;
+  margin:0 auto;
+  text-align:left;
+  letter-spacing:normal;
+  container-type: inline-size;
+}
+.st-wrap *, .st-wrap *::before, .st-wrap *::after {box-sizing:border-box}
+.st-wrap .st-left, .st-wrap .st-right {
+  min-width:0;
+  padding:0;margin:0;
+  display:flex;
+  flex-direction:column;
+  background:none;
+  border:0;
+  box-shadow:none;
+}
+.st-wrap .st-title,.st-wrap .st-row,.st-wrap .st-head>div,.st-wrap .st-rule,.st-wrap .st-rule>span {
+  display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;
+}
+.st-wrap .st-title {color:var(--st-gold);font-size:clamp(18px,2vw,23px);font-weight:900}
+.st-wrap .st-test {font-size:14px;color:var(--st-ice)}
+.st-wrap .st-task {font-size:16px;margin:4px 0 10px;line-height:1.45}
+.st-wrap .st-frame {
+  width:100%; border:3px solid #04132c;outline:2px solid #448aba;
+  border-radius:5px;overflow:hidden;background:#0e8659;
+}
+.st-wrap .st-map {display:block;width:100%;height:auto}
+.st-wrap .st-map text {font-family:inherit}
+.st-wrap .st-map .st-move {transition:transform .46s cubic-bezier(.26,.08,.36,1)}
+.st-wrap .st-map .st-move .st-motion {transition:transform .14s ease}
+.st-wrap .st-rule {justify-content:center;gap:16px;min-height:39px;font-size:15px}
+.st-wrap .st-rule>span {gap:4px}
+.st-wrap .st-rule svg {width:22px;height:22px}
+.st-wrap .st-call {
+  display:flex;align-items:center;
+  padding:9px 12px;min-height:62px;flex:1 0 auto;
+  color:white;background:#173866;border-left:4px solid #65e3ff;
+  font-size:15px;line-height:1.5;overflow-wrap:anywhere;text-align:left;
+}
+.st-wrap .st-call[data-kind="miss"]{border-color:#ff8c7d;background:#542633}
+.st-wrap .st-call[data-kind="good"]{border-color:#86ff94;background:#0c503c}
+.st-wrap .st-call[data-kind="hint"]{border-color:#ffda32;background:#463618}
+.st-wrap .st-right{gap:9px}
+.st-wrap .st-guide,.st-wrap .st-add,.st-wrap .st-play {
+  display:inline-flex;align-items:center;justify-content:flex-start;gap:8px;
+  min-width:0;min-height:32px;font-size:14px;font-weight:800;
+  white-space:nowrap;line-height:1.3;color:#f9fcff;
+}
+.st-wrap .st-head>div {gap:14px}
+.st-wrap [data-dim="true"] {opacity:.65}
+.st-wrap kbd {
+  display:inline-grid;place-items:center;min-width:27px;
+  font-family:ui-monospace,monospace;font-size:15px;font-weight:900;
+  padding:2px 6px;line-height:1.2;color:var(--st-ink);background:#eaf5ff;
+  border:1px solid #a0c7f3;border-bottom-width:3px;border-radius:4px;
+}
+.st-wrap .st-guide[data-st="hint"] kbd {background:#ffdc32;border-color:#cf8c0b}
+.st-wrap .st-row strong {font-size:17px;font-weight:900}
+.st-wrap .st-palette {display:grid;grid-template-columns:1fr 1fr;gap:7px 8px}
+.st-wrap .st-add {
+  font-size:16px;font-weight:900;min-height:40px;
+  background:#173662;border-radius:3px;padding:5px 10px;
+}
+.st-wrap .st-add kbd {font-size:17px}
+.st-wrap .st-palette .st-add:only-child {grid-column:1/-1}
+.st-wrap .st-chip.st-t1,.st-wrap .st-t1 kbd {background:#8deaff;border-color:#45a7bf}
+.st-wrap .st-chip.st-t2,.st-wrap .st-t2 kbd {background:#ffb18a;border-color:#de6c31}
+.st-wrap .st-chip.st-t3,.st-wrap .st-t3 kbd {background:#ffda32;border-color:#bd8f0b}
+.st-wrap .st-chip.st-t4,.st-wrap .st-t4 kbd {background:#c5a8ff;border-color:#9673da}
+.st-wrap .st-head {margin-top:4px}
+.st-wrap .st-count {font:900 17px ui-monospace,monospace;color:var(--st-ice)}
+.st-wrap .st-prog {
+  display:flex;flex-flow:column;list-style:none;
+  gap:4px;flex:1 0 auto;
+  padding:7px;margin:0;border:2px solid #385c83;
+  border-radius:5px;background:var(--st-ink);
+}
+.st-wrap .st-prog li {
+  position:relative;
+  margin:0;padding:3px 7px;min-height:35px;
+  display:flex;align-items:center;gap:8px;
+  border-radius:3px;color:white;background:#112b4e;
+}
+.st-wrap .st-prog li::before {content:none}
+.st-wrap .st-prog .st-now {outline:2px solid var(--st-gold);background:#51411d}
+.st-wrap .st-prog .st-oops {outline:2px solid #ff906a;background:#612733}
+.st-wrap .st-num {color:#c1d7f6;font:800 14px ui-monospace,monospace}
+.st-wrap .st-in .st-num {border-right:3px solid var(--st-gold);padding-right:8px;margin-right:5px}
+.st-wrap .st-if {color:#ddc6ff;font-size:14px;border-left:3px solid #bc9eff;padding-left:8px}
+.st-wrap .st-empty {color:#a7c5e3;font-size:14px}
+.st-wrap .st-chip {color:#071731;padding:3px 10px;border-radius:3px;font-size:15px;line-height:1.32;font-weight:900}
+.st-wrap .st-play {
+  min-height:42px;width:100%;justify-content:center;
+  color:var(--st-gold);font-size:19px;font-weight:900;
+}
+.st-wrap .st-play kbd {font-size:18px;background:var(--st-gold);border-color:#db9a29;padding:3px 10px}
+.st-wrap .st-play[data-mode="won"] {color:#84fc95}
+.st-wrap .st-play[data-mode="won"] kbd {background:#84fc95;border-color:#22ae6a}
+.st-wrap .st-play[data-mode="run"] {color:#f4f9ff}
+.st-wrap .st-play[data-mode="run"] kbd {background:#f4f9ff;border-color:#aac2ef}
+@container (max-width:780px){
+  .st-wrap .st-add {font-size:15px;gap:4px}
+  .st-wrap .st-head>div {gap:8px}
+  .st-wrap .st-guide {gap:5px}
+  .st-wrap .st-guide kbd {font-size:14px}
+
+  .st-wrap .st-title {font-size:18px}
+  .st-wrap .st-call {font-size:14px;padding:7px 9px}
+}
+@container (max-width:650px){
+  .st-wrap .st-left, .st-wrap .st-right {grid-column:1/-1;margin:0 auto;width:100%;max-width:455px;}
+  .st-wrap .st-title {font-size:17px}
+  .st-wrap .st-task {font-size:14px;margin:2px 0 6px}
+  .st-wrap .st-frame {width:min(100%,320px);margin:0 auto}
+  .st-wrap .st-call {min-height:52px}
+  .st-wrap .st-rule {font-size:14px;min-height:32px}
+  .st-wrap .st-right {gap:6px}
+  .st-wrap .st-prog {flex-grow:0;padding:5px}
+  .st-wrap .st-prog li {min-height:31px;padding:2px 5px;gap:6px}
+  .st-wrap .st-chip {font-size:14px;padding:3px 8px}
+  .st-wrap .st-row strong {font-size:16px}
+  .st-wrap .st-palette {gap:5px}
+  .st-wrap .st-add {min-height:40px;font-size:14px;padding-inline:2px}
+  .st-wrap .st-play {font-size:18px}
+  .st-wrap .st-in .st-num {margin-right:0}
+}
+@container (max-width:320px){
+  .st-wrap .st-prog .st-empty {font-size:13px}
+}
+@media (prefers-reduced-motion:reduce){
+  .st-wrap .st-map .st-move,.st-wrap .st-map .st-move .st-motion {transition:none}
+}
