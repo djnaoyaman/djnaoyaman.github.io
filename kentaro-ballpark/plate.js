@@ -14,12 +14,12 @@ window.Plate=(()=>{
  for(const [f,keys] of Object.entries({人さし指:'yhnujm67',中指:'ik,8',薬指:'ol.9',小指:'p;/0'}))if(keys.includes(key))return '右手の'+f;
  return '';
  }
- function mount(root,{mode,item,length,level,fx,finish,script}){
+ function mount(root,{mode,item,length,level,fx,finish,script,ordered=false,matchGame}){
  let timer,dead=false,wait=false,at=0,bases=[],runs=0,combo=0,homer=0,miss=0,bad=0,good=0,tmp=null,elapsed=0,wrong=false,cur,accuracy,perfect=0;
- const match=level!==5&&length===9;
+ const match=matchGame??(level!==5&&length===9);
  const reading=s=>script==='katakana'?s.replace(/[ぁ-ゖ]/g,c=>String.fromCharCode(c.charCodeAt(0)+96)):s;
- const kana=mode==='kana',words=choice(item.words,length),summary=[];
- if(level===0&&words[0][1].length>2){
+ const kana=mode==='kana',words=ordered?item.words.slice(0,length):choice(item.words,length),summary=[];
+ if(!ordered&&level===0&&words[0][1].length>2){
  const intro=choice(item.words.filter(x=>x[1].length===2&&!words.includes(x)),1)[0];
  if(intro)words[0]=intro;
  }
@@ -72,11 +72,14 @@ window.Plate=(()=>{
  wait=false;wrong=false;bad=0;tmp=performance.now();
  const [name,read]=words[at];cur=Batting.start(read,mode);
  $('#btWord').textContent=name;
+ if(ordered)$('.bt-label').classList.toggle('long',read.length>=10||name.length>=10);
  $('#btRead').textContent=name!==reading(read)?reading(read):'';
  $('.bt-fly').className='bt-fly';$('.bt-fly').textContent='';
  $('.bt-scene').classList.remove('power','hit');
  board();update();
  }
+ function pause(){if(tmp!=null){elapsed+=performance.now()-tmp;tmp=null}}
+ function resume(){if(!dead&&!wait&&tmp==null)tmp=performance.now()}
  function conclude(){
  const speed=Math.round(good*60000/Math.max(1000,elapsed));
  accuracy=Math.round(good/(miss+good)*100);
@@ -84,7 +87,7 @@ window.Plate=(()=>{
  detail:(match?'虎 '+runs+' 対 7 雷　':'')+(miss===0?'全打席ノーミス！':length+'打席中 '+perfect+' 打席がノーミス。特打ちでもう一度！')})
  }
  function hit(){
- wait=true;elapsed+=performance.now()-tmp;tmp=null;
+ wait=true;pause();
  combo=bad===0?combo+1:0;if(!bad)perfect++;
  const distance=bad?1:combo%3?2:4;
  if(distance===4)homer++;
@@ -95,7 +98,12 @@ window.Plate=(()=>{
  flash.classList.add('active');$('.bt-scene').classList.add(distance===4?'power':'hit');
  $('#btHelp').textContent=distance===4?'必殺！ 黄金スイング！':distance===2?'ノーミス '+combo+' 打席連続！':'最後まで打てた！';
  fx(distance===4?'hr':'hit');at++;
- timer=setTimeout(()=>{if(!dead){if(at===length)conclude();else prompt()}},distance===4?1150:760)
+ const next=()=>{
+  if(dead)return;
+  if(typeof document!=='undefined'&&(document.hidden||document.querySelector('dialog[open]'))){timer=setTimeout(next,130);return}
+  if(at===length)conclude();else prompt()
+ };
+ timer=setTimeout(next,distance===4?1150:760)
  }
  function type(k){
  if(wait||dead||!k)return;
@@ -114,7 +122,7 @@ window.Plate=(()=>{
  if(k||(!kana&&/^[0-9]$/.test(e.key))){if(!e.repeat)type(k||e.key);return true}return false;
  }
  build();prompt();
- return {key,destroy(){dead=true;clearTimeout(timer);}}
+ return {key,pause,resume,destroy(){dead=true;clearTimeout(timer);}}
  }
  return {mount}
 })();

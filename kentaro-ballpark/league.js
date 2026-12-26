@@ -36,7 +36,7 @@ window.QuizLeague=(()=>{
   }
   const top=(title,act='home',label='タイトルへ')=>'<div class="top"><h1>'+title+'</h1>'+back(act,label)+'</div>';
   function lobby(which='league',pick=next()){
-   tab=which;match=null;latest=[];song('home');
+   tab=which;match=null;latest=[];song(which==='practice'?'study':'league');
    if(which==='practice')return practice();
    choice=pick===11&&!ready()?next():pick;
    const team=cards[choice];
@@ -89,7 +89,7 @@ window.QuizLeague=(()=>{
    }
    if(!deck.length)return lobby('practice');
    index=score=streak=good=0;extra=false;history=[];latest=[];finalized=false;
-   song(match?'bat':'code');pitchQuestion()
+   pitchQuestion()
   }
   const limit=()=>match?(extra?10:9):deck.length;
   const opp=()=>match?match.runs.slice(0,Math.min(index+1,9)).reduce((a,b)=>a+b,0)+(index===9&&history[9]===0?1:0):0;
@@ -108,6 +108,7 @@ window.QuizLeague=(()=>{
   }
   function pitchQuestion(){
    current=deck[index];
+   song(match?(match.id===11||extra?'final':isHit()?'bat5':'match'):book==='review'?'review':'quiz');
    pitch=isHit()?{title:'タイピングで打て！',text:'',art:'',tag:'打撃',correct:0,typed:true,read:current.read,answer:state.script==='katakana'?QuizBank.kata(current.read):current.read,why:'',credit:''}:bank.present(current,state.script,!match&&book!=='mix'&&rec.direct);
    answer=null;selected=-1;strikes=0;
    bat=pitch.typed?Batting.start(pitch.read,state.mode):null;
@@ -181,7 +182,7 @@ window.QuizLeague=(()=>{
     team.played++;team.best=Math.max(team.best,score);
     if(win){team.wins++;if(champ){rec.cups++;rec.season=[]}else if(!rec.season.includes(match.id))rec.season.push(match.id)}
    }
-   save();header();song(win||perfect?'win':'home');fx(win||perfect?'win':'click');
+   save();header();song(match?(win?'win':'retry'):perfect?'win':'clear');fx(win||perfect?'win':'click');
    let headline=match?(champ?'日本一！':win?'阪神の勝利！':'次は勝とう！'):perfect?'全問正解！':'練習終了';
    let status=match?(champ?'甲子園に優勝旗が帰ってきた。主役はもちろん、賢太郎だ！　通算 '+rec.cups+' 回目の優勝！':win?ready()?'11球団を制した！　次はいよいよ巨人との決勝だ。':'今シーズン '+rec.season.length+' 球団に勝利！ 次は'+cards[next()].name+'戦だ。':'３問続けて正解すると２点入るよ。まちがい直しも使ってみよう。'):('正解した問題　'+done()+' / '+bank.byID.size+' 問');
    const steps=match?(win?btn('league',champ?'新シーズンへ':ready()?'決勝へ':'次の対戦へ','btn gold'):btn('again','再挑戦','btn gold')):(book!=='review'||missed().length?btn('again','続けて挑戦','btn gold'):'');
