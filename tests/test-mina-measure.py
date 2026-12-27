@@ -67,7 +67,9 @@ class Fixture:
             self.tags.append(req.url)
             if req.headers.get('referer'):
                 self.errors.append('Referrer sent to GTM')
-            return route.fulfill(content_type='application/javascript', body='window.mockTagLoaded=true;')
+            # Signal execution in the document so the wait does not require unsafe-eval.
+            return route.fulfill(content_type='application/javascript',
+                                 body='document.documentElement.dataset.minaMockLoaded="true";')
         self.errors.append('unexpected request: ' + req.url[:130])
         route.abort()
 
@@ -109,7 +111,7 @@ def reader(browser):
     p.evaluate("window.ballparkRound('game_start','quiz')")
     assert not fixture.tags and not fixture.events()
     toggle.check()
-    p.wait_for_function('window.mockTagLoaded')
+    expect(p.locator('html')).to_have_attribute('data-mina-mock-loaded', 'true', timeout=7500)
     pv = dict(BASE, event='page_view')
     assert len(fixture.tags) == 1 and fixture.events() == [pv], fixture.events()
     assert p.evaluate("""() => {
@@ -145,7 +147,7 @@ def reader(browser):
     assert fixture.events() == expected, fixture.events()
     p.goto(GAME+'index.html?private='+CANARY)
     expect(toggle).to_be_checked()
-    p.wait_for_function('window.mockTagLoaded')
+    expect(p.locator('html')).to_have_attribute('data-mina-mock-loaded', 'true', timeout=7500)
     assert fixture.events() == [pv] and len(fixture.tags) == 2
     toggle.uncheck()
     before = fixture.events()
