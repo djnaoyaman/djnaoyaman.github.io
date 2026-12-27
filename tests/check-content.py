@@ -42,7 +42,7 @@ for filename in ['index.html','404.html']:
  if filename=='404.html':assert page.meta['robots']=='noindex,follow'
  else:
   graph=page.ld[0]['@graph'];collection=graph[2]['mainEntity'];items=collection['itemListElement']
-  assert collection['numberOfItems']==len(items)==len(page.headings)==26
+  assert collection['numberOfItems']==len(items)==len(page.headings)==27
   assert [item['item']['name'] for item in items]==page.headings
   assert [item['item']['description'] for item in items]==page.descriptions
   assert [item['position'] for item in items]==list(range(1,len(items)+1))
@@ -57,6 +57,8 @@ manifest=json.loads((ROOT/'site.webmanifest').read_text())
 robots=(ROOT/'robots.txt').read_text()
 sitemaps={line.split(': ',1)[1] for line in robots.splitlines() if line.startswith('Sitemap: ')}
 expected_sitemaps={'https://djnaoyaman.github.io/sitemap.xml'} | {(item['item']['url'].removesuffix('game/') if item['item']['url'].endswith('/buncho-ureshi/game/') else item['item']['url'])+'sitemap.xml' for item in items}
+# The independent Kikizake University sitemap is published outside the WORLD list.
+expected_sitemaps.add('https://djnaoyaman.github.io/kikizake-university/sitemap.xml')
 assert sitemaps==expected_sitemaps, 'Root robots.txt must advertise every public project sitemap'
 assert 'Disallow: /MINERALion/' in robots and 'yoshida-farmer' not in robots
 for icon in manifest['icons']:
@@ -77,6 +79,7 @@ ico=(ROOT/'favicon.ico').read_bytes();assert struct.unpack('<HHH',ico[:6])==(0,1
 assert {ico[6+16*i] for i in range(4)}=={16,32,48,64}
 assert 'prefers-color-scheme:dark' in (ROOT/'favicon.svg').read_text()
 ET.parse(ROOT/'favicon.svg');ET.parse(ROOT/'safari-pinned-tab.svg')
-ET.parse(ROOT/'sitemap.xml')
+site_urls={loc.text for loc in ET.parse(ROOT/'sitemap.xml').iterfind('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
+assert 'https://djnaoyaman.github.io/kentaro-ballpark/' in site_urls
 assert 'Sitemap: https://djnaoyaman.github.io/sitemap.xml' in (ROOT/'robots.txt').read_text()
-print('PASS: IDs, local assets, anchors, CSP, 404 noindex, 26-project JSON-LD/docs, manifest dimensions, OGP, sitemap')
+print('PASS: IDs, local assets, anchors, CSP, 404 noindex, 27-project JSON-LD/docs, manifest dimensions, OGP, sitemap')

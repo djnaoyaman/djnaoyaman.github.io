@@ -1,7 +1,7 @@
 'use strict';
 (()=>{
 const $=sel=>document.querySelector(sel), game=$('#game'), modal=$('#modal'), hud=$('#hud');
-const cover='<img src="title.png" alt="賢太郎のタイピング甲子園" draggable="false">';
+const cover='<img src="title.webp" alt="賢太郎のタイピング甲子園" width="1881" height="836" fetchpriority="high" draggable="false">';
 // A narrow window or a touch screen alone does not make a PC a phone.
 function handheld({userAgent='',userAgentData,platform='',maxTouchPoints=0}){
  const os=userAgentData?.platform||platform;
@@ -188,8 +188,10 @@ function start(j){
  show(headline(item.name,'もどる','leave',tag)+'<div id="arena"></div>',i?'play ac-game ac-m'+i:'play');
  const opts={level:j,mode:state.mode,script:state.script,item,fx,finish};
  engine=i?Academy.mount(i,$('#arena'),opts):Plate.mount($('#arena'),{...opts,length:item.words.length,ordered:true,matchGame:job.kind!=='review'&&item.words.length===9});
+ window.ballparkRound?.('game_start',['typing','keyboard','programming'][i]);
 }
 function finish(r){
+ window.ballparkRound?.('game_complete',['typing','keyboard','programming'][i]);
  if(!i){
   const out=road.settle(level,job,r);
   if(out.next!=null){batPick=out.next;chapter=Math.floor(batPick/8)}
@@ -301,12 +303,13 @@ async function offline(button){
  try{
  const get=async url=>{let r=await fetch(url);if(!r.ok)throw Error('read');return r};
  const image=async url=>{const b=await (await get(url)).blob();return new Promise((resolve,reject)=>{const f=new FileReader();f.onload=()=>resolve(f.result);f.onerror=reject;f.readAsDataURL(b)})};
- const [src,title,park]=await Promise.all([get('index.html').then(x=>x.text()),image('title.png'),image('stadium.png')]);
+ const [src,title,park]=await Promise.all([get('index.html').then(x=>x.text()),image('title.webp'),image('stadium.webp')]);
  const doc=new DOMParser().parseFromString(src,'text/html');
- doc.querySelector('link[rel=preload]').remove();
+ doc.querySelectorAll('link:not([rel=stylesheet]),meta[http-equiv],script[type="application/ld+json"]').forEach(el=>el.remove());
+ doc.querySelector('meta[name=robots]').content='noindex,nofollow';
  await Promise.all([...doc.querySelectorAll('link[rel=stylesheet],script[src]')].map(async el=>{
  let isCSS=el.tagName==='LINK',text=await (await get(el.getAttribute(isCSS?'href':'src'))).text();
- let repl=doc.createElement(isCSS?'style':'script');repl.textContent=isCSS?text.replaceAll('stadium.png',park):text.replace('src="title.png"','src="'+title+'"');el.replaceWith(repl)
+ let repl=doc.createElement(isCSS?'style':'script');repl.textContent=isCSS?text.replaceAll('stadium.webp',park):text.replace('src="title.webp"','src="'+title+'"');el.replaceWith(repl)
  }));
  const url=URL.createObjectURL(new Blob(['<!doctype html>',doc.documentElement.outerHTML],{type:'text/html;charset=utf-8'}));
  let a=document.createElement('a');a.href=url;a.download='kentaro-baseball.html';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);button.textContent='もう一度保存する'
@@ -363,7 +366,7 @@ document.addEventListener('click',e=>{
 });
 modal.addEventListener('click',e=>{if(e.target===modal)close()});
 document.addEventListener('keydown',e=>{
- if(modal.open)return;
+ if(modal.open||e.target.closest?.('#publication'))return;
  if(section==='quiz'){if(quiz.key(e))e.preventDefault();return}
  if(section==='home'&&e.key===' '&&!e.target.closest?.('button')){e.preventDefault();return}
  if(e.key==='Escape'){e.preventDefault();if(!e.repeat)leave();return}

@@ -1,0 +1,38 @@
+#game:has(> .stage) + #publication,
+#game:not(:has(> .home, > .pc-notice, > #opening)) + #publication {display:none}
+#publication,#opening {background:#071931;color:#e0edff;line-height:1.85;padding:clamp(24px,4vw,64px) max(6vw,env(safe-area-inset-right)) max(22px,env(safe-area-inset-bottom)) max(6vw,env(safe-area-inset-left))}
+#opening {display:grid;min-height:78svh;align-content:center;justify-items:center;gap:1em;text-align:center}
+#opening p {max-width:38em}
+#publication .guide,#publication .imprint {max-width:1152px;margin:auto}
+#publication .guide {display:grid;grid-template-columns:1.2fr 1fr;gap:7%}
+#publication .guide h2,#opening h1 {color:var(--gold);font-weight:900;text-wrap:balance;font-size:clamp(19px,1.65vw,26px);line-height:1.5}
+#opening h1 {font-size:clamp(24px,3vw,45px)}
+#publication p {margin-top:.7em;font-weight:500}
+#publication .guide section {min-width:0}
+#publication .share-tools,#publication .imprint {display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px}
+#publication .share-tools {margin-top:14px}
+#publication .imprint {border-top:1px solid #315174;margin-top:clamp(24px,3vw,48px);padding-top:18px;color:#c5d9f0}
+#publication .imprint small {flex:1;min-width:14em;font-weight:500}
+#publication strong {font:900 1.25rem Arial,sans-serif;letter-spacing:.08em;color:#fff}
+#publication a,#opening a {color:var(--ice);text-underline-offset:.3em;overflow-wrap:anywhere}
+#publication a:not([hidden]) {display:inline-block;min-height:44px;padding:7px 0}
+#publication button {border-radius:9px;box-shadow:inset 0 2px #ffffff30,0 3px #020d1e;padding:7px 18px;min-height:44px;background:#1c3d69;border:1px solid #5378ab;line-height:1.5;white-space:nowrap}
+#publication #copy-link {color:#091932;background:var(--gold);border-color:#ffec8a}
+#publication summary {cursor:pointer;color:#cfe3ff;padding:10px 0;min-height:44px}
+#publication summary:hover,#publication a:hover,#opening a:hover {color:#fff}
+#publication button:hover {filter:brightness(1.18)}
+#publication :focus-visible,#opening :focus-visible {outline:3px solid var(--gold);outline-offset:4px}
+#publication #share-note:not(:empty) {display:block;margin-top:10px;color:var(--ice)}
+#publication #public-url {user-select:all}
+.pc-notice {min-height:auto;padding-top:max(18px,env(safe-area-inset-top));padding-bottom:24px}
+.pc-message .pixel {width:54px}
+@media(max-width:840px){
+ #publication .guide {grid-template-columns:minmax(0,1fr);gap:28px}
+ #publication .share-box {grid-row:1}
+ #publication .imprint {justify-content:space-between}
+ #publication .imprint small {order:1;flex-basis:100%}
+}
+@media(max-width:480px){
+ #publication .share-tools {gap:8px}
+ #publication button {font-size:15px;padding-inline:12px}
+}

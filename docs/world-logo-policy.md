@@ -1,6 +1,6 @@
 # WORLD list brand marks
 
-The 26 WORLD cards show each source site's actual brand mark. `world-logos.json` records each source, method and output hash.
+The 27 WORLD cards show each source site's actual brand mark. `world-logos.json` records each source, method and output hash.
 
 - Unmodified official SVGs: EXPRESSION,酸冷交代浴,OMOCHI TOUCH.
 - くらんぽ: unmodified owner-approved horizontal logo master (くら119%, bold-circle 鎌ぽ, no upper-left seal), identical to source-site PR12. Source-site publication was pending at integration; the square Apple icon is not used here.
@@ -53,3 +53,7 @@ The 25th WORLD uses the existing pink dogu logo from the textbook's article head
 ## 2026-12-20 — きゃりーぱみゅぱみゅ衣装研究
 
 The 26th WORLD uses the owner-approved 01 balloon mark from https://djnaoyaman.github.io/kpp/assets/kpp-01.png. The 454×259 PNG is copied byte for byte to assets/world-logos/kpp.png and shown on white, matching its paper colour. Its proportions, lettering and colours remain intact.
+
+## 2026-12-27 — 賢太郎のタイピング甲子園
+
+The 27th WORLD uses the game's title art from https://djnaoyaman.github.io/kentaro-ballpark/title.png. The 540×240 WebP retains the full 1881×836 composition, including the stadium background. The dimensions fit the existing neutral card frame.

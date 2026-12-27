@@ -89,7 +89,8 @@ window.QuizLeague=(()=>{
    }
    if(!deck.length)return lobby('practice');
    index=score=streak=good=0;extra=false;history=[];latest=[];finalized=false;
-   pitchQuestion()
+   pitchQuestion();
+   window.ballparkRound?.('game_start',match?'league':'quiz');
   }
   const limit=()=>match?(extra?10:9):deck.length;
   const opp=()=>match?match.runs.slice(0,Math.min(index+1,9)).reduce((a,b)=>a+b,0)+(index===9&&history[9]===0?1:0):0;
@@ -174,6 +175,7 @@ window.QuizLeague=(()=>{
   }
   function finish(){
    if(finalized)return;finalized=true;
+   window.ballparkRound?.('game_complete',match?'league':'quiz');
    const win=match&&score>opp(),champ=win&&match.id===11,perfect=good===limit();
    const xp=10+good*2+(win?10:0)+(champ?40:0),tickets=(win?1:0)+(perfect?1:0)+(champ?5:0);
    state.xp+=xp;state.tickets+=tickets;state.plays++;

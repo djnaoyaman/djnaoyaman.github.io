@@ -28,3 +28,4 @@ Sitemap: https://djnaoyaman.github.io/djkiyo/sitemap.xml
 Sitemap: https://djnaoyaman.github.io/jomon-yayoi/sitemap.xml
 Sitemap: https://djnaoyaman.github.io/kpp/sitemap.xml
 Sitemap: https://djnaoyaman.github.io/kikizake-university/sitemap.xml
+Sitemap: https://djnaoyaman.github.io/kentaro-ballpark/sitemap.xml

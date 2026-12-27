@@ -55,3 +55,19 @@ jobs:
             screenshots/buncho-*-report.json
           if-no-files-found: error
           retention-days: 3
+  kentaro:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      CHROMIUM_PATH: /usr/bin/google-chrome
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 tests/check-kentaro.py
+      - run: python3 -m pip install playwright==1.56.0
+      - run: python3 tests/test-kentaro.py
+      - if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          python3 tests/check-kentaro.py --live
+          python3 tests/test-kentaro.py --live

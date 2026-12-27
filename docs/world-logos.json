@@ -291,6 +291,18 @@
       "method": "Owner-approved 01 balloon mark. Unmodified copy of the 454×259 PNG used in the costume archive header, including its white background and lettering.",
       "width": 454,
       "height": 259
+    },
+    {
+      "slug": "kentaro-ballpark",
+      "name": "賢太郎のタイピング甲子園",
+      "source_url": "https://djnaoyaman.github.io/kentaro-ballpark/",
+      "asset_url": "https://djnaoyaman.github.io/kentaro-ballpark/title.png",
+      "checked_at": "2026-12-27",
+      "file": "assets/world-logos/kentaro-ballpark.webp",
+      "sha256": "da2e39574d48d6e21ec66c63bb4eba5e107664512fc9a63f49623c1a16681d15",
+      "method": "Game title art resized from the original 1881×836 PNG to a 540×240 WebP. Full stadium background, lettering and aspect ratio preserved.",
+      "width": 540,
+      "height": 240
     }
   ]
 }
