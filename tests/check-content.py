@@ -85,3 +85,24 @@ assert 'https://djnaoyaman.github.io/kikizake-university/' in site_urls
 assert 'https://djnaoyaman.github.io/kominka-techo/' in site_urls
 assert 'Sitemap: https://djnaoyaman.github.io/sitemap.xml' in (ROOT/'robots.txt').read_text()
 print('PASS: IDs, local assets, anchors, CSP, 404 noindex, 29-project JSON-LD/docs, manifest dimensions, OGP, sitemap')
+
+# The root and three fixed pages share one consent gate. A 404 must never load it.
+for filename in ['index.html','mina.html','profile.html','inquiry.html','404.html']:
+ text=(ROOT/filename).read_text()
+ page=Page(text)
+ scripts=[urlsplit(url) for tag,url in page.refs if tag=='script']
+ assert all(not u.netloc and not u.scheme for u in scripts),filename
+ assert 'data-mina-ga' not in text and 'G-PT03XG7KQR' not in text,filename
+ paths=[u.path for u in scripts]
+ expected=int(filename!='404.html')
+ assert paths.count('/mina-analytics.js')==paths.count('/analytics.js')==text.count('data-mina-consent')==expected,filename
+ if expected:
+  assert paths.index('/mina-analytics.js')<paths.index('/analytics.js')
+  assert '/mina-consent.css' in text
+ if filename=='index.html':assert page.meta.get('google-site-verification')
+bridge=(ROOT/'analytics.js').read_text()
+assert 'site_transition' in bridge and 'target_site_id' in bridge
+assert not any(key in bridge for key in ['G-PT03XG7KQR','gtag(','send_to','dataLayer','/ppp/'])
+loader=(ROOT/'mina-analytics.js').read_text()
+assert 'GTM-5C8NB8QH' in loader and 'G-H8FLV1B8H1' in loader
+print('PASS: portal-only opt-in loader, 404 excluded, verification retained, one transition bridge')

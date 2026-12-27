@@ -9,9 +9,9 @@ ROOT=Path(__file__).resolve().parents[1]
 ORIGIN='https://djnaoyaman.github.io'
 
 def route(request):
-    # Keep the known Google tag offline during UI checks.
-    if request.request.url=='https://www.googletagmanager.com/gtag/js?id=G-PT03XG7KQR':
-        return request.fulfill(status=200,body='',content_type='application/javascript')
+    # Block all off-origin requests, including every analytics destination.
+    if not request.request.url.startswith('https://djnaoyaman.github.io/'):
+        return request.abort()
     path=urlparse(request.request.url).path
     local=ROOT/(path.lstrip('/') or 'index.html')
     if not local.is_file():
@@ -95,6 +95,7 @@ with sync_playwright() as p:
     assert page.locator('#native-share').is_enabled()
     assert page.evaluate('window.shared.title')=='MINA — ずーっと、あれも、これも。'
     assert 'MINAのWebプロジェクト集。' in page.evaluate('window.shared.text')
+    assert page.evaluate("!window.dataLayer?.length && !document.querySelector('script[src*=googletagmanager]')"), 'QA must never start analytics'
     assert not errors,errors
     page.goto(ORIGIN+'/missing/deep/path?invalid=%3Cscript%3E');assert page.title().startswith('ページが見つかりません')
     assert page.locator('a[href="/#projects"]').count()==1
