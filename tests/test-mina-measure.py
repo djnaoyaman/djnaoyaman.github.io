@@ -28,6 +28,7 @@ BASE = dict(site_id='kentaro_ballpark', site_category='game', content_group='gam
 class Fixture:
     def __init__(self, browser, *, granted=False, setup=''):
         self.tags, self.errors, self.offline_file = [], [], None
+        self.adapter = SCRIPT
         self.ctx = browser.new_context(service_workers='block', reduced_motion='reduce')
         self.ctx.route('**/*', self.serve)
         self.ctx.add_init_script("""
@@ -54,7 +55,7 @@ class Fixture:
             if req.is_navigation_request():
                 file = ROOT / 'kentaro-ballpark/index.html'
             elif url.path == '/mina-measure.js':
-                return route.fulfill(content_type='application/javascript', body=SCRIPT)
+                return route.fulfill(content_type='application/javascript', body=self.adapter)
             else:
                 file = ROOT / url.path.lstrip('/')
             if file.is_file() and ROOT in file.resolve().parents:
@@ -162,7 +163,8 @@ def exclusions(browser):
     probes = [
         ('?qa=1',''), ('?preview=1',''), ('?gtm_debug=x',''), ('?release=abc',''),
         ('?mina_no_track=1',''), ('unpublished.html',''),
-        ('https://preview.invalid/kentaro-ballpark/',''), (GAME.replace('https:', 'http:'),''),
+        ('https://preview.invalid/kentaro-ballpark/',''), (GAME.replace('.io/', '.io:8443/'),''),
+        (GAME.replace('https:', 'http:'),''),
         ('',"Object.defineProperty(navigator,'webdriver',{value:true})"),
         ('',"Object.defineProperty(navigator,'globalPrivacyControl',{value:true})"),
         ('',"Object.defineProperty(navigator,'doNotTrack',{value:'1'})"),
@@ -174,7 +176,14 @@ def exclusions(browser):
     for suffix, setup in probes:
         fixture = Fixture(browser, granted=True, setup=setup)
         p = fixture.page
-        p.goto(suffix if suffix.startswith('http') else GAME + suffix)
+        if suffix.startswith('http:'):
+            # Chrome can upgrade github.io to HTTPS before our request interceptor runs.
+            # Pass the exact HTTP origin to the unmodified adapter as its lexical location.
+            fixture.adapter = '((location)=>{\n' + SCRIPT + '\n})(new URL(' + json.dumps(suffix) + '));'
+            p.goto(GAME)
+            assert not p.evaluate('window.minaMeasureReady')
+        else:
+            p.goto(suffix if suffix.startswith('http') else GAME + suffix)
         if 'mina_no_track' in suffix:
             p.goto(GAME)
             p.reload()
