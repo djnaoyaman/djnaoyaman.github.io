@@ -3,7 +3,7 @@
   const get = id => document.getElementById(id);
   const url = get('public-url').href;
   const note = get('share-note');
-  // The game has no tracking tag. Only fixed choices can reach an opt-in common adapter.
+  // The game only announces fixed choices. The MINA adapter checks consent separately.
   const live = location.origin === 'https://djnaoyaman.github.io' &&
     /^\/kentaro-ballpark\/(?:index\.html)?$/.test(location.pathname);
   const modes = ['typing','keyboard','programming','league','quiz'];

@@ -305,7 +305,7 @@ async function offline(button){
  const image=async url=>{const b=await (await get(url)).blob();return new Promise((resolve,reject)=>{const f=new FileReader();f.onload=()=>resolve(f.result);f.onerror=reject;f.readAsDataURL(b)})};
  const [src,title,park]=await Promise.all([get('index.html').then(x=>x.text()),image('title.webp'),image('stadium.webp')]);
  const doc=new DOMParser().parseFromString(src,'text/html');
- doc.querySelectorAll('link:not([rel=stylesheet]),meta[http-equiv],script[type="application/ld+json"]').forEach(el=>el.remove());
+ doc.querySelectorAll('link:not([rel=stylesheet]),meta[http-equiv],script[type="application/ld+json"],[data-online-only],#mina-privacy').forEach(el=>el.remove());
  doc.querySelector('meta[name=robots]').content='noindex,nofollow';
  await Promise.all([...doc.querySelectorAll('link[rel=stylesheet],script[src]')].map(async el=>{
  let isCSS=el.tagName==='LINK',text=await (await get(el.getAttribute(isCSS?'href':'src'))).text();

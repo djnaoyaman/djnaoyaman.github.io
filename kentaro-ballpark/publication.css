@@ -24,6 +24,14 @@
 #publication :focus-visible,#opening :focus-visible {outline:3px solid var(--gold);outline-offset:4px}
 #publication #share-note:not(:empty) {display:block;margin-top:10px;color:var(--ice)}
 #publication #public-url {user-select:all}
+#mina-privacy {max-width:1152px;margin:24px auto 0;padding:18px clamp(14px,2vw,26px) 12px;background:#0d2646;border-radius:10px;font-size:.915rem}
+#mina-privacy h2 {font-size:1rem;color:#fff}
+#publication #mina-privacy p {margin-top:4px}
+#publication #mina-privacy a {display:inline;min-height:0}
+#mina-privacy label {display:inline-flex;gap:10px;align-items:center;min-height:44px;margin-right:14px;cursor:pointer}
+#mina-consent {width:20px;height:20px;flex:none;margin:0;accent-color:var(--gold)}
+#mina-consent-status {color:var(--ice)}
+@media(max-width:600px){#mina-consent-status {display:block;margin-left:30px}}
 .pc-notice {min-height:auto;padding-top:max(18px,env(safe-area-inset-top));padding-bottom:24px}
 .pc-message .pixel {width:54px}
 @media(max-width:840px){

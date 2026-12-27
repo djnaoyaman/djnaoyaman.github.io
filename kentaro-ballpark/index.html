@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#091c38">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.google-analytics.com https://www.googletagmanager.com; media-src 'self' blob:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>賢太郎のタイピング甲子園</title>
 <meta name="description" content="阪神の打者になって、ローマ字・かな入力に挑戦。タイピング、キー操作、プログラミングを各48ステージで学べる、小学生向けの野球ゲームです。球団対決と学習クイズも収録。パソコン専用、無料・ログイン不要。">
 <meta name="author" content="MINA">
@@ -73,7 +73,7 @@
 <link rel="stylesheet" href="code-lab.css">
 <link rel="stylesheet" href="academy.css">
 <link rel="stylesheet" href="bat-road.css">
-<link rel="stylesheet" href="publication.css">
+<link rel="stylesheet" href="publication.css?v=20261227-privacy">
 </head>
 <body>
 <header id="hud"></header>
@@ -107,6 +107,12 @@
       </details>
     </section>
   </div>
+  <section id="mina-privacy" aria-labelledby="privacy-title" hidden>
+    <h2 id="privacy-title">保護者の方へ</h2>
+    <p id="privacy-info">ゲームの改善に役立てるため、同意がある場合だけ、Google アナリティクスの Cookie を使い、閲覧、練習や試合の開始・終了、共有、作品一覧への移動を集計します。入力した文字や成績は送りません。計測はオフのままでも遊べます。<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener noreferrer">Google のデータ利用について</a></p>
+    <label><input id="mina-consent" type="checkbox" autocomplete="off" aria-describedby="privacy-info" disabled>保護者としてこのゲームの計測に同意する</label>
+    <span id="mina-consent-status" role="status">オフ</span>
+  </section>
   <div class="imprint">
     <a id="mina-link" href="https://djnaoyaman.github.io/"><strong>MINA</strong>　作品一覧へ</a>
     <small>制作　MINA　／　架空の試合を楽しむ非公式の野球ゲームです。</small>
@@ -115,7 +121,8 @@
 </footer>
 <dialog id="modal" aria-labelledby="dialog-title"></dialog>
 <div id="toast" role="status"></div>
-<script src="publication.js"></script>
+<script src="/mina-measure.js?v=20261227" defer data-online-only></script>
+<script src="publication.js?v=20261227-privacy"></script>
 <script src="art.js"></script>
 <script src="batting.js"></script>
 <script src="field.js"></script>
@@ -135,6 +142,6 @@
 <script src="bat-start.js"></script>
 <script src="bat-finish.js"></script>
 <script src="bat-road.js"></script>
-<script src="game.js?v=20261227"></script>
+<script src="game.js?v=20261227-privacy"></script>
 </body>
 </html>

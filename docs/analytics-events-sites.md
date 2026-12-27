@@ -51,4 +51,6 @@
 - 初回表示だけ `page_view`。モード選択や問題切り替えは同じページ内の操作。
 - 練習・試合の開始と終了はそれぞれ `game_start`、`game_complete`。中断は終了に含めない。モードは typing、keyboard、programming、league、quiz の5種類。
 - コピーまたは端末共有の成功は `share`、MINAへの移動操作は `site_transition`。到着は別途確認する。
-- 現在は固定値のみのブラウザ内イベント `mina:activity` を用意。入力、記録、個人名、任意のURLや参照元は含めない。共通計測の接続と受信の確認は全体移行時に実施。
+- 本作から共通計測を先行導入。保護者の同意は初期オフ。サイト側の `mina-measure.js` が対象、同意、制作除外を確認してからGTMを読み込む。保存版HTMLには計測を含めない。
+- MINA Official が初期化し、自動PVは停止。対象のドメイン、パス、作品ID、正規URLが一致した場合に、許可した5種類のイベントを配信する。二重の初期化を防ぐため、GTM公開版2の `MINA - Google tag` は停止のままにする。
+- `mina:activity` の値は許可リストから組み立て直す。入力、記録、個人名、URLのクエリ、参照元は送らない。GA4のイベント範囲に `site_id`、`site_category`、`game_mode` を登録。実際の読者の同意後にGA4の受信を別途確認する。
