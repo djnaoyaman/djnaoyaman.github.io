@@ -9,14 +9,14 @@ class Logos(HTMLParser):
   a=dict(a)
   if 'world-logo' in a.get('class','').split():self.logos.append((t,a))
 p=Logos();s=(R/'index.html').read_text();p.feed(s)
-assert len(p.logos)==27
-assert s.count('class="maison project"')==27
+assert len(p.logos)==28
+assert s.count('class="maison project"')==28
 assert '/assets/maisons/' not in s
-assert sum(t=='img' for t,a in p.logos)==27
+assert sum(t=='img' for t,a in p.logos)==28
 assert 'world-wordmark--minutes' not in s
 minute=next(a for t,a in p.logos if 'logo-1minutes' in a.get('class','').split())
 assert minute['alt']=='1minutes — ONE MINUTE FOREVER' and minute['src'].startswith('/assets/world-logos/1minutes.svg?')
-records=json.loads((R/'docs/world-logos.json').read_text())['logos'];assert len(records)==27
+records=json.loads((R/'docs/world-logos.json').read_text())['logos'];assert len(records)==28
 jomon=next(a for a in records if a['slug']=='jomon-yayoi')
 assert jomon['file']=='assets/world-logos/jomon-yayoi.svg'
 assert jomon['asset_url']=='https://djnaoyaman.github.io/jomon-yayoi/assets/icons/mina-dogu.svg'
@@ -31,10 +31,13 @@ assert ballpark['file']=='assets/world-logos/kentaro-ballpark.webp'
 assert p.logos[26][1]['src']=='/'+ballpark['file']
 assert (ballpark['width'],ballpark['height'])==(540,240)
 assert (kpp['width'],kpp['height'])==(454,259)
+kiki=records[27]
+assert kiki['slug']=='kikizake-university' and kiki['asset_url']=='https://djnaoyaman.github.io/kikizake-university/wordmark-a.svg'
+assert p.logos[27][1]['src']=='/'+kiki['file'] and kiki['sha256']=='233821edbe94bea240cf56d24d85f5dfd1940798f7c07631d05bcd6dd40f91a9'
 for a in records:
  if a.get('file'):
   f=R/a['file'];assert hashlib.sha256(f.read_bytes()).hexdigest()==a['sha256'],a['slug']
   if f.suffix=='.svg':
    ET.parse(f);v=f.read_text();assert '<script' not in v and '<image' not in v
  assert a['source_url'].startswith('https://') and a['method']
-print('PASS:27 existing source WORLD logos,local file hashes,unchanged links checked by main suite')
+print('PASS:28 existing source WORLD logos,local file hashes,unchanged links checked by main suite')

@@ -303,6 +303,18 @@
       "method": "Game title art resized from the original 1881×836 PNG to a 540×240 WebP. Full stadium background, lettering and aspect ratio preserved.",
       "width": 540,
       "height": 240
+    },
+    {
+      "slug": "kikizake-university",
+      "name": "日本酒豆知識『ききざけラジオ』大学",
+      "source_url": "https://djnaoyaman.github.io/kikizake-university/",
+      "asset_url": "https://djnaoyaman.github.io/kikizake-university/wordmark-a.svg",
+      "checked_at": "2026-12-27",
+      "file": "assets/world-logos/kikizake-university.svg",
+      "sha256": "233821edbe94bea240cf56d24d85f5dfd1940798f7c07631d05bcd6dd40f91a9",
+      "method": "University wordmark A from the public site. Original SVG, lettering, colour and viewBox preserved.",
+      "width": 1032,
+      "height": 480
     }
   ]
 }
