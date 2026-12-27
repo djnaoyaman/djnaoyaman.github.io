@@ -25,7 +25,7 @@ for tag,url in page.links:
  if url.startswith('#'):assert u.fragment in page.ids,url
  if tag!='a':
   if u.netloc and u.netloc!='djnaoyaman.github.io':
-   assert tag=='script' and url=='https://www.googletagmanager.com/gtag/js?id=G-PT03XG7KQR',url
+   assert False, url
   elif u.path.startswith('/'):assert (ROOT/u.path.lstrip('/')).is_file(),url
 assert 'href="/profile.html"' in home
 assert 'href="/"' in text
@@ -72,7 +72,7 @@ for filename in ['profile.html','404.html']:
   if url.startswith('#'):assert u.fragment in parsed.ids,(filename,url)
   if tag!='a':
    if u.netloc and u.netloc!='djnaoyaman.github.io':
-    assert tag=='script' and url=='https://www.googletagmanager.com/gtag/js?id=G-PT03XG7KQR',(filename,url)
+    assert False, (filename,url)
    elif u.path.startswith('/'):assert (ROOT/u.path.lstrip('/')).is_file(),(filename,url)
  assert 'src="/site.js' not in sub
 assert '音楽も、言葉も、日々の発見も。' in text

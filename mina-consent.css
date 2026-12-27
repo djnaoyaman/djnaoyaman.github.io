@@ -1,0 +1,22 @@
+/* The optional portal controls live in the footer. Do not reserve space if the loader is blocked. */
+footer [data-mina-consent]:not(:empty) {
+  display: block;
+  margin: 0 0 24px;
+  font-size: 13px;
+  line-height: 1.8;
+  max-width: 55ch;
+  overflow-wrap: anywhere;
+}
+footer [data-mina-consent] button {
+  min-height: 44px;
+  padding: 8px 12px;
+  margin: 3px 8px 3px 0;
+  color: inherit;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  cursor: pointer;
+}
+footer [data-mina-consent] button:hover { text-decoration: underline; }
+footer .mina-details:not([hidden]) { display: block; margin-top: 8px; }
+@media print { footer [data-mina-consent] { display: none !important; } }

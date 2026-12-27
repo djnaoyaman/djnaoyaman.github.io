@@ -40,7 +40,7 @@ main/rootの既存GitHub Pages設定で公開。ブラウザの依存ライブ�
 
 ## 保全と検証範囲
 
-正規URL、プロフィール原稿・出典、各サイトURL、既存robots制限・sitemap方針を保持。公開5ページはGA4 `G-PT03XG7KQR` を一度だけ読み込み、共通の `analytics.js` で初期化します。既存の `creator_site_visit` 計測も共通処理へ集約しています。404は未知のURL文字列を送らず固定の `/404.html` として計測します。CSPはGoogle Analyticsに必要な通信先だけを追加し、インラインスクリプトの制限を維持します。外部フォント、Service Workerは追加しません。
+公開4ページはフッターで許可された場合にだけ `mina-analytics.js` から共通GTMを読み込みます。`analytics.js` は登録済み作品への移動を通知し、404では両スクリプトを読み込みません。[イベント定義](docs/analytics-events.md) を参照してください。正規URL、プロフィール、各サイトURL、所有権確認メタ、robotsとサイトマップ、CSPは維持します。
 
 SNS画像キャッシュ更新やiOS/Android実機のインストール表示は自動検査の対象外です。改修一覧と区別は `docs/identity-inventory.md` を参照。
 

@@ -1,42 +1,48 @@
 'use strict';
 (() => {
-  if (window.__minaAnalyticsStarted || !document.querySelector('script[data-mina-ga]')) return;
-  window.__minaAnalyticsStarted = true;
-  window.dataLayer = window.dataLayer || [];
-  function track() { window.dataLayer.push(arguments); }
-  window.gtag = window.gtag || track;
-  track('js', new Date());
-
-  const isNotFound = !!document.querySelector('script[data-mina-not-found]');
-  // A missing URL can contain visitor-supplied text; keep its measurement canonical.
-  const options = isNotFound
-    ? {page_location: 'https://djnaoyaman.github.io/404.html', page_referrer: ''}
-    : {};
-  track('config', 'G-PT03XG7KQR', options);
-
-  // Only fixed public choices and successful share operations are sent here.
-  const eventNames = new Set(['select_filter', 'share']);
-  const eventFields = new Set(['filter_name', 'filter_value', 'method', 'content_type', 'item_id']);
-  window.minaTrack = (name, params = {}) => {
-    if (!eventNames.has(name) || window['ga-disable-G-PT03XG7KQR']) return;
-    try {
-      const safe = {send_to:'G-PT03XG7KQR', page_location:'https://djnaoyaman.github.io/', page_referrer:''};
-      for (const [key, value] of Object.entries(params)) {
-        if (eventFields.has(key) && typeof value === 'string' && /^[a-z0-9_-]{1,60}$/.test(value)) safe[key] = value;
-      }
-      track('event', name, safe);
-    } catch { /* Measurement must never interrupt the page. */ }
-  };
-
+  // This bridge never initializes a tag. Consent, exclusions and delivery belong to the loader.
+  if (window.__minaPortalLinks) return;
+  window.__minaPortalLinks = true;
+  // Exact, public destinations only. No health-related selection, query, referrer or raw path.
+  const projects = new Map([
+    ['/1minutes/', '1minutes'],
+    ['/beforeweeat/', 'beforeweeat'],
+    ['/bookkeeping/', 'bookkeeping'],
+    ['/bpc-site/', 'road_talk'],
+    ['/buncho-ureshi/', 'buncho'],
+    ['/buncho-ureshi/game/', 'buncho_game'],
+    ['/chems/', 'chems'],
+    ['/cratediggin/', 'cratediggin'],
+    ['/design-lineage/', 'design_lineage'],
+    ['/djkiyo/', 'djkiyo'],
+    ['/earthnumber/', 'earthnumber'],
+    ['/form_tone/', 'form_tone'],
+    ['/gooooooooood_expression/', 'expression'],
+    ['/jomon-yayoi/', 'jomon_yayoi'],
+    ['/kentaro-ballpark/', 'kentaro_ballpark'],
+    ['/keyboardinuts/', 'keyboardinuts'],
+    ['/kikizake-university/', 'kikizake_university'],
+    ['/kominka-techo/', 'kominka_techo'],
+    ['/konokokinoko/', 'konokokinoko'],
+    ['/kpp/', 'kpp'],
+    ['/kuranpo/', 'kuranpo'],
+    ['/kuranpo/azumakagami/', 'azumakagami'],
+    ['/mosimo/', 'mosimo'],
+    ['/omochi-touch/', 'omochi_touch'],
+    ['/premiumcuts/', 'premiumcuts'],
+    ['/sakanamushi/', 'sakanamushi'],
+    ['/sanreikotaiyoku/', 'sanreikotaiyoku'],
+    ['/suburbia-classica/', 'suburbia_classica'],
+    ['/youkai/', 'youkai'],
+  ]);
   document.addEventListener('click', event => {
-    const link = event.target.closest?.('a[href]');
-    if (!link) return;
-    const url = new URL(link.href, location.href);
-    if (url.origin !== location.origin) return;
-    const project = url.pathname.split('/')[1];
-    if (project && /^[a-z0-9_-]+$/.test(project)) {
-      if (!window['ga-disable-G-PT03XG7KQR']) track('event', 'creator_site_visit', {target_site: project, send_to:'G-PT03XG7KQR'});
-    }
+    try {
+      const anchor = event.target?.closest?.('a[href]');
+      if (!anchor || event.defaultPrevented || anchor.hasAttribute('download')) return;
+      const dest = new URL(anchor.getAttribute('href'), location.href);
+      if (dest.origin !== location.origin) return;
+      const target = projects.get(dest.pathname.replace(/\/index\.html$/, '/'));
+      if (target) window.minaTrack?.('site_transition', {target_site_id: target});
+    } catch { /* Navigation must work even when measurement fails. */ }
   });
 })();
-

@@ -1,12 +1,12 @@
 # 個人サイト18件の追加イベント整理
 
-2026-11-23（JST）。対象は djnaoyaman.github.io 配下の18サイト。各サイトの既存計測を確認し、実際に不足している操作へ追加・補正する。サイト側実装とGA4管理画面側の登録・受信確認は区別する。
+以下は2026-11-23（JST）の調査記録です。MINA本体は [現行の定義](analytics-events.md) を優先します。対象は djnaoyaman.github.io 配下の18サイト。各サイトの既存計測を確認し、実際に不足している操作へ追加・補正する。サイト側実装とGA4管理画面側の登録・受信確認は区別する。
 
 ## 追加・補正した10サイト
 
 | サイト | 今回の内容 | 定義書 |
 |---|---|---|
-| MINA | 作品分類の変更、共有・URLコピーの成功。既存 creator_site_visit を維持 | [定義](analytics-events.md) |
+| MINA | 作品分類の変更、共有・URLコピーの成功。12月28日の改訂でリンク選択は site_transition に統一 | [定義](analytics-events.md) |
 | 1minutes | 展示の開始・完了、共有・URLコピーの成功。再開・取消・未完了を区別 | [定義](https://github.com/djnaoyaman/1minutes/blob/main/docs/analytics-events.md) |
 | DESIGN LINEAGE | 記事選択、既定分類の変更、2項目の比較、URLコピー成功。Selected Worksの内容と配置は維持 | [定義](https://github.com/djnaoyaman/design-lineage/blob/main/docs/analytics-events.md) |
 | my Chems | 実再生開始・終了、作品選択、共有成功 | [定義](https://github.com/djnaoyaman/chems/blob/main/docs/analytics-events.md) |
