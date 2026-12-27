@@ -1,6 +1,6 @@
 # WORLD list brand marks
 
-The 28 WORLD cards show each source site's actual brand mark. `world-logos.json` records each source, method and output hash.
+The 29 WORLD cards show each source site's actual brand mark. `world-logos.json` records each source, method and output hash.
 
 - Unmodified official SVGs: EXPRESSION,酸冷交代浴,OMOCHI TOUCH.
 - くらんぽ: unmodified owner-approved horizontal logo master (くら119%, bold-circle 鎌ぽ, no upper-left seal), identical to source-site PR12. Source-site publication was pending at integration; the square Apple icon is not used here.
@@ -61,3 +61,7 @@ The 27th WORLD uses the game's title art from https://djnaoyaman.github.io/kenta
 ## 2026-12-27 — 日本酒豆知識『ききざけラジオ』大学
 
 WORLD 28 uses the university’s own three-rice-ear wordmark from https://djnaoyaman.github.io/kikizake-university/wordmark-a.svg. The local SVG is identical to the source.
+
+## 2026-12-28 — 古民家再生手帖
+
+WORLD 29 uses the owner-approved No. 15 floor-plan masthead from https://djnaoyaman.github.io/kominka-techo/logo/Kominka-15.svg. The original transparent 1000 × 400 SVG is copied byte for byte. Its seven outlined characters, diagonal cross, grid and ink colour are unchanged on the neutral frame.

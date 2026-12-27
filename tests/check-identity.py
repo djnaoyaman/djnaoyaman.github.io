@@ -20,7 +20,7 @@ assert m['shortcuts'][0]['url']=='/#worlds'
 robots=(r/'robots.txt').read_bytes()
 for slug in [
  'buncho-ureshi','beforeweeat','bpc-site','konokokinoko','form_tone','keyboardinuts',
- 'mosimo','djkiyo','jomon-yayoi','kpp','kikizake-university','kentaro-ballpark'
+ 'mosimo','djkiyo','jomon-yayoi','kpp','kikizake-university','kentaro-ballpark','kominka-techo'
 ]:
  line=f'Sitemap: https://djnaoyaman.github.io/{slug}/sitemap.xml\n'.encode()
  assert robots.count(line)==1,slug

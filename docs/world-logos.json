@@ -315,6 +315,18 @@
       "method": "University wordmark A from the public site. Original SVG, lettering, colour and viewBox preserved.",
       "width": 1032,
       "height": 480
+    },
+    {
+      "slug": "kominka-techo",
+      "name": "古民家再生手帖",
+      "source_url": "https://djnaoyaman.github.io/kominka-techo/",
+      "asset_url": "https://djnaoyaman.github.io/kominka-techo/logo/Kominka-15.svg",
+      "checked_at": "2026-12-28",
+      "file": "assets/world-logos/kominka-techo.svg",
+      "sha256": "40884709b82a75386cd4156a77a4e055c160562fc93448d7aff20d29aa8870f4",
+      "method": "Owner-approved No. 15 floor-plan masthead. Byte-for-byte copy of the outlined source SVG with its original lettering, rules, ink colour and transparent background.",
+      "width": 1000,
+      "height": 400
     }
   ]
 }
