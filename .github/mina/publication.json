@@ -1,0 +1,100 @@
+{
+  "version": "2.3.0",
+  "public_root": ".",
+  "site_url": "https://djnaoyaman.github.io/",
+  "analytics_mode": "consent",
+  "source_mode": "generated",
+  "authority": "The portal HTML and Kentaro source are reviewed originals. site-update.json controls release stamps. assets/mina-study/crown-master.json is the approved master for icons and cards. Never publish the legacy tobigoro copy as the independent site.",
+  "source": [
+    "assets/mina-study/crown-master.json",
+    "site-update.json",
+    "tools/build-mark.py",
+    "tools/render-assets.py",
+    "tools/render-share-card.py",
+    "scripts/site-update-date.py"
+  ],
+  "loader": "mina-analytics.js",
+  "samples": [
+    "profile.html",
+    "mina.html",
+    "inquiry.html",
+    "kentaro-ballpark/index.html"
+  ],
+  "control": [
+    "index.html"
+  ],
+  "exclude": [
+    "tobigoro",
+    "assets-source"
+  ],
+  "live_samples": [
+    "favicon.svg",
+    "og-image.png",
+    "mina-analytics.js",
+    "mina-measure.js",
+    "site-update.json",
+    "world-atlas.js",
+    "robots.txt",
+    "kentaro-ballpark/sitemap.xml",
+    "kentaro-ballpark/game.js",
+    "profile.html",
+    "mina.html",
+    "inquiry.html",
+    "kentaro-ballpark/index.html"
+  ],
+  "build_commands": [
+    [
+      "python3",
+      "tools/render-assets.py"
+    ],
+    [
+      "python3",
+      ".github/mina/stamps.py"
+    ]
+  ],
+  "required_files": [
+    "index.html",
+    "sitemap.xml",
+    "404.html",
+    "favicon.svg",
+    "og-image.png",
+    "mina-analytics.js",
+    "mina-measure.js",
+    "site-update.json",
+    "world-atlas.js",
+    "robots.txt",
+    "kentaro-ballpark/sitemap.xml",
+    "kentaro-ballpark/game.js",
+    "profile.html",
+    "mina.html",
+    "inquiry.html",
+    "kentaro-ballpark/index.html"
+  ],
+  "required_repo_files": [
+    "assets/mina-study/crown-master.json",
+    "site-update.json",
+    "tools/build-mark.py",
+    "tools/render-assets.py",
+    "tools/render-share-card.py",
+    "scripts/site-update-date.py",
+    ".github/workflows/site-checks.yml",
+    ".github/workflows/site-update-date.yml",
+    "tests/check-content.py",
+    "tests/check-identity.py",
+    "tests/check-kentaro.py",
+    "tests/check-mina.py",
+    "tests/check-world-logos.py",
+    "tests/check-world-portrait.py",
+    "tests/site-update-browser.cjs",
+    "tests/test-buncho-entry.py",
+    "tests/test-card-logos.py",
+    "tests/test-details.py",
+    "tests/test-kentaro.py",
+    "tests/test-mina-delivery.py",
+    "tests/test-mina-measure.py",
+    "tests/test-mina.py",
+    "tests/test-profile.py",
+    "tests/test-site.py",
+    "tests/test-world-atlas.py"
+  ]
+}
