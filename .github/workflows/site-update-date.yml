@@ -19,8 +19,64 @@ jobs:
           node-version: '22'
       - run: python3 scripts/site-update-date.py --check
       - run: npm install --no-save --ignore-scripts --package-lock=false playwright@1.58.2
-      - run: npx playwright install --with-deps chromium
-      - run: node tests/site-update-browser.cjs
+      - name: Prepare exact native Playwright 1.58.2 on Ubuntu 24.04
+        env:
+          # Official Noble digest validated by Suburbia PR #210 native date job.
+          # Previous root native job 162285794204: Ubuntu 24.04, Chromium 145.0.7632.6 rev1208, FFmpeg1011.
+          IMAGE: mcr.microsoft.com/playwright:v1.58.2-noble@sha256:6446946a1d9fd62d9ae501312a2d76a43ee688542b21622056a372959b65d63d
+        run: |
+          set -euo pipefail
+          docker pull --platform linux/amd64 "$IMAGE"
+          NODE_ROOT="$(dirname "$(dirname "$(readlink -f "$(command -v node)")")")"
+          test -x "$NODE_ROOT/bin/node"
+          test -x "$NODE_ROOT/bin/npm"
+          docker run --rm -i --pull=never --network none --user "$(id -u):$(id -g)" \
+            --cap-drop=ALL --security-opt=no-new-privileges -e HOME=/tmp \
+            -e PLAYWRIGHT_BROWSERS_PATH=/ms-playwright -e EXPECTED_NODE_VERSION="$(node -p process.versions.node)" \
+            -v "$NODE_ROOT:/opt/mina-node:ro" -v "$GITHUB_WORKSPACE:/work:ro" -w /work \
+            --entrypoint /opt/mina-node/bin/node "$IMAGE" - <<'NODE'
+          const assert = require('node:assert/strict');
+          const fs = require('node:fs');
+          const path = require('node:path');
+          assert.match(fs.readFileSync('/etc/os-release', 'utf8'), /^VERSION_ID="?24\.04"?$/m);
+          assert.equal(process.arch, 'x64');
+          assert.equal(process.versions.node, process.env.EXPECTED_NODE_VERSION);
+          for (const pkg of ['playwright', 'playwright-core']) assert.equal(require(pkg + '/package.json').version, '1.58.2');
+          const core = path.dirname(require.resolve('playwright-core/package.json'));
+          const {browsers} = JSON.parse(fs.readFileSync(path.join(core, 'browsers.json'), 'utf8'));
+          for (const [name, revision, version] of [['chromium','1208','145.0.7632.6'], ['chromium-headless-shell','1208','145.0.7632.6'], ['ffmpeg','1011']]) {
+            const b = browsers.find(x => x.name === name);
+            assert.equal(b.revision, revision);
+            if (version) assert.equal(b.browserVersion, version);
+            const dir = '/ms-playwright/' + name.replaceAll('-', '_') + '-' + revision;
+            assert.ok(fs.statSync(dir).isDirectory(), dir);
+            console.log(name, revision, b.browserVersion || '', dir);
+          }
+          fs.accessSync(require('playwright').chromium.executablePath(), fs.constants.X_OK);
+          console.log('Node', process.versions.node, 'Playwright', require('playwright/package.json').version);
+          NODE
+          printf 'MINA_NATIVE_NODE_ROOT=%s\nMINA_NATIVE_PW_IMAGE=%s\n' "$NODE_ROOT" "$IMAGE" >> "$GITHUB_ENV"
+      - name: Run all unchanged native Chromium checks
+        run: |
+          set -euo pipefail
+          mkdir -p "$GITHUB_WORKSPACE/test-artifacts"
+          font="$(fc-match -f '%{file}' 'sans-serif')"
+          test -s "$font"
+          docker run --rm -i --pull=never --network none --init --shm-size=1g \
+            --user "$(id -u):$(id -g)" --cap-drop=ALL --security-opt=no-new-privileges \
+            -e HOME=/tmp -e PLAYWRIGHT_BROWSERS_PATH=/ms-playwright \
+            -e EXPECTED_FONT="$(sha256sum "$font" | cut -d' ' -f1)" \
+            -v /usr/share/fonts:/usr/share/fonts:ro -v /usr/local/share/fonts:/usr/local/share/fonts:ro \
+            -v /etc/fonts:/etc/fonts:ro -v /usr/share/fontconfig:/usr/share/fontconfig:ro \
+            -v "$MINA_NATIVE_NODE_ROOT:/opt/mina-node:ro" -v "$GITHUB_WORKSPACE:/work:ro" -w /work \
+            -v "$GITHUB_WORKSPACE/test-artifacts:/work/test-artifacts" \
+            --entrypoint /bin/bash "$MINA_NATIVE_PW_IMAGE" -se <<'TEST'
+          set -euo pipefail
+          export PATH="/opt/mina-node/bin:$PATH"
+          test "$(sha256sum "$(fc-match -f '%{file}' 'sans-serif')" | cut -d' ' -f1)" = "$EXPECTED_FONT"
+          echo "Verified identical host default font"
+          time node tests/site-update-browser.cjs
+          TEST
       - uses: actions/upload-artifact@v4
         if: always()
         with:
