@@ -29,7 +29,8 @@ class Fixture:
     def __init__(self, browser, *, granted=False, setup=''):
         self.tags, self.errors, self.offline_file = [], [], None
         self.adapter = SCRIPT
-        self.ctx = browser.new_context(service_workers='block', reduced_motion='reduce')
+        self.ctx = browser.new_context(service_workers='block', reduced_motion='reduce',
+                                       user_agent='Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36')
         self.ctx.route('**/*', self.serve)
         self.ctx.add_init_script("""
           window.violations=[];
@@ -53,7 +54,9 @@ class Fixture:
             return route.continue_()
         if url.hostname in ('djnaoyaman.github.io', 'preview.invalid'):
             if req.is_navigation_request():
-                file = ROOT / 'kentaro-ballpark/index.html'
+                file = ROOT / (('index.html' if url.path == '/' else url.path.lstrip('/'))
+                               if url.path in ('/', '/profile.html', '/mina.html', '/inquiry.html')
+                               else 'kentaro-ballpark/index.html')
             elif url.path == '/mina-measure.js':
                 return route.fulfill(content_type='application/javascript', body=self.adapter)
             else:
@@ -196,6 +199,68 @@ def exclusions(browser):
     print(f'PASS {len(probes)} exclusion cases, zero GTM requests even with consent pre-set')
 
 
+def root_gate(browser):
+    """Same-origin tab transitions must retain production exclusion across both real adapters."""
+    portal = 'https://djnaoyaman.github.io/'
+    common = "localStorage.setItem('mina:consent:mina:v1','granted');"
+    marker = "sessionStorage.getItem('mina:preview')==='1' && sessionStorage.getItem('mina:production')==='1'"
+    no_production = "['mina:preview','mina:production'].every(k=>!sessionStorage.getItem(k)&&!localStorage.getItem(k))"
+    def event_count(p):
+        return p.evaluate("Array.from(window.dataLayer||[]).filter(x=>x[0]==='event'||(x.event&&x.event!=='gtm.js')).length")
+    def blocked(fixture, url):
+        p = fixture.page
+        p.goto(url)
+        assert not fixture.tags and event_count(p) == 0, url
+    for starting, other in [(GAME, portal), (portal, GAME)]:
+        for marker_url in ['?PREVIEW=1', '?gtm_auth=1', '?via=TEST', '#/route?test=1',
+                           '#%2Froute%3Fpreview%3D1', '#preview=1']:
+            fixture = Fixture(browser, granted=True, setup=common)
+            blocked(fixture, starting + marker_url)
+            fixture.page.wait_for_function(marker)
+            blocked(fixture, other)
+            blocked(fixture, starting)
+            fixture.finish()
+        for setup in ["localStorage.setItem('analytics_consent','denied');",
+                      "sessionStorage.setItem('analytics_consent','denied');",
+                      "document.cookie='analytics_consent=denied; path=/';",
+                      "sessionStorage.setItem('mina:preview','1');",
+                      "Object.defineProperty(navigator,'userAgent',{value:'HeadlessChrome'});"]:
+            fixture = Fixture(browser, granted=True, setup=common + setup)
+            blocked(fixture, starting)
+            fixture.finish()
+        for refusal in ['?mina_no_track=0','?mina_no_track=','?mina_no_track_extra=1',
+                        '?analytics_consent=denied','?mina:opt-out=1','?mina_no_track=1']:
+            fixture = Fixture(browser, granted=True, setup=common)
+            blocked(fixture, starting + refusal)
+            p = fixture.page
+            assert p.evaluate(no_production), refusal
+            if refusal == '?mina_no_track=1':
+                assert p.evaluate("localStorage.getItem('mina:opt-out')==='1'")
+                blocked(fixture, other)
+                assert p.evaluate(no_production)
+            else:
+                p.goto(other)
+                expect(p.locator('html')).to_have_attribute('data-mina-mock-loaded', 'true')
+                assert len(fixture.tags)==1 and event_count(p)==1
+            fixture.finish()
+        fixture = Fixture(browser, granted=True, setup=common)
+        p = fixture.page
+        p.goto(starting+'?private='+CANARY+'#private')
+        expect(p.locator('html')).to_have_attribute('data-mina-mock-loaded', 'true')
+        assert len(fixture.tags)==1 and event_count(p)==1 and p.evaluate(no_production)
+        assert CANARY not in p.evaluate("JSON.stringify(window.dataLayer||[])")
+        p.evaluate("location.hash='preview=1'")
+        p.wait_for_function(marker)
+        p.evaluate("location.hash=''")
+        if starting == GAME:
+            p.evaluate("window.ballparkRound('game_start','quiz')")
+        else:
+            p.evaluate("window.minaTrack('share',{method:'copy_link'})")
+        assert len(fixture.tags)==1 and event_count(p)==1
+        fixture.finish()
+    print('PASS root portal and game: shared tab exclusions, legacy refusal, normal readers and post-consent suppression')
+
+
 def portable(browser):
     fixture = Fixture(browser)
     p = fixture.page
@@ -224,6 +289,7 @@ with sync_playwright() as pw:
     try:
         reader(browser)
         exclusions(browser)
+        root_gate(browser)
         portable(browser)
     finally:
         browser.close()
