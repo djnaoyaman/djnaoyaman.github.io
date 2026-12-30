@@ -16,34 +16,77 @@
   window.__minaOfficial = true;
   const consent = 'mina:consent:' + site + ':v1';
   const disable = 'ga-disable-' + measurement;
-  const internal = ['mina:production','mina:opt-out','mina_internal','mina_analytics_disabled',
-                    'mina.kpp.internal','kpp_internal','mina.kikizake.internal','buncho.analytics.qa'];
   const item = path.slice(path.lastIndexOf('/') + 1).replace(/\.html$/, '') || 'index';
   const page = Object.freeze({
     site_id: site, site_category: category, content_group: group, content_id: item,
     page_location: host + path, page_title: 'MINA' + ' | ' + item, page_referrer: ''
   });
   let started = false, stopped = false, failed = false;
-  const on = value => value === '1' || value === 'true';
+  const denyKeys = new Set(['mina:production','mina:opt-out','mina_internal','mina_analytics_disabled','mina.kpp.internal','kpp_internal','mina.kikizake.internal','buncho.analytics.qa','mina:preview','mina_no_track','sanrei_analytics_debug']);
+  const on = value => /^(1|true|yes|on)$/i.test(String(value ?? '').trim());
+  let locked = false;
+  const internalKey = k => denyKeys.has(k) || /^mina[:_](?:production|preview|internal|opt[-_]?out|no[-_]?track|analytics[-_]?disabled|qa|test|debug)$/i.test(k);
+  const productionKeyName = k => internalKey(k) && !/(?:opt[-_]?out|no[-_]?track|disabled)/i.test(k);
+  const refusalParam = k => /^(?:mina_no_track|analytics_consent|mina[:_](?:opt[-_]?out|analytics[-_]?disabled))(?:$|[-_])/i.test(k);
+  const explicitProduction = k => !refusalParam(k) && (productionKeyName(String(k).trim().toLowerCase()) || /^(?:qa|debug|preview|test|analytics|release|mina_preview|mina_internal|gtm|gtag)(?:$|[-_])/i.test(k));
+  function sealProduction() {
+    locked = true;
+    sessionStorage.setItem('mina:preview','1');
+    sessionStorage.setItem('mina:production','1');
+  }
+  function deniedMarker(k,v) {
+    k = String(k).trim().toLowerCase();
+    if (internalKey(k) && on(v)) {
+      if (productionKeyName(k)) sealProduction();
+      return true;
+    }
+    return k==='analytics_consent' && String(v ?? '').trim().toLowerCase()==='denied';
+  }
+  function storageDenied(store) {
+    let denied=false;
+    const keys=Array.from({length:store.length},(_,i)=>store.key(i));
+    for(const k of keys) if(k!==null && deniedMarker(k,store.getItem(k)))denied=true;
+    return denied;
+  }
+  function queryParams(q) {
+    for (const [k,v] of q) {
+      if (refusalParam(k)) {
+        locked = true;
+        if (/^mina_no_track$/i.test(k) && on(v)) {
+          localStorage.setItem('mina:opt-out','1');
+          localStorage.setItem(consent,'denied');
+        }
+      } else if (explicitProduction(k) || (/^via$/i.test(k) && /^test$/i.test(v))) sealProduction();
+    }
+  }
+  function contextDenied() {
+    queryParams(new URLSearchParams(location.search));
+    let frag=String(location.hash||'').replace(/^#/,'').replace(/^\/+/, '');
+    if(!/[?=&]/.test(frag)) frag=decodeURIComponent(frag).replace(/^\/+/, '');
+    const q=frag.indexOf('?'), before=q>=0?frag.slice(0,q):frag;
+    const key=decodeURIComponent(before.split(/[=&]/,1)[0]);
+    if(refusalParam(key))locked=true;
+    else if(explicitProduction(key) || /^(?:preview|debug|qa|test|gtm_)/i.test(key))sealProduction();
+    queryParams(new URLSearchParams(q>=0&&!/[=&]/.test(before)?frag.slice(q+1):frag));
+    if(window.__MINA_INTERNAL__) sealProduction();
+    const a=storageDenied(localStorage), b=storageDenied(sessionStorage);
+    let c=false;
+    for(const pair of document.cookie.split(';')){
+      const i=pair.indexOf('=');
+      if(i>=0 && deniedMarker(pair.slice(0,i),pair.slice(i+1)))c=true;
+    }
+    return locked || a || b || c;
+  }
   function choice() {
     try {
-      const query = new URLSearchParams(location.search);
-      if (query.get('mina_no_track') === '1' || query.get('mina_internal') === '1') {
-        localStorage.setItem('mina:production','1');
-        return 'blocked';
-      }
-      if (location.origin !== host || normalize() !== path || navigator.webdriver ||
-          navigator.globalPrivacyControl || navigator.doNotTrack === '1' || window.doNotTrack === '1' ||
-          window.minaOptOut || window.__MINA_INTERNAL__ || window['ga-disable-G-PT03XG7KQR'] ||
-          (window[disable] && !stopped) ||
-          Object.keys(window).some(k => k.startsWith('ga-disable-') && k !== disable && window[k]) ||
-          internal.some(k => on(localStorage.getItem(k)) || on(sessionStorage.getItem(k))) ||
-          localStorage.getItem('analytics_consent') === 'denied' ||
-          /(?:^|;\s*)(?:(?:mina_internal|mina_analytics_disabled|kpp_internal|mina:production|mina:opt-out)=(?:1|true)|analytics_consent=denied)(?:;|$)/.test(document.cookie) ||
-          [...query.keys()].some(k => /^(?:(?:qa|debug|preview|test|analytics|release|mina_preview|mina_internal|mina_no_track)(?:$|[_-])|gtm_)/i.test(k)) ||
-          query.get('via') === 'test' || /^#(?:preview|debug|qa|test|gtm_)/i.test(location.hash)) return 'blocked';
+      const denied = contextDenied();
+      if (denied || location.origin !== host || normalize() !== path || navigator.webdriver ||
+          /Codex|ChatGPT|Headless|Playwright|Googlebot|Google-InspectionTool|bingbot|crawler|spider/i.test(navigator.userAgent||'') ||
+          navigator.globalPrivacyControl || on(navigator.doNotTrack) || on(window.doNotTrack) ||
+          window.minaOptOut || window['ga-disable-G-PT03XG7KQR'] || (window[disable] && !stopped) ||
+          Object.keys(window).some(k => k.startsWith('ga-disable-') && k !== disable && window[k])) return 'blocked';
       return localStorage.getItem(consent) === 'granted' ? 'granted' : 'denied';
-    } catch { return 'blocked'; }
+    } catch { locked=true; return 'blocked'; }
   }
   function stop() {
     if (started) {

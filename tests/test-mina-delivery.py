@@ -164,7 +164,8 @@ def delivery():
         chrome = pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH') or shutil.which('chromium'),
                                      proxy={'server':'http://127.0.0.1:1'})
         try:
-            ctx = chrome.new_context(service_workers='block', reduced_motion='reduce')
+            ctx = chrome.new_context(service_workers='block', reduced_motion='reduce',
+                                     user_agent='Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36')
             ctx.route('**/*', route)  # Never use route.continue_ or route.fetch.
             ctx.add_init_script("""
                 Object.defineProperty(navigator,'webdriver',{value:false});
