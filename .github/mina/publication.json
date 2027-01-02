@@ -40,7 +40,13 @@
     "profile.html",
     "mina.html",
     "inquiry.html",
-    "kentaro-ballpark/index.html"
+    "kentaro-ballpark/index.html",
+    "thoroughbred-story/index.html",
+    "thoroughbred-story/horse-131/index.html",
+    "thoroughbred-story/films/index.html",
+    "thoroughbred-story/privacy/index.html",
+    "thoroughbred-story/analytics.js",
+    "thoroughbred-story/sitemap.xml"
   ],
   "build_commands": [
     [

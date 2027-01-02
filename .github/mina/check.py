@@ -19,6 +19,34 @@ raw=loader.read_bytes()
 for script in ('mina-analytics.js','mina-measure.js','analytics.js'):
     assert read(base,script)==read('HEAD',script), 'Separate measurement approval required'
 assert all(x in raw for x in [b'G-H8FLV1B8H1',b'GTM-5C8NB8QH',b'consent'])
+
+# One approved opt-in rollout. Pin both Git subtrees so the exception cannot
+# apply to a different edit, a second rollout or another project's loader.
+story_js = 'thoroughbred-story/analytics.js'
+story_tag = '<script defer src="/thoroughbred-story/analytics.js"></script>'
+assert all_paths.get(story_js) == ('100644','108821db66deee97c687ca173ce56eefb3f04065'), 'Review changes to the Story consent gate separately'
+story_install = story_js not in old
+if story_install:
+    from risk import git
+    assert git('rev-parse',base+':thoroughbred-story').decode().strip() == '5cccb17bb539067ccb95cdf66a9dedeba5545afe'
+    assert git('rev-parse','HEAD:thoroughbred-story').decode().strip() == 'ab8ca71877ae363285501a345f32f16496b8dce0'
+
+def expected_measurement(path, old_text):
+    if not story_install or not path.startswith('thoroughbred-story/'):
+        return old_text
+    if path == story_js:
+        # The complete loader blob is checked above, including consent and exclusions.
+        return read('HEAD',story_js).decode()
+    if not path.endswith('/index.html'):
+        return old_text
+    portal = '<script defer src="/mina-analytics.js"></script>'
+    assert old_text.count(portal) == 1, path
+    return (old_text.replace(portal,portal+story_tag)
+            .replace("script-src 'self';","script-src 'self' https://www.googletagmanager.com;")
+            .replace("img-src 'self' data:; connect-src 'self';",
+                     "img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; "
+                     "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com;"))
+
 def urls(css):
     return [url.strip() for _,url in re.findall(r"""url\(\s*(['"]?)(.*?)\1\s*\)""",css,re.I) if url.strip() and not url.startswith(('data:','#'))]
 def broken(css,p,paths):
@@ -31,14 +59,17 @@ for p in plan['reasons']:
     if ext not in HTML|{'.js','.mjs','.css','.svg'}:continue
     new=path.read_text(encoding='utf-8-sig')
     prior=read(base,p).decode('utf-8-sig') if p in old else ''
+    expected=expected_measurement(p,prior)
     if ext in HTML:
-        a,b=Page(new),Page(prior)
+        a,b=Page(new),Page(expected)
+        if p.startswith('thoroughbred-story/') and p.endswith('/index.html') and (prior or not a.private()):
+            assert new.count(story_tag)==1 and 'data-mina-consent' in new, p
         assert not (a.fragments-a.targets)-(b.fragments-b.targets), ('missing anchor',p)
         if 'data-mina-consent' in prior:assert 'data-mina-consent' in new, p
         if prior:assert a.tracking==b.tracking and a.private()==b.private() and a.canon==b.canon, p
         if not prior and not a.private():assert Path(config['loader']).name in new, p
     if ext in HTML|{'.js','.mjs'}:
-        assert TRACK.findall(new)==TRACK.findall(prior), ('unexpected measurement change',p)
+        assert TRACK.findall(new)==TRACK.findall(expected), ('unexpected measurement change',p)
     if ext in HTML|{'.css','.svg'}:
         rel=path.relative_to(root).as_posix()
         assert not broken(new,rel,paths)-broken(prior,rel,previous), ('missing CSS resource',p)
