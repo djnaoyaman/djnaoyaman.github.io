@@ -22,6 +22,15 @@ if name=='kikizake-university':
     paths+=['radio/index.html','essays/index.html','essays/e13/index.html','radio/shiwa-kingyo-logo.png','radio/mineralion-logo.png','directory.js','mina.js']
 if name=='tetsugaku-collection': paths+=['collection.js','routes.js','prints/gate.webp']
 paths+=cfg.get('live_samples',[])
+if name=='djnaoyaman.github.io':
+    paths.extend([
+        'thoroughbred-story/index.html',
+        'thoroughbred-story/horse-131/index.html',
+        'thoroughbred-story/films/index.html',
+        'thoroughbred-story/privacy/index.html',
+        'thoroughbred-story/analytics.js',
+        'thoroughbred-story/sitemap.xml',
+    ])
 expected={}
 for p in set(paths):
     assert not p.startswith('/') and '..' not in Path(p).parts
