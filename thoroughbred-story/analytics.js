@@ -14,7 +14,7 @@
   // The information page only manages the choice. 404 and unknown routes are inert.
   const slug = path.slice(base.length);
   const settings = slug === 'privacy/';
-  const listed = /^(?:(?:films|gold-ship|oguri-cap|orfevre|horse-(?:0[3-689]|[1-9][0-9]|1[0-2][0-9]|13[01]))\/)?$/;
+  const listed = /^(?:(?:films|gold-ship|oguri-cap|orfevre|horse-(?:0[3-689]|[1-9][0-9]|1[0-9][0-9]|20[0-2]))\/)?$/;
   if ((!settings && !listed.test(slug)) ||
       document.querySelector('link[rel="canonical"]')?.href !== host + path) return;
   const panel = document.querySelector('#privacy-dialog [data-mina-consent]');
