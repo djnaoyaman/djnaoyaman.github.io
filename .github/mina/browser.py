@@ -30,8 +30,18 @@ def check_story_consent(browser, width):
     """Isolated local pages, with a stub for the tag. The container has no network."""
     with browser.new_context(viewport={'width':width,'height':860},service_workers='block',reduced_motion='reduce') as sandbox:
         seen=[]
+        # Exercise the new range even in the isolated policy PR (before the first horse exists).
+        story_root=root/'thoroughbred-story'
+        fixture_page=(story_root/'horse-131/index.html').read_text()
+        fixture_urls={}
+        for number in (132,202,203):
+            if not (story_root/f'horse-{number}/index.html').is_file():
+                fixture_urls[prefix+f'thoroughbred-story/horse-{number}/']=fixture_page.replace(
+                    prefix+'thoroughbred-story/horse-131/',prefix+f'thoroughbred-story/horse-{number}/')
         def local_only(route):
             url=route.request.url
+            if url in fixture_urls:
+                return route.fulfill(content_type='text/html',body=fixture_urls[url])
             if url.startswith("https://www.googletagmanager.com/"):
                 seen.append(url)
                 return route.fulfill(content_type='application/javascript',body='/* offline mock */')
@@ -82,7 +92,31 @@ def check_story_consent(browser, width):
         test.goto(url)
         assert test.evaluate('!window.dataLayer') and len(seen)==2
         assert test.evaluate('key=>localStorage.getItem(key)',key)=='granted'
-        print('Thoroughbred Story consent, revocation, exclusions and single PV OK',width,flush=True)
+        test.evaluate('localStorage.clear();sessionStorage.clear()')
+        new_ids={132,202}
+        for changed in plan['html']:
+            import re
+            match=re.fullmatch(r'thoroughbred-story/horse-(\d+)/index\.html',changed)
+            if match and 132<=int(match[1])<=202:new_ids.add(int(match[1]))
+        for number in sorted(new_ids):
+            test.evaluate('localStorage.clear();sessionStorage.clear()')
+            count=len(seen)
+            test.goto(url+f'horse-{number}/')
+            assert test.evaluate('!window.dataLayer') and len(seen)==count
+            test.locator('[data-privacy]').first.click()
+            with test.expect_response(lambda response: response.url=='https://www.googletagmanager.com/gtm.js?id=GTM-5C8NB8QH'):
+                test.locator('[data-choice="granted"]').click()
+            test.wait_for_function("window.dataLayer && window.dataLayer.length === 4")
+            assert test.evaluate("dataLayer[3][2].content_id")==f'horse-{number}'
+            assert len(seen)==count+1, seen
+            test.locator('[data-choice="denied"]').click()
+            assert test.evaluate("window['ga-disable-G-H8FLV1B8H1'] === true")
+        # Even an unexpected canonical route cannot send analytics beyond the approved range.
+        test.evaluate("localStorage.setItem('mina:consent:thoroughbred_story:v1','granted')")
+        count=len(seen)
+        test.goto(url+'horse-203/')
+        assert test.evaluate('!window.dataLayer') and len(seen)==count
+        print('Thoroughbred Story consent, revocation, exclusions, new routes and single PV OK',width,flush=True)
 
 pages=set(['index.html']+cfg['samples'])
 for p in (tree('HEAD') if plan['level']==4 else plan['html']):
