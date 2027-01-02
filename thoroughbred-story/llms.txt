@@ -1,0 +1,138 @@
+# サラブレッド・ストーリー
+
+> 131頭、794の逸話を資料とともに紹介する競馬史アーカイブ。
+
+## 公開ページ
+- [映像室 ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/films/): 競走馬のレースや資料映像218件をたどる。
+- [ゴールドシップ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/gold-ship/): ゴールドシップ（Gold Ship、2009年生）の10の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。森で迷子になったのは、厩務員のほうだった。
+- [レッドラム ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-03/): レッドラム（Red Rum、1965年生）の10の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。祝宴には、馬も階段を上ってきた
+- [マンノウォー ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-04/): マンノウォー（Man o' War、1917年生）の10の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。ただ一度負けた相手の名は「番狂わせ」
+- [アークル ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-05/): アークル（Arkle、1957年生）の10の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。燕麦に卵、ビール代はギネス持ち
+- [ジッピーチッピー ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-06/): ジッピーチッピー（Zippy Chippy、1991年生）の10の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。出走を禁じられた競馬場で、今度は先導役
+- [ファーラップ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-08/): ファーラップ（Phar Lap、1926年生）の10の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。銃声を聞いた日の午後に
+- [ステイゴールド ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-09/): ステイゴールド（Stay Gold、1994年生）の10の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。引退を喜んだのは、負かした相手の騎手
+- [ハルウララ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-10/): ハルウララ（Haru Urara、1996年生）の10の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。ニンジンの取り合いにはめっぽう強い
+- [アグネスタキオン ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-100/): アグネスタキオン（Agnes Tachyon、1998年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。超光速の四戦、その先を産駒に託して。
+- [ホクトベガ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-101/): ホクトベガ（Hokuto Vega、1990年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。芝の女王から砂の女王へ。
+- [アグネスデジタル ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-102/): アグネスデジタル（Agnes Digital、1997年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。芝も砂も、国境も関係ない。
+- [ツインターボ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-103/): ツインターボ（Twin Turbo、1988年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。勝つか、大きく負けるか。
+- [メイセイオペラ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-104/): メイセイオペラ（Meisei Opera、1994年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。地方のまま、中央の頂点へ。
+- [ウイニングチケット ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-105/): ウイニングチケット（Winning Ticket、1990年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。19度目のダービーに届いた切符。
+- [ナリタタイシン ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-106/): ナリタタイシン（Narita Taishin、1990年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。小柄な馬体、三強を貫く末脚。
+- [タイキシャトル ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-107/): タイキシャトル（Taiki Shuttle、1994年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。マイル王は、フランスへ飛んだ。
+- [クロフネ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-108/): クロフネ（Kurofune、1998年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。出走除外から生まれた砂の伝説。
+- [ハーツクライ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-109/): ハーツクライ（Heart's Cry、2001年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。無敗の三冠馬を倒した、先行策。
+- [シービスケット ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-11/): シービスケット（Seabiscuit、1933年生）の10の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。脚を引きずる一人と一頭の散歩
+- [ヴィクトワールピサ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-110/): ヴィクトワールピサ（Victoire Pisa、2007年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。日本に勇気を届けたドバイのゴール。
+- [マルシュロレーヌ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-111/): マルシュロレーヌ（Marche Lorraine、2016年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。芝の血統が、米国のダートに挑んだ。
+- [コントレイル ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-112/): コントレイル（Contrail、2017年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。父に続いた無敗三冠、最後の直線。
+- [デアリングタクト ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-113/): デアリングタクト（Daring Tact、2017年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。売れ残った仔馬が、無敗三冠へ。
+- [ダイワスカーレット ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-114/): ダイワスカーレット（Daiwa Scarlet、2004年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。二センチの差、十二戦すべて連対。
+- [ジェンティルドンナ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-115/): ジェンティルドンナ（Gentildonna、2009年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。貴婦人は、牡馬相手にも譲らない。
+- [ネイティヴダンサー ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-116/): ネイティヴダンサー（Native Dancer、1950年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。テレビの中の灰色の幽霊。
+- [ウォーアドミラル ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-117/): ウォーアドミラル（War Admiral、1934年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。三冠馬と、シービスケットの世紀の対決。
+- [アファームド ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-118/): アファームド（Affirmed、1975年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。アリダーと三冠を走った、永遠の二頭。
+- [アリダー ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-119/): アリダー（Alydar、1975年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。三冠すべて二着、主役を譲らないライバル。
+- [トウカイテイオー ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-12/): トウカイテイオー（Tokai Teio、1988年生）の10の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。一年ぶりのレースが、また有馬記念
+- [サイテーション ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-120/): サイテーション（Citation、1945年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。十六連勝と、最初の百万ドル。
+- [アメリカンファラオ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-121/): アメリカンファラオ（American Pharoah、2012年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。37年の空白を埋めた四つ目の栄冠。
+- [パーソナルエンスン ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-122/): パーソナルエンスン（Personal Ensign、1984年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。骨折から戻り、最後まで負けなかった。
+- [レイチェルアレクサンドラ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-123/): レイチェルアレクサンドラ（Rachel Alexandra、2006年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。牡馬と古馬を破った三歳牝馬。
+- [デイジュール ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-124/): デイジュール（Dayjur、1987年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。勝利の直前、影を飛び越えた。
+- [ミルリーフ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-125/): ミルリーフ（Mill Reef、1968年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。骨折しても、未来に血を残した。
+- [ダンシングブレーヴ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-126/): ダンシングブレーヴ（Dancing Brave、1983年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。届かなかったダービー、届いた凱旋門。
+- [ゴルディコヴァ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-127/): ゴルディコヴァ（Goldikova、2005年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。三度海を渡り、三度マイルを制した。
+- [カーバイン ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-128/): カーバイン（Carbine、1885年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。39頭立て、歴代屈指の斤量で。
+- [タロック ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-129/): タロック（Tulloch、1954年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。二年間の病、そして六十二・五キロ。
+- [セクレタリアト ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-13/): セクレタリアト（Secretariat、1970年生）の10の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。公式タイムが書き換わるまでの39年
+- [ロマンチックウォリアー ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-130/): ロマンチックウォリアー（Romantic Warrior、2018年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。香港から四つの競馬圏を制した。
+- [デザートオーキッド ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-131/): デザートオーキッド（Desert Orchid、1979年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。白い障害馬、国民的スター。
+- [ハイセイコー ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-14/): ハイセイコー（Haiseiko、1970年生）の10の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。宛名は「東京都ハイセイコー様」
+- [ディープインパクト ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-15/): ディープインパクト（Deep Impact、2002年生）の9の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。三冠馬の薄い蹄をどう守るか
+- [アーモンドアイ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-16/): アーモンドアイ（Almond Eye、2015年生）の9の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。調教師は時計の故障を疑った
+- [エルコンドルパサー ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-17/): エルコンドルパサー（El Condor Pasa、1995年生）の8の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。ジャパンカップを勝った夜に始まった遠征会議
+- [シンザン ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-18/): シンザン（Shinzan、1961年生）の8の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。テレビの画面から消えた勝ち馬
+- [テンポイント ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-19/): テンポイント（Ten Point、1973年生）の8の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。新聞の活字は、もう少し大きく
+- [キンチェム ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-20/): キンチェム（Kincsem、1874年生）の8の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。ドーヴィルで猫を待つ
+- [オジュウチョウサン ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-21/): オジュウチョウサン（Oju Chosan、2011年生）の8の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。帰りの電車で馬主が聞いた泣き声
+- [ナイスネイチャ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-22/): ナイスネイチャ（Nice Nature、1988年生）の8の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。三年続けて三着が、仕事になった
+- [サンデーサイレンス ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-23/): サンデーサイレンス（Sunday Silence、1986年生）の8の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。売れ残った仔馬が日本に来るまで
+- [サイレンススズカ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-24/): サイレンススズカ（Silence Suzuka、1994年生）の8の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。畳をつるしても、まだ左へ回る
+- [ノーザンダンサー ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-25/): ノーザンダンサー（Northern Dancer、1961年生）の8の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。馬運車の中身がわかる馬
+- [エアグルーヴ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-26/): エアグルーヴ（Air Groove、1993年生）の8の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。「当たり前や！」と答えた調教師
+- [シンボリルドルフ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-27/): シンボリルドルフ（Symboli Rudolf、1981年生）の8の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。一本、二本、三本。岡部幸雄の指
+- [ソダシ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-28/): ソダシ（Sodashi、2018年生）の7の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。白い馬の手入れは、なかなか忙しい
+- [イクイノックス ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-29/): イクイノックス（Equinox、2019年生）の7の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。向かいの馬房に父がいる
+- [メロディーレーン ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-30/): メロディーレーン（Melody Lane、2016年生）の7の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。わずか336キロで初出走
+- [エクスターミネーター ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-31/): エクスターミネーター（Exterminator、1915年生）の7の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。相棒のポニーは三代ともピーナッツ
+- [アルダニティ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-32/): アルダニティ（Aldaniti、1970年生）の7の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。映画の主演を務めたのは、本馬
+- [ミホノブルボン ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-33/): ミホノブルボン（Mihono Bourbon、1989年生）の7の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。三冠を逃した日の調教師の涙
+- [カブラヤオー ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-34/): カブラヤオー（Kaburaya O、1972年生）の7の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。ほかの馬が怖いから、誰よりも前へ
+- [ウオッカ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-35/): ウオッカ（Vodka、2004年生）の6の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。父より強い酒を、ストレートで
+- [キーストン ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-36/): キーストン（Keystone、1962年生）の6の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。落馬した騎手のもとへ
+- [マインザットバード ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-37/): マインザットバード（Mine That Bird、2006年生）の6の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。骨折した調教師が運転する2,700キロ
+- [カマレロ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-38/): カマレロ（Camarero、1951年生）の6の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。二度引っ越した墓を探す
+- [キタサンブラック ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-39/): キタサンブラック（Kitasan Black、2012年生）の6の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。牧場を後にして、空港から一本の電話
+- [フランケル ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-40/): フランケル（Frankel、2008年生）の6の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。引退の一報に、待ったをかけた陣営
+- [エクリプス ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-41/): エクリプス（Eclipse、1764年生）の6の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。旅をするうち、骨が入れ替わった
+- [メイケイエール ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-42/): メイケイエール（Meikei Yell、2018年生）の6の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。追い抜かないための稽古
+- [タマモクロス ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-43/): タマモクロス（Tamamo Cross、1984年生）の6の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。ライバルの担当者同士が一杯やる仲
+- [ライスシャワー ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-44/): ライスシャワー（Rice Shower、1989年生）の6の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。大記録を二つ止めて、ファン投票一位へ
+- [ナリタブライアン ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-45/): ナリタブライアン（Narita Brian、1991年生）の6の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。白い鼻当てを外さなかった理由
+- [メジロドーベル ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-46/): メジロドーベル（Mejiro Dober、1994年生）の6の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。群れの中で鳴く孫娘のそばへ
+- [スペシャルウィーク ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-47/): スペシャルウィーク（Special Week、1995年生）の6の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。ウイニングランの後で見た掲示板
+- [セイウンスカイ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-48/): セイウンスカイ（Seiun Sky、1995年生）の6の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。ゲートに入らない馬の菊花賞対策
+- [ゼニヤッタ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-49/): ゼニヤッタ（Zenyatta、2004年生）の6の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。朝届いたギネスは、午後まで冷蔵庫へ
+- [バーバロ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-50/): バーバロ（Barbaro、2003年生）の6の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。入院先に届いた結婚式の招待状
+- [マカイビーディーヴァ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-51/): マカイビーディーヴァ（Makybe Diva、1999年生）の6の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。五人の名前を二文字ずつ
+- [テイエムプリキュア ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-52/): テイエムプリキュア（T M Precure、2003年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。引退レースで勝って、引退を撤回
+- [ジャスタウェイ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-53/): ジャスタウェイ（Just a Way、2009年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。東京駅で貯金箱を買って、新潟へ
+- [オレノココロ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-54/): オレノココロ（Oreno Kokoro、2010年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。取っ組み合った幼なじみと、引退式まで
+- [ジョンヘンリー ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-55/): ジョンヘンリー（John Henry、1975年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。蹄の下でぺしゃんこになったバケツ
+- [エイシンフラッシュ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-56/): エイシンフラッシュ（Eishin Flash、2007年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。貴賓席の下で片膝をついたデムーロ
+- [フォイネイヴォン ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-57/): フォイネイヴォン（Foinavon、1958年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。第23障害で前が詰まった
+- [メジロマックイーン ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-58/): メジロマックイーン（Mejiro McQueen、1987年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。隣の気難しい馬と、やがて顔を寄せ合って
+- [シガー ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-59/): シガー（Cigar、1990年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。馬の名前を空の地図から
+- [ドバイミレニアム ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-60/): ドバイミレニアム（Dubai Millennium、1996年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。実現しなかったモンジューとの一騎打ち
+- [ホースチェスナット ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-61/): ホースチェスナット（Horse Chestnut、1995年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。検疫に八カ月、ゴールでは五馬身半差
+- [アドマイヤジャパン ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-62/): アドマイヤジャパン（Admire Japan、2002年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。牧場で年上の牝馬の用心棒に
+- [ケルソ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-63/): ケルソ（Kelso、1957年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。週に五百通、牧場に専用の郵便受け
+- [サイレントウィットネス ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-64/): サイレントウィットネス（Silent Witness、1999年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。牧場のスタッフは「掃除機」と呼んだ
+- [キャノネロⅡ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-65/): キャノネロⅡ（Cañonero II、1968年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。飛行機は二度引き返した
+- [ラフィアン ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-66/): ラフィアン（Ruffian、1972年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。鼻先をゴールに向けて
+- [マルゼンスキー ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-67/): マルゼンスキー（Maruzensky、1974年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。大外枠でいいからダービーを走らせたい
+- [キウイ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-68/): キウイ（Kiwi、1977年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。足の遅い鳥の名をつけて大丈夫か
+- [インヴァソール ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-69/): インヴァソール（Invasor、2002年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。ウルグアイの三冠馬が米国で受けた値踏み
+- [リッチストライク ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-70/): リッチストライク（Rich Strike、2019年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。補欠から翌日にはダービーの主役に
+- [ニジンスキー ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-71/): ニジンスキー（Nijinsky、1967年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。踊り手の未亡人が賭けた25ポンド
+- [ペブルス ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-72/): ペブルス（Pebbles、1981年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。ビールの運搬車の通り道を借りる
+- [カリフォルニアクローム ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-73/): カリフォルニアクローム（California Chrome、2011年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。馬の名前はレストランでくじ引き
+- [シャーガー ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-74/): シャーガー（Shergar、1978年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。英ダービー馬が牧場から消えた
+- [ブチコ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-75/): ブチコ（Buchiko、2012年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。ぶち模様の母から生まれた二頭の女王
+- [エネイブル ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-76/): エネイブル（Enable、2014年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。主戦騎手が復帰を急いだわけ
+- [リフレイム ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-77/): リフレイム（Reframe、2018年生）の4の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。斜めに走って、何メートル損をしたか
+- [スペクタキュラービッド ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-78/): スペクタキュラービッド（Spectacular Bid、1976年生）の4の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。一頭だけの引退レース
+- [タニノギムレット ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-79/): タニノギムレット（Tanino Gimlet、1999年生）の4の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。蹴り壊した牧柵の、その後
+- [オーバードーズ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-80/): オーバードーズ（Overdose、2005年生）の4の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。一度勝った馬に、もう一度走れと言えるか
+- [ブラックキャビア ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-81/): ブラックキャビア（Black Caviar、2006年生）の4の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。英国行きのために仕立てた全身スーツ
+- [ウィンクス ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-82/): ウィンクス（Winx、2011年生）の4の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。二頭の女王と、四月十三日
+- [ラニ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-83/): ラニ（Lani、2013年生）の4の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。米国の名調教師がつけたあだ名は「ゴジラ」
+- [スイープトウショウ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-84/): スイープトウショウ（Sweep Tosho、2001年生）の4の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。一時間近く、馬場の入口で
+- [シルキーサリヴァン ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-85/): シルキーサリヴァン（Silky Sullivan、1955年生）の4の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。最後方の馬のため、テレビの画面を二分割
+- [シアトルスルー ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-86/): シアトルスルー（Seattle Slew、1974年生）の4の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。林業から借りてきた馬の名前
+- [ヒシミラクル ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-87/): ヒシミラクル（Hishi Miracle、1999年生）の4の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。単勝に1,222万円を投じた人
+- [デインドリーム ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-88/): デインドリーム（Danedream、2008年生）の4の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。凱旋門賞への道を閉ざした移動制限
+- [パンサラッサ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-89/): パンサラッサ（Panthalassa、2017年生）の4の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。大逃げの始まりは、馬のリズムに合わせたこと
+- [ビワハヤヒデ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-90/): ビワハヤヒデ（Biwa Hayahide、1990年生）の10の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。最強の兄と、走れなかった兄弟対決。
+- [フジキセキ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-91/): フジキセキ（Fuji Kiseki、1992年生）の8の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。皐月賞へ行けなかった、無敗の四戦。
+- [クリフジ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-92/): クリフジ（Kurifuji、1940年生）の6の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。戦時下に駆けた、無敗の牝馬。
+- [トキノミノル ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-93/): トキノミノル（Tokino Minoru、1948年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。ダービーから17日、幻になった三冠。
+- [ハクチカラ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-94/): ハクチカラ（Hakuchikara、1953年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。日本馬の世界挑戦は、この栗毛から。
+- [トウショウボーイ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-95/): トウショウボーイ（Tosho Boy、1973年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。天馬と貴公子、時代をつくった二頭。
+- [グリーングラス ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-96/): グリーングラス（Green Grass、1973年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。TTGの最後の一頭が、最後に勝った。
+- [ミスターシービー ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-97/): ミスターシービー（Mr. C.B.、1980年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。父と母が同じデビュー戦で出会った。
+- [メジロラモーヌ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-98/): メジロラモーヌ（Mejiro Ramonu、1983年生）の5の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。牝馬三冠という道を切り開いた。
+- [テイエムオペラオー ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/horse-99/): テイエムオペラオー（T.M. Opera O、1996年生）の6の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。ゴール板だけを目指して、八戦八勝。
+- [サラブレッド・ストーリー ｜ 名馬には、成績表に載らない物語がある。](https://djnaoyaman.github.io/thoroughbred-story/): 世界の131頭、794の逸話。競走馬の肖像、証言、レース映像で競馬の歴史を読む。
+- [オグリキャップ ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/oguri-cap/): オグリキャップ（Oguri Cap、1985年生）の10の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。ぬいぐるみを抱いて、中山へ。
+- [オルフェーヴル ｜ サラブレッド・ストーリー](https://djnaoyaman.github.io/thoroughbred-story/orfevre/): オルフェーヴル（Orfèvre、2008年生）の10の逸話を、肖像画、競走成績、出典、関連映像とともにたどる。三冠の日、実況席から消えたひと言。
