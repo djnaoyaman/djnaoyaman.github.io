@@ -24,14 +24,33 @@ assert all(x in raw for x in [b'G-H8FLV1B8H1',b'GTM-5C8NB8QH',b'consent'])
 # apply to a different edit, a second rollout or another project's loader.
 story_js = 'thoroughbred-story/analytics.js'
 story_tag = '<script defer src="/thoroughbred-story/analytics.js"></script>'
-assert all_paths.get(story_js) == ('100644','108821db66deee97c687ca173ce56eefb3f04065'), 'Review changes to the Story consent gate separately'
+story_initial = ('100644','108821db66deee97c687ca173ce56eefb3f04065')
+story_expanded = ('100644','4642a881a5bd60cd59fd5a4a0784605c17f97797')
 story_install = story_js not in old
+story_extend = old.get(story_js) == story_initial and all_paths.get(story_js) == story_expanded
+if story_extend:
+    # Separately approved route-only extension. No other payload may share this transition.
+    assert set(plan['reasons']) == {story_js,'.github/mina/check.py','.github/mina/browser.py'}, 'Isolate the approved Story route extension'
+    prior_loader = read(base,story_js).decode()
+    before_routes = '1[0-2][0-9]|13[01]'
+    after_routes = '1[0-9][0-9]|20[0-2]'
+    assert prior_loader.count(before_routes) == 1
+    assert read('HEAD',story_js).decode() == prior_loader.replace(before_routes,after_routes)
+elif story_install:
+    assert all_paths.get(story_js) == story_initial, 'Review the Story consent gate separately'
+else:
+    assert old.get(story_js) in (story_initial,story_expanded) and all_paths.get(story_js) == old.get(story_js), 'Review changes to the Story consent gate separately'
 if story_install:
     from risk import git
     assert git('rev-parse',base+':thoroughbred-story').decode().strip() == '5cccb17bb539067ccb95cdf66a9dedeba5545afe'
     assert git('rev-parse','HEAD:thoroughbred-story').decode().strip() == 'ab8ca71877ae363285501a345f32f16496b8dce0'
 
 def expected_measurement(path, old_text):
+    if path == story_js and story_extend:
+        return read('HEAD',story_js).decode()
+    if not old_text and all_paths.get(story_js) == story_expanded and re.fullmatch(r'thoroughbred-story/horse-(?:13[2-9]|1[4-9][0-9]|20[0-2])/index\.html',path):
+        # The already-approved, immutable existing horse page defines the exact measurement contract.
+        return read(base,'thoroughbred-story/horse-131/index.html').decode('utf-8-sig')
     if not story_install or not path.startswith('thoroughbred-story/'):
         return old_text
     if path == story_js:
@@ -64,9 +83,15 @@ for p in plan['reasons']:
         a,b=Page(new),Page(expected)
         if p.startswith('thoroughbred-story/') and p.endswith('/index.html') and (prior or not a.private()):
             assert new.count(story_tag)==1 and 'data-mina-consent' in new, p
-        assert not (a.fragments-a.targets)-(b.fragments-b.targets), ('missing anchor',p)
+        assert not (a.fragments-a.targets)-((b.fragments-b.targets) if prior else set()), ('missing anchor',p)
         if 'data-mina-consent' in prior:assert 'data-mina-consent' in new, p
         if prior:assert a.tracking==b.tracking and a.private()==b.private() and a.canon==b.canon, p
+        if not prior and expected:
+            # Additional public horse pages inherit identical CSP and measurement script tags.
+            assert a.controls==b.controls and a.tracking==b.tracking and not a.private(), ('new horse measurement contract',p)
+            assert a.canon==[config['site_url']+p.removesuffix('index.html')], ('new horse canonical',p)
+            for token in ('id="privacy-dialog"','data-mina-consent','data-choice="granted"','data-choice="denied"','data-consent-state'):
+                assert new.count(token)==1, ('new horse consent panel',p,token)
         if not prior and not a.private():assert Path(config['loader']).name in new, p
     if ext in HTML|{'.js','.mjs'}:
         assert TRACK.findall(new)==TRACK.findall(expected), ('unexpected measurement change',p)
